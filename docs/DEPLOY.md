@@ -63,7 +63,7 @@ uv run --env-file .env --env-file <aura file> skillpool init-db
 ## 4. Deploy the service on Render (owner)
 
 Render's free web services need no payment card. They stop after 15 minutes with no requests
-and take about a minute to start again; step 6 keeps the service awake.
+and take about a minute to start again; step 6 keeps the service and the database awake.
 
 1. Sign in at [render.com](https://render.com) with GitHub and choose **New**, then
    **Web Service**. Pick the repository `gbw30/Skillpool`.
@@ -126,20 +126,25 @@ and enable **Private vulnerability reporting**. The site's `/.well-known/securit
 footer and `SECURITY.md` send reports there; without it, the link shows a 404. The
 `security.txt` file expires on 2027-11-16: move its `Expires` date forward before then.
 
-## 6. Keep the service awake (owner, optional)
+## 6. Keep the service and the database awake (owner)
 
-A free Render service that has been idle answers its first request about a minute late. The
-home page then says "Waking the index" and waits up to a minute; only if the service is still
-not answering does it show the made-up sample graph. To skip the wait, have a free uptime monitor (for example UptimeRobot or cron-job.org) request
-`https://<your-service>.onrender.com/healthz` every 10 minutes.
+Have a free uptime monitor (for example UptimeRobot or cron-job.org) request
+`https://<your-service>.onrender.com/healthz` every 10 minutes. It keeps two things running:
 
+- **The service.** A free Render service that has been idle answers its first request about a
+  minute late. The home page then says "Waking the index" and waits up to a minute; only if the
+  service is still not answering does it show the made-up sample graph.
+- **The database.** AuraDB Free pauses after 72 hours of inactivity (Neo4j's FAQ counts only writes) and
+  deletes an instance that stays paused for 30 days, with no backup. Each health check writes a
+  timestamp to AuraDB, so the monitor's checks keep it running. Without the monitor, a few quiet
+  days pause it, searches say "The search index is not reachable right now.", and a month
+  later the corpus is gone. Check in the Aura console after three days that it is still running.
 - **Hours:** one service awake all month uses about 744 of Render's 750 free hours. Do not add
   a second free service to the same workspace, or both stop for the rest of the month when
   the hours run out.
-- **AuraDB:** each check also runs a small query on AuraDB, which should keep it from pausing.
-  Check in the Aura console after three days that it is still running.
 
-Without the monitor, open the site a minute before a demo to wake it.
+Without the monitor, resume the instance in the Aura console and open the site a minute before
+every demo.
 
 ## 7. Check the live site
 
@@ -166,6 +171,7 @@ answers come from.
 | The access page never lets you in | `SITE_ACCESS_CODE` is not set on Vercel, or was changed without a redeploy |
 | "Index unreachable · showing a sample" | The service is asleep or down, `SERVICE_URL` is wrong, or the two signing secrets differ |
 | `/healthz` shows `"database":false` | AuraDB is paused, or a `NEO4J_*` value is wrong |
+| A search says "The search index is not reachable right now." | AuraDB is paused or deleted: its `NEO4J_URI` host no longer resolves. Resume it in the Aura console. If it is gone, make a new instance, run `init-db` and `ingest-dir ../corpus` against it from `service/` with the extraction cache (README, Deploy), then set the new `NEO4J_*` values on Render |
 | "Today's search budget is used up." | The day's `DAILY_MODEL_BUDGET_USD` is used up; it resets at midnight on the server's clock (UTC on Render) |
 | Searches fail every time, with no budget message | The Anthropic monthly limit is reached, or a key is wrong; the service's log on Render shows which |
 | "Open source" answers 404 | `SOURCE_BASE_URL` is missing on the service |

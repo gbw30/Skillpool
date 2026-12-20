@@ -4,6 +4,7 @@ import time
 
 import pytest
 from fastapi.testclient import TestClient
+from neo4j.exceptions import ServiceUnavailable
 
 from skillpool import api, config, graph, signing, storage
 
@@ -184,9 +185,20 @@ def test_reads_are_rate_limited_per_address(client, monkeypatch):
     assert call(client, "GET", "/stats", headers=ip).headers["retry-after"] == "60"
 
 
-def test_health_check_asks_the_database_at_most_every_30_seconds(client, monkeypatch):
+def test_health_check_writes_to_the_database_at_most_every_30_seconds(client, monkeypatch):
     asked = []
     monkeypatch.setattr(graph, "run", lambda query, **params: asked.append(query) or [{"ok": 1}])
     monkeypatch.setattr(api, "_health", [float("-inf"), False])
     assert [client.get("/healthz").json()["database"] for _ in range(3)] == [True, True, True]
-    assert len(asked) == 1
+    assert asked == [graph.HEARTBEAT, graph.FORGET_SEARCH_COUNTS]  # a write, which AuraDB Free counts as activity
+
+
+def test_a_database_that_cannot_be_reached_is_named_as_the_cause(client, monkeypatch):
+    def down(*_, **__):
+        raise ServiceUnavailable("Failed to DNS resolve address")
+
+    monkeypatch.setattr(api, "searches_today", down)  # the first thing a search asks the graph
+    r = call(client, "POST", "/search", {"q": "x"})
+    assert r.status_code == 503 and r.json()["code"] == "index_unreachable"
+    monkeypatch.setattr(graph, "run", down)
+    assert call(client, "GET", "/stats").json()["code"] == "index_unreachable"

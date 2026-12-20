@@ -431,6 +431,10 @@ RETURN c.n AS n
 
 FORGET_SEARCH_COUNTS = "MATCH (c:SearchCount) WHERE c.day <> $day DELETE c"
 
+# AuraDB Free pauses an instance after 72 hours of inactivity, and Neo4j's Free-tier FAQ counts
+# only writes as activity, so the health check always changes something.
+HEARTBEAT = "MERGE (h:Heartbeat {id: 'service'}) SET h.at = datetime()"
+
 # --- evaluation ------------------------------------------------------------
 
 EVAL_MENTIONS = """

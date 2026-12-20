@@ -13,7 +13,7 @@ the design in [docs/SPEC.md](docs/SPEC.md).
 Built and tested without live model calls:
 
 - Service (`service/`): ingestion, quote verification, identity resolution, hybrid search,
-  cited answers, signed API. 98 tests pass, including the whole pipeline against a real Neo4j
+  cited answers, signed API. 100 tests pass, including the whole pipeline against a real Neo4j
   (5.26 and 2026.10) with the model calls replaced by fakes.
 - Web app (`web/`): landing, search, person, and upload screens plus the signed proxy. Builds
   and lints clean. All four screens were checked in headless Chromium, at desktop and phone
@@ -202,8 +202,9 @@ The rules below say why each setting is what it is.
 
 - Database: Neo4j AuraDB. Set `NEO4J_URI` to the `neo4j+s://` address and run `init-db` once.
   The Free tier allows 200,000 nodes, 400,000 relationships, and 1 GB, far more than the corpus
-  needs. It pauses after 72 hours without activity and is deleted after 30 days paused, so
-  resume it in the Aura console before a demo. Loading the corpus there from the extraction
+  needs. It pauses after 72 hours of inactivity (Neo4j's FAQ counts only writes) and is deleted after 30 days paused. Each
+  `/healthz` check writes a timestamp, so an uptime monitor on it keeps the instance running;
+  without one, resume it in the Aura console before a demo. Loading the corpus there from the extraction
   cache took 35 minutes (four against a local Neo4j) and cost half a cent. Keep its credentials
   in a file outside the repository and add it after the usual one:
   `uv run --env-file .env --env-file <aura file> skillpool ingest-dir ../corpus`.
@@ -231,8 +232,9 @@ Before it goes on the internet:
 - Spend limits at each provider (Anthropic, Voyage/Atlas) and an AWS budget alarm. The app's
   daily cap is software.
 - AuraDB has no backup on the free tier. Keep `service/.cache/extract`: with it the whole graph
-  can be rebuilt for under a cent. When the database is paused, search fails and the landing
-  page shows the sample graph.
+  can be rebuilt for under a cent. When the database is paused or deleted, the service answers
+  503 `index_unreachable`: a search says the index is not reachable, and the landing page shows
+  the sample graph.
 - Questions appear in `/search?q=` addresses, so they reach the host's request logs and browser
   history.
 - The privacy page (`/privacy`) names the operator, their contact address and the providers.
