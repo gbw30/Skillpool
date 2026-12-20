@@ -549,7 +549,11 @@ Haiku 5.5 constraints that affect the code:
   in the graph under the day and an HMAC of the address keyed with the signing secret, never the
   address itself, and earlier days are deleted. Signed GET requests have their own per-minute
   limits; every 429 carries `Retry-After`. `/healthz` is unsigned, so it asks the database at
-  most every 30 seconds. An answer the reader abandons is charged like a finished one. The budget total is
+  most every 30 seconds; each check writes a timestamp (one `Heartbeat` node), because AuraDB
+  Free pauses after 72 hours of inactivity and Neo4j's FAQ counts only writes. A request that
+  cannot reach the database answers 503 `index_unreachable`, not a generic 500; `/healthz` still
+  answers 200 with `database: false`, and a failure after a search's stream has begun is still
+  "Search failed". An answer the reader abandons is charged like a finished one. The budget total is
   stored in the graph and survives restarts. `shortcut:` the rate limit is in memory, and each
   process reads the stored total once a day; use a shared store and read the total on every
   check if the service runs more than one instance. The client address is the first

@@ -11,7 +11,7 @@ import re
 
 import pytest
 
-from skillpool import config, graph, llm
+from skillpool import api, config, graph, llm
 from skillpool.cli import ingest_dir, reembed
 from skillpool.ingest import job
 from skillpool.ingest.extract import (
@@ -353,6 +353,13 @@ def test_daily_spend_survives_a_restart(corpus, monkeypatch):
             llm._check_budget()
     finally:
         graph.run("MATCH (s:Spend) DELETE s")  # do not leave test spend counted against a real day
+
+
+def test_the_health_check_writes_one_heartbeat(corpus, monkeypatch):
+    for _ in range(2):
+        monkeypatch.setattr(api, "_health", [float("-inf"), False])  # past the 30-second wait
+        assert api.healthz() == {"ok": True, "database": True}
+    assert graph.run("MATCH (h:Heartbeat) RETURN h.at IS NOT NULL AS at") == [{"at": True}]
 
 
 def test_switching_the_embedding_model_needs_a_reembed(corpus, calls, monkeypatch):

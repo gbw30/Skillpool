@@ -16,6 +16,7 @@ from urllib.parse import quote
 from fastapi import BackgroundTasks, Depends, FastAPI, Request
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse, StreamingResponse
+from neo4j.exceptions import ServiceUnavailable, SessionExpired
 from pydantic import BaseModel, Field, StringConstraints
 
 from . import config, graph, llm, signing, storage
@@ -48,6 +49,15 @@ async def _invalid(_: Request, exc: RequestValidationError) -> JSONResponse:
     first = exc.errors()[0]
     where = ".".join(str(x) for x in first["loc"][1:])
     return JSONResponse({"code": "invalid_request", "message": f"{where}: {first['msg']}"}, status_code=400)
+
+
+@app.exception_handler(ServiceUnavailable)
+@app.exception_handler(SessionExpired)
+async def _database_down(_: Request, exc: Exception) -> JSONResponse:
+    # A paused or deleted AuraDB instance: its host stops resolving, and every route that reads fails.
+    log.error("database unreachable", exc_info=exc)
+    return JSONResponse({"code": "index_unreachable", "message": "The search index is not reachable right now. "
+                         "Try again later."}, status_code=503)
 
 
 @app.exception_handler(Exception)
@@ -183,10 +193,12 @@ _health = [float("-inf"), False]  # when the database was last asked (never, at 
 
 @app.get("/healthz")
 def healthz() -> dict:
-    # Unsigned, so anyone can call it: ask the database at most every 30 seconds. The question asked
-    # also deletes earlier days' search counts, so they go even on a day nobody searches.
+    # Unsigned, so anyone can call it: ask the database at most every 30 seconds. Each check writes
+    # a timestamp, which keeps AuraDB Free from pausing, and deletes earlier days' search counts, so
+    # they go even on a day nobody searches.
     if time.monotonic() - _health[0] > 30:
         try:
+            graph.run(graph.HEARTBEAT)
             graph.run(graph.FORGET_SEARCH_COUNTS, day=datetime.date.today().isoformat())
             _health[:] = [time.monotonic(), True]
         except Exception:
