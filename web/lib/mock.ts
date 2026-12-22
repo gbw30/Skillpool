@@ -227,7 +227,7 @@ export async function mockService(method: string, path: string, body: string): P
 
   if (path === "/search") {
     const q = String(input.q ?? "");
-    if (/limit/i.test(q)) return fail(429, "rate_limited", "Too many searches. Try again in a minute.");
+    if (/limit/i.test(q)) return fail(429, "weekly_limit", "You have used this week's 5 searches. They start again on Monday at midnight UTC.");
     return stream(searchEvents(q));
   }
   if (path.startsWith("/person/")) {

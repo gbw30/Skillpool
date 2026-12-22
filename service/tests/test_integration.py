@@ -4,10 +4,12 @@ Opt in, because it WIPES the database it is pointed at:
     docker compose up -d neo4j
     SKILLPOOL_TEST_NEO4J_URI=bolt://127.0.0.1:17687 SKILLPOOL_TEST_NEO4J_PASSWORD=skillpool-dev uv run pytest
 """
+import datetime
 import hashlib
 import math
 import os
 import re
+from concurrent.futures import ThreadPoolExecutor
 
 import pytest
 
@@ -18,7 +20,7 @@ from skillpool.ingest.extract import (
     Extraction, PersonFacts, PersonProject, ProjectDef, ProjectSkill, RoleFact, SkillFact,
 )
 from skillpool.ingest.resolve import Adjudication, Context, resolve
-from skillpool.search import synthesize
+from skillpool.search import answers, synthesize
 from skillpool.search.query import ParsedQuestion
 from skillpool.search.retrieve import search
 
@@ -351,8 +353,39 @@ def test_daily_spend_survives_a_restart(corpus, monkeypatch):
         monkeypatch.setattr(config, "DAILY_MODEL_BUDGET_USD", before + 0.25)
         with pytest.raises(llm.BudgetExceeded):
             llm._check_budget()
+        # The total counts every day, and a charge brings back what other processes have added.
+        graph.run("CREATE (:Spend {day: '2000-01-01', usd: 5.0})")
+        llm._charge(0.25)
+        assert llm.spent_today() == pytest.approx(before + 0.5) and llm.spent_total() >= before + 5.5
     finally:
         graph.run("MATCH (s:Spend) DELETE s")  # do not leave test spend counted against a real day
+
+
+def test_search_counts_per_visitor_and_per_address(corpus, monkeypatch):
+    monkeypatch.setenv("SERVICE_SIGNING_SECRET", "test-secret")
+    monkeypatch.setattr(config, "SEARCH_RATE_PER_WEEK", 5)
+    monkeypatch.setattr(config, "SEARCH_RATE_PER_DAY", 7)
+    monkeypatch.setattr(api, "_counted_day", "")
+    now = datetime.datetime.now(datetime.timezone.utc)
+    count = lambda device, ip="198.51.100.7", at=now: api.count_search(ip, device, at)
+    counts = lambda: sorted(r["n"] for r in graph.run("MATCH (c:SearchCount) RETURN c.n AS n"))
+    try:
+        with ThreadPoolExecutor(8) as pool:  # all at once: the count and the check are one step
+            answers = list(pool.map(count, ["one"] * 8))
+        assert sorted(answers) == [(False, False)] * 5 + [(False, True)] * 3
+        assert counts() == [5, 5]  # the refused ones used up nothing of the address's day
+        assert [count("two") for _ in range(3)] == [(False, False), (False, False), (True, False)]
+        assert counts() == [2, 5, 7]  # nor did the day's refusal use up any of the visitor's week
+        assert count("one", ip="198.51.100.8") == (False, False)  # the same device on another network
+        # The daily cleanup keeps this week's counts, and the next week's deletes them.
+        api._forget_old_counts("2000-01-01", now)
+        assert counts() == [1, 2, 5]
+        assert count("one") == (False, True)
+        assert count("one", at=now + datetime.timedelta(days=7)) == (False, False)
+        api._forget_old_counts("2000-01-01", now + datetime.timedelta(days=7))
+        assert counts() == [1]
+    finally:
+        graph.run("MATCH (c:SearchCount) DELETE c")
 
 
 def test_the_health_check_writes_one_heartbeat(corpus, monkeypatch):
@@ -360,6 +393,28 @@ def test_the_health_check_writes_one_heartbeat(corpus, monkeypatch):
         monkeypatch.setattr(api, "_health", [float("-inf"), False])  # past the 30-second wait
         assert api.healthz() == {"ok": True, "database": True}
     assert graph.run("MATCH (h:Heartbeat) RETURN h.at IS NOT NULL AS at") == [{"at": True}]
+
+
+def test_stored_answers_last_until_the_documents_change(corpus, calls, monkeypatch, tmp_path):
+    monkeypatch.setenv("SERVICE_SIGNING_SECRET", "secret")
+    asked = []
+    monkeypatch.setattr(synthesize, "answer", lambda q, r: asked.append(q) or iter(["Aaron fits [1]."]))
+    ask = lambda: list(answers.respond("Who knows Docker?", "hybrid"))
+    try:
+        first = ask()
+        assert ask() == first and len(asked) == 1
+        (tmp_path / "note.md").write_text("# Notice\nThe kitchen is closed on Friday.\n")
+        note = ingest_dir(tmp_path)["documents"][0]["id"]
+        ask()
+        assert ask() and len(asked) == 2  # new documents: written again, then stored again
+        assert graph.delete_document(note)
+        ask()
+        assert len(asked) == 3
+        graph.run("MATCH (a:Answer) SET a.at = datetime() - duration({days: $days + 1})", days=config.ANSWER_CACHE_DAYS)
+        list(answers.respond("Who knows Python?", "hybrid"))  # storing one deletes those that are too old
+        assert graph.run("MATCH (a:Answer) RETURN count(a) AS n") == [{"n": 1}]
+    finally:
+        graph.run("MATCH (a:Answer) DELETE a")
 
 
 def test_switching_the_embedding_model_needs_a_reembed(corpus, calls, monkeypatch):

@@ -13,7 +13,7 @@ the design in [docs/SPEC.md](docs/SPEC.md).
 Built and tested without live model calls:
 
 - Service (`service/`): ingestion, quote verification, identity resolution, hybrid search,
-  cited answers, signed API. 100 tests pass, including the whole pipeline against a real Neo4j
+  cited answers, signed API. 110 tests, including the whole pipeline against a real Neo4j
   (5.26 and 2026.10) with the model calls replaced by fakes.
 - Web app (`web/`): landing, search, person, and upload screens plus the signed proxy. Builds
   and lints clean. All four screens were checked in headless Chromium, at desktop and phone
@@ -74,13 +74,36 @@ uv run --env-file .env skillpool eval ../corpus
 
 `eval` ingests the corpus (377 documents) and writes scores to `corpus/eval/`. A first run with
 no cache costs about $0.30 of Claude calls to ingest and $0.04 for the 48 questions; the default
-daily cap is $5. It is safe to re-run: documents already ingested are skipped. To load documents without
+caps are $10 a day and $30 in total (`DAILY_MODEL_BUDGET_USD`, `TOTAL_MODEL_BUDGET_USD`). It is safe to re-run: documents already ingested are skipped. To load documents without
 scoring, use `skillpool ingest-dir <folder>`.
 
 Set `EXTRACT_CACHE_DIR=.cache/extract` in `service/.env` before the first run. Ingestion reads
 every document with Claude before it writes any of them, so a run that is cut off part-way
 would otherwise pay for all of that reading again. With the cache, repeating the whole ingest
 into an empty database cost under one cent.
+
+For a large folder, run `skillpool read-batch <folder>` first. It reads the documents through
+Anthropic's Message Batches API at half the price and fills that cache, and the `ingest-dir` or
+`eval` that follows finds them already read. A batch can take up to a day; a run that is stopped
+while waiting picks the same batch up again.
+
+### A larger corpus
+
+The generator can also write the same company at another size, with ten more fields of work (law,
+manufacturing, laboratory, health, construction, energy, teaching, hospitality and others), a
+project for every five people and two project emails for every person. It goes to a folder of its
+own, which git ignores, and never touches the hosted demo's corpus:
+
+```bash
+uv run --project service python corpus/generate.py --people 1000 --out corpus-pilot
+```
+
+Load it into an empty database: two corpora in one database mix. From `service/`:
+
+```bash
+uv run --env-file .env skillpool read-batch ../corpus-pilot
+uv run --env-file .env skillpool eval ../corpus-pilot
+```
 
 Start the service and the web app:
 
@@ -116,7 +139,7 @@ cd web && npm install && npm run dev:mock
 
 The web app then answers from canned data in `web/lib/mock.ts` instead of calling the service.
 Search returns the same three people for any question, except that a question containing "cobol"
-gets no match, "error" fails part-way through the answer, and "limit" is rate limited. Uploads take
+gets no match, "error" fails part-way through the answer, and "limit" is over the weekly search limit. Uploads take
 the access code `mock`; the files are dropped, and the batch table steps through processing with
 every fourth file failing. "Open source" has no files to open. The landing page's graph is a
 made-up sample of 48 people, 12 projects from across a business (sales, finance, design, people,
@@ -209,9 +232,10 @@ The rules below say why each setting is what it is.
   in a file outside the repository and add it after the usual one:
   `uv run --env-file .env --env-file <aura file> skillpool ingest-dir ../corpus`.
 - Service: `service/Dockerfile` on any container host. Run a single instance: batch progress
-  and the per-minute rate limits are held in memory. The daily spend total and each address's
-  daily search count (`SEARCH_RATE_PER_DAY`, default 20) are stored in the graph, so a restart
-  does not reset them. Set a spend limit with each model provider as well. Set
+  and the per-minute rate limits are held in memory. The spend totals, each
+  visitor's weekly search count (`SEARCH_RATE_PER_WEEK`, default 5; a visitor is an address and a
+  device cookie together) and each address's daily one (`SEARCH_RATE_PER_DAY`, default 20) are
+  stored in the graph, so a restart does not reset them. Set a spend limit with each model provider as well. Set
   `SOURCE_BASE_URL` (see [Source documents](#source-documents)) so quotes link to their files.
 - Web: Vercel, with the variables from `web/.env.example`, including `SITE_ACCESS_CODE`. The
   per-address limits trust the first `x-forwarded-for` entry, which only a platform proxy that
@@ -230,7 +254,8 @@ Before it goes on the internet:
 - Bucket: its own bucket, Block Public Access on, a key limited to that bucket, a lifecycle rule
   that expires `jobs/` after a few days, and versioning.
 - Spend limits at each provider (Anthropic, Voyage/Atlas) and an AWS budget alarm. The app's
-  daily cap is software.
+  own caps are software, and each database keeps its own totals: $30 is the limit for each one,
+  so only the provider's limit holds across all of them.
 - AuraDB has no backup on the free tier. Keep `service/.cache/extract`: with it the whole graph
   can be rebuilt for under a cent. When the database is paused or deleted, the service answers
   503 `index_unreachable`: a search says the index is not reachable, and the landing page shows

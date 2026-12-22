@@ -105,10 +105,14 @@ left out.
 - Dates as written. Any string the document does not state is "". Lists may be empty."""
 
 
-def _call(text: str, name: str) -> Extraction:
+def message(text: str, name: str) -> str:
     # A random boundary, so the document cannot close its own delimiter.
     mark = f"DOCUMENT-{secrets.token_hex(8)}"
-    return llm.parse(SYSTEM, f"File name: {name}\n<{mark}>\n{text}\n</{mark}>", Extraction)
+    return f"File name: {name}\n<{mark}>\n{text}\n</{mark}>"
+
+
+def _call(text: str, name: str) -> Extraction:
+    return llm.parse(SYSTEM, message(text, name), Extraction)
 
 
 def _merge(parts: list[Extraction]) -> Extraction:
@@ -132,6 +136,23 @@ def _merge(parts: list[Extraction]) -> Extraction:
     return Extraction(kind=parts[0].kind, people=list(people.values()), projects=list(projects.values()))
 
 
+def cache_key(text: str, name: str) -> str:
+    # Everything the model saw decides the answer: the model, the instructions, the file name, the text.
+    return hashlib.sha256("\0".join((config.CLAUDE_MODEL, SYSTEM, name, text)).encode()).hexdigest()
+
+
+def cached(key: str) -> Path:
+    return Path(config.EXTRACT_CACHE_DIR) / f"{key}.json"
+
+
+def store(key: str, out: Extraction) -> None:
+    file = cached(key)
+    file.parent.mkdir(parents=True, exist_ok=True)
+    partial = file.with_suffix(f".{secrets.token_hex(4)}.tmp")
+    partial.write_text(out.model_dump_json())
+    partial.replace(file)  # in one step, so a run that is killed never leaves half a file behind
+
+
 def extract(text: str, chunks: list[Chunk], name: str) -> Extraction:
     """Facts the model reads from one document.
 
@@ -141,16 +162,11 @@ def extract(text: str, chunks: list[Chunk], name: str) -> Extraction:
     """
     if not config.EXTRACT_CACHE_DIR:
         return _extract(text, chunks, name)
-    # Everything the model saw decides the answer: the model, the instructions, the file name, the text.
-    key = hashlib.sha256("\0".join((config.CLAUDE_MODEL, SYSTEM, name, text)).encode()).hexdigest()
-    cached = Path(config.EXTRACT_CACHE_DIR) / f"{key}.json"
-    if cached.exists():
-        return Extraction.model_validate_json(cached.read_text())
+    key = cache_key(text, name)
+    if cached(key).exists():
+        return Extraction.model_validate_json(cached(key).read_text())
     out = _extract(text, chunks, name)
-    cached.parent.mkdir(parents=True, exist_ok=True)
-    partial = cached.with_suffix(f".{secrets.token_hex(4)}.tmp")
-    partial.write_text(out.model_dump_json())
-    partial.replace(cached)  # in one step, so a run that is killed never leaves half a file behind
+    store(key, out)
     return out
 
 

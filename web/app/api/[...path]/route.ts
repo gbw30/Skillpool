@@ -1,7 +1,7 @@
 // The only server code in the web app: a signed proxy to the Python service.
 // Browsers never reach the service directly, and only the routes listed here exist.
 import type { NextRequest } from "next/server";
-import { ACCESS_COOKIE, siteGate } from "@/lib/access";
+import { ACCESS_COOKIE, DEVICE_COOKIE, deviceId, siteGate } from "@/lib/access";
 import { attemptLimit, clientAddress, crossSite } from "@/lib/attempts";
 import { readBody } from "@/lib/body";
 import { MOCK, MOCK_STORAGE } from "@/lib/mock";
@@ -75,6 +75,7 @@ async function handle(request: NextRequest, ctx: RouteContext<"/api/[...path]">)
       // Passed on only in the expected shape; the service logs it.
       correlationId: /^[A-Za-z0-9-]{1,64}$/.test(request.headers.get("x-correlation-id") ?? "") ? request.headers.get("x-correlation-id") : null,
       clientIp: ip,
+      deviceId: deviceId(request.cookies.get(DEVICE_COOKIE)?.value),
     });
   } catch (cause) {
     console.error("service call failed", target, cause);

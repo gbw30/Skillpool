@@ -96,6 +96,6 @@ export const FAILURE_REASONS: Record<string, string> = {
   too_slow: "Took too long to open",
   fetch_failed: "The upload did not arrive",
   refused: "The model declined to read this document",
-  budget_exceeded: "Today's processing budget is used up",
+  budget_exceeded: "The processing budget is used up",
   internal_error: "Something went wrong while processing",
 };

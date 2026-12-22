@@ -26,7 +26,7 @@ export async function callService(
   method: string,
   path: string,
   body: string,
-  forward: { correlationId: string | null; clientIp: string },
+  forward: { correlationId: string | null; clientIp: string; deviceId: string | null },
 ): Promise<Response> {
   if (MOCK) return mockService(method, path, body);
   const timestamp = Math.floor(Date.now() / 1000).toString();
@@ -45,6 +45,7 @@ export async function callService(
       "x-signature": sign(env("SERVICE_SIGNING_SECRET"), timestamp, method, path, body),
       "x-correlation-id": forward.correlationId ?? randomUUID(),
       "x-client-ip": forward.clientIp,
+      ...(forward.deviceId ? { "x-device-id": forward.deviceId } : {}),
     },
   });
 }

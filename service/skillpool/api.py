@@ -21,8 +21,7 @@ from pydantic import BaseModel, Field, StringConstraints
 
 from . import config, graph, llm, signing, storage
 from .ingest import job
-from .search import synthesize
-from .search.retrieve import search
+from .search import answers
 from .text import snippet
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s %(message)s")
@@ -170,22 +169,39 @@ def allow(ip: str, now: float | None = None, kind: str = "search") -> bool:
 _counted_day = ""
 
 
-def searches_today(ip: str) -> int:
-    """Count one more search for this address today, and return the day's total. Stored in the
-    graph, so the free host's sleep and restart do not reset it. The address is kept only as a
-    hash keyed with the signing secret and the day, and earlier days are deleted."""
+def _forget_old_counts(day: str, now: datetime.datetime) -> None:
+    graph.run(graph.FORGET_SEARCH_COUNTS, day=day, week=now.strftime("%G-W%V"))
+
+
+def count_search(ip: str, device: str, now: datetime.datetime | None = None) -> tuple[bool, bool]:
+    """Count one more search, for this address today and for this visitor (the address and the device
+    id together) this week, unless either limit is used up: returns whether the day's is, and the
+    week's. Stored in the graph, so the free host's sleep and restart do not reset it. Address and
+    device are kept only as hashes keyed with the signing secret, and past days and weeks are deleted."""
     global _counted_day
+    now = now or datetime.datetime.now(datetime.timezone.utc)
     day = datetime.date.today().isoformat()  # the server's day, as the spend cap counts it
+    week = now.strftime("%G-W%V")  # the ISO week: Monday 00:00 UTC to the next
     if day != _counted_day:
-        graph.run(graph.FORGET_SEARCH_COUNTS, day=day)
+        _forget_old_counts(day, now)
         _counted_day = day
-    digest = hmac.new(config.require("SERVICE_SIGNING_SECRET").encode(), f"{day}|{ip}".encode(), hashlib.sha256)
-    return graph.run(graph.COUNT_SEARCH, key=f"{day}|{digest.hexdigest()[:32]}", day=day)[0]["n"]
+
+    def key(period: str, *who: str) -> str:
+        text = "|".join((period, *who)).encode()
+        return f"{period}|{hmac.new(config.require('SERVICE_SIGNING_SECRET').encode(), text, hashlib.sha256).hexdigest()[:32]}"
+
+    row = graph.run(graph.COUNT_SEARCH, day=day, dayKey=key(day, ip), perDay=config.SEARCH_RATE_PER_DAY,
+                    week=week, weekKey=key(week, ip, device), perWeek=config.SEARCH_RATE_PER_WEEK)[0]
+    return row["dayOver"], row["weekOver"]
 
 
 def _until_tomorrow() -> int:
     now = datetime.datetime.now()
     return int((datetime.datetime.combine(now.date() + datetime.timedelta(days=1), datetime.time()) - now).total_seconds()) + 1
+
+
+def _next_monday(now: datetime.datetime) -> datetime.datetime:
+    return now.replace(hour=0, minute=0, second=0, microsecond=0) + datetime.timedelta(days=7 - now.weekday())
 
 
 _health = [float("-inf"), False]  # when the database was last asked (never, at start), and its answer
@@ -194,12 +210,12 @@ _health = [float("-inf"), False]  # when the database was last asked (never, at 
 @app.get("/healthz")
 def healthz() -> dict:
     # Unsigned, so anyone can call it: ask the database at most every 30 seconds. Each check writes
-    # a timestamp, which keeps AuraDB Free from pausing, and deletes earlier days' search counts, so
-    # they go even on a day nobody searches.
+    # a timestamp, which keeps AuraDB Free from pausing, and deletes past days' and weeks' search
+    # counts, so they go even on a day nobody searches.
     if time.monotonic() - _health[0] > 30:
         try:
             graph.run(graph.HEARTBEAT)
-            graph.run(graph.FORGET_SEARCH_COUNTS, day=datetime.date.today().isoformat())
+            _forget_old_counts(datetime.date.today().isoformat(), datetime.datetime.now(datetime.timezone.utc))
             _health[:] = [time.monotonic(), True]
         except Exception:
             log.exception("database check failed")
@@ -269,20 +285,31 @@ def search_route(body: SearchRequest, request: Request) -> StreamingResponse:
     ip = request.headers.get("x-client-ip", "unknown")
     if not allow(ip):
         raise ApiError(429, "rate_limited", "Too many searches. Try again in a minute.", retry_after=60)
-    if searches_today(ip) > config.SEARCH_RATE_PER_DAY:
-        raise ApiError(429, "daily_limit", f"You have used today's {config.SEARCH_RATE_PER_DAY} searches. "
+    # The web app sends a device id only from a cookie it sealed itself. Without one there is no
+    # visitor to count, so nothing is searched: a shared count would be extra searches for whoever drops the cookie.
+    device = request.headers.get("x-device-id", "")
+    if not _ID.fullmatch(device):
+        raise ApiError(403, "device_required", "Your browser did not send the cookie that counts searches. "
+                       "Try again, or reload the page.")
+    now = datetime.datetime.now(datetime.timezone.utc)
+    day_over, week_over = count_search(ip, device, now)
+    if week_over:
+        monday = _next_monday(now)
+        raise ApiError(429, "weekly_limit", f"You have used this week's {config.SEARCH_RATE_PER_WEEK} searches. "
+                       f"They start again on Monday {monday.day} {monday:%B} at midnight UTC.",
+                       retry_after=int((monday - now).total_seconds()) + 1)
+    if day_over:
+        raise ApiError(429, "daily_limit", f"Today's {config.SEARCH_RATE_PER_DAY} searches from your network are used up. "
                        "They start again at midnight UTC.", retry_after=_until_tomorrow())
     question = body.q
 
     def events():
         try:
-            results = search(question, body.mode)
-            yield _event("results", results)
-            for piece in synthesize.answer(question, results):
-                yield _event("answer", {"text": piece})
+            for name, data in answers.respond(question, body.mode):
+                yield _event(name, data)
             yield _event("done", {})
-        except llm.BudgetExceeded:
-            yield _event("error", {"code": "budget_exceeded", "message": "Today's search budget is used up."})
+        except llm.BudgetExceeded as exc:
+            yield _event("error", {"code": "budget_exceeded", "message": str(exc)})
         except Exception:
             log.exception("search failed")
             yield _event("error", {"code": "internal_error", "message": "Search failed. Try again."})

@@ -5,3 +5,6 @@ __pycache__/
 service/.venv/
 corpus/eval/
 service/.cache/
+
+# A larger generated corpus: made again from the seed with corpus/generate.py --people
+corpus-pilot/

@@ -9,19 +9,23 @@ import uuid
 from pathlib import Path
 
 from . import config, graph, llm, storage
-from .ingest import job
+from .ingest import batch, job
 from .ingest.upsert import refresh_embeddings
 from .search import synthesize
 from .search.retrieve import search
 from .text import skill_id
 
 
-def ingest_dir(root: Path, only: tuple[str, ...] = ("",)) -> dict:
-    """Ingest every supported file under `root` (or its `only` subfolders) through the API's pipeline."""
-    files = sorted(
+def _files(root: Path, only: tuple[str, ...] = ("",)) -> list[Path]:
+    return sorted(
         p for sub in only for p in (root / sub).rglob("*")
         if p.is_file() and p.suffix.lower() in config.ALLOWED_TYPES
     )
+
+
+def ingest_dir(root: Path, only: tuple[str, ...] = ("",)) -> dict:
+    """Ingest every supported file under `root` (or its `only` subfolders) through the API's pipeline."""
+    files = _files(root, only)
     job_id = uuid.uuid4().hex
     job.run_job(job_id, [job.Item(p.relative_to(root).as_posix(), None, p.read_bytes) for p in files])
     return job.status(job_id)
@@ -84,9 +88,9 @@ def _p95(values: list[float]) -> float:
 def evaluate(corpus: Path) -> dict:
     """Ingest the corpus (a no-op when already ingested) and measure PRD section 8."""
     truth = corpus / "truth"
-    spend_before = llm.spent_today()
+    spend_before = llm.spent_total()
     ingest = ingest_dir(corpus, only=("resumes", "generated"))
-    ingest_spend = llm.spent_today() - spend_before
+    ingest_spend = llm.spent_total() - spend_before
 
     subjects = {r["doc"]: r["person"] for r in graph.run(graph.EVAL_SUBJECTS)}
     mentions = {(r["doc"], r["surface"]): r["person"] for r in graph.run(graph.EVAL_MENTIONS)}
@@ -95,6 +99,7 @@ def evaluate(corpus: Path) -> dict:
         "model": config.CLAUDE_MODEL,
         "embedModel": config.EMBED_MODEL,
         "ingest": {"counts": ingest["counts"], "modelSpendUsd": round(ingest_spend, 4)},
+        "size": graph.run(graph.SIZE)[0],
         "totals": graph.run(graph.EVAL_TOTALS)[0],
         "identity": identity_scores(json.loads((truth / "people.json").read_text()), subjects, mentions),
     }
@@ -114,7 +119,7 @@ def evaluate(corpus: Path) -> dict:
     planted_in_results = 0
 
     queries = json.loads((truth / "queries.json").read_text())
-    spend_before = llm.spent_today()
+    spend_before = llm.spent_total()
     for mode in ("hybrid", "vector"):
         recalls: dict[str, list[float]] = {}
         to_results, to_answer, abstained, bad_citations = [], [], [], 0
@@ -146,12 +151,16 @@ def evaluate(corpus: Path) -> dict:
             report[mode]["p95SecondsToAnswer"] = round(_p95(to_answer), 2)
             report[mode]["citationsNotInEvidence"] = bad_citations
     report["injection"] = {"plantedSkillLinks": planted_skills, "plantedPeopleInResults": planted_in_results}
-    report["searchModelSpendUsd"] = round(llm.spent_today() - spend_before, 4)
+    report["searchModelSpendUsd"] = round(llm.spent_total() - spend_before, 4)
 
     out = corpus / "eval" / f"{report['date']}.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(report, indent=2))
     return report
+
+
+def _spend() -> dict:
+    return {"spentTodayUsd": round(llm.spent_today(), 4), "spentTotalUsd": round(llm.spent_total(), 4)}
 
 
 def main() -> None:
@@ -162,6 +171,8 @@ def main() -> None:
     p = sub.add_parser("init-storage", help="create the bucket and allow the web origin to upload")
     p.add_argument("--origin", required=True, help="web app origin, e.g. http://localhost:3000")
     p = sub.add_parser("ingest-dir", help="ingest every PDF, TXT, and MD file under a folder")
+    p.add_argument("dir", type=Path)
+    p = sub.add_parser("read-batch", help="read a folder's documents at half price, for the ingest-dir or eval that follows")
     p.add_argument("dir", type=Path)
     p = sub.add_parser("eval", help="ingest a corpus and score it against corpus/truth")
     p.add_argument("corpus", type=Path)
@@ -178,14 +189,17 @@ def main() -> None:
         print("bucket ready")
     elif args.command == "ingest-dir":
         result = ingest_dir(args.dir)
-        print(json.dumps({"counts": result["counts"], "modelSpendUsd": round(llm.spent_today(), 4)}))
+        # Nodes and relationships are what AuraDB Free limits: 200,000 and 400,000.
+        print(json.dumps({"counts": result["counts"], **graph.run(graph.SIZE)[0], **graph.run(graph.EVAL_TOTALS)[0], **_spend()}))
         for doc in result["documents"]:
             if doc["status"] == "failed":
                 print(f"failed: {doc['path']}: {doc['error']}")
+    elif args.command == "read-batch":
+        print(json.dumps({**batch.read_folder(args.dir, _files(args.dir)), **_spend()}))
     elif args.command == "eval":
         print(json.dumps(evaluate(args.corpus), indent=2))
     elif args.command == "reembed":
-        print(json.dumps({**reembed(), "modelSpendUsd": round(llm.spent_today(), 4)}))
+        print(json.dumps({**reembed(), **_spend()}))
     elif args.command == "delete-document":
         print("deleted" if graph.delete_document(args.id) else "no such document")
 

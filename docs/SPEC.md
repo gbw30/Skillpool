@@ -172,12 +172,12 @@ reject if the timestamp is more than 5 minutes off, constant-time compare. Defin
 
 ```
 web/                  Next.js 16 app
-  proxy.ts            sends anyone without the access cookie to /access (R22)
+  proxy.ts            sends anyone without the access cookie to /access (R22), and sets the device cookie
   app/                pages: /, /search, /person/[id], /upload, /access
   app/api/[...path]/  one route handler: allowlisted, signed proxy to the service (BFF)
   app/api/access/     trades the access code for the cookie
   components/         shared pieces; landing/ holds the 3D graph (three.js, loaded only on /)
-  lib/                service.ts (signing, upload gate), access.ts (site access code),
+  lib/                service.ts (signing, upload gate), access.ts (site access code, device cookie),
                       api.ts (browser types and helpers),
                       graph.ts (graph layout), mock.ts (canned service for `npm run dev:mock`)
 service/
@@ -214,6 +214,15 @@ Marketing, Sales and Partnerships, Finance, People, and Customer Support. It is 
 from a seed and calls no model: the text is templated and the structure is decided by code, so
 the ground truth is exact. The generator checks its own output (every labelled name is written
 in its document; every planted tool appears only where the truth says) and fails otherwise.
+
+The hosted demo uses the corpus described here. `--people N --out <folder>` writes the same company
+at another size: ten more fields of work (`corpus/fields.py`), one project for every five people and
+two project emails for every person, in twelve kinds. At 1,000 people that is 4,480 documents; at
+5,000, 22,225. By a count from the truth files (within 15% on the corpus below), the graphs come to about
+11,000 nodes and 32,000 relationships, and 53,000 and 159,000; both fit AuraDB Free by count. Neither
+has been ingested yet, so time, storage and search quality at that size are unmeasured. Reading
+them as batches should cost about $1.65 and $8.20: the same estimate gives $0.14 for the corpus below,
+whose documents cost $0.29 at full price.
 
 - 136 people (13 per team, plus the three look-alike pairs below), each with a resume in one of four layouts: a classic sectioned PDF,
   a skills-first profile PDF, a Markdown resume with a skills table, and a plain-text resume
@@ -468,6 +477,22 @@ tier could bring ingestion to zero, with rate limits; switching is a change in `
 Hosting is expected to fit free or lowest paid tiers (Vercel, a small always-on container for the
 service, AuraDB Free, a few MB in a bucket). Tier limits are listed in section 14 to confirm.
 
+What a search costs does not grow with the corpus: the model reads the question, then at most five
+people with three passages of 480 characters each. The evaluation came to about $0.0008 a question.
+What grows with the corpus is ingestion. Two things keep both down:
+
+- `skillpool read-batch` sends what fits the budget left and reads documents through the Message Batches API at half price
+  (`ingest/batch.py`) and puts the answers in the extraction cache.
+- A finished answer is stored for 7 days (`Answer` nodes, `search/answers.py`), and the same question
+  gets it back with no call to Claude or Voyage. The key is an HMAC of the question, the models and
+  the prompts, so the question is not kept, though an answer can repeat words from it. Every stored answer is deleted when documents are
+  written, removed or re-embedded. A repeated question still counts towards the visitor's limits.
+
+Looked at and left out. Prompt caching: the shared instructions are short, so by the list prices it
+would save about 5% of a search, and only within five minutes of another. Matching skill names in
+the question without the model: it would save a fraction of a tenth of a cent and could miss skills
+that are phrased differently.
+
 Haiku 5.5 constraints that affect the code:
 - Sampling parameters at non-default values are rejected. The original's `temperature: 0` must go.
 - Reasoning is on by default and billed as output. Set effort to `low` for extraction and query
@@ -492,7 +517,8 @@ Haiku 5.5 constraints that affect the code:
 | `SITE_ACCESS_CODE` | web | R22. Unset: a development server is open, a production build is locked |
 | `UPLOADS_ENABLED`, `UPLOAD_ACCESS_CODE` | web | R18. Unless `true`, `/upload` redirects to the landing page and nothing links to it |
 | `SOURCE_BASE_URL` | service | optional: where documents loaded with `ingest-dir` are published, so "Open source" can link to them |
-| `DAILY_MODEL_BUDGET_USD`, `SEARCH_RATE_PER_MIN`, `SEARCH_RATE_TOTAL_PER_MIN`, `SEARCH_RATE_PER_DAY` | service | R19 |
+| `DAILY_MODEL_BUDGET_USD`, `TOTAL_MODEL_BUDGET_USD` | service | R19. Defaults 10 and 30; ingestion and search together, per database |
+| `SEARCH_RATE_PER_MIN`, `SEARCH_RATE_TOTAL_PER_MIN`, `SEARCH_RATE_PER_WEEK`, `SEARCH_RATE_PER_DAY` | service | R19 |
 | `READ_RATE_PER_MIN`, `READ_RATE_TOTAL_PER_MIN` | service | limits on signed GET requests; defaults 60 and 600 |
 | `EXTRACT_CACHE_DIR` | service | optional, local runs: a folder that keeps each document's extraction so a repeated ingest makes no second Claude call |
 
@@ -519,6 +545,14 @@ Haiku 5.5 constraints that affect the code:
   one process's memory, so use a long random code. Wrong upload codes are counted the same way.
   A refusal carries `Retry-After`.
   `DELETE /api/access` signs a browser out.
+- Device cookie: `proxy.ts` gives a signed-in browser without a valid one a random id, sealed with
+  an HMAC keyed by `SERVICE_SIGNING_SECRET` (not the access code, which every visitor knows). It
+  has the same flags as the access cookie (`__Host-skillpool_device` in production) and lasts until
+  Monday 00:00 UTC, when the weekly count starts again. Signing out keeps it, or signing in again
+  would give five more searches. The API route sends the service the id as `x-device-id` only if
+  the seal holds, and never passes on a header of that name from the browser. A search with no
+  valid id is refused with 403 `device_required` and not counted; the refusal sets a new cookie for
+  the next try. No browser fingerprinting.
 - Browser: every response carries a content security policy (no other site's scripts, frames or
   requests; this site cannot be framed), `nosniff`, `no-referrer`, `noindex`, and HSTS in
   production (`web/next.config.ts`). Inline scripts and styles are allowed because prerendered
@@ -544,10 +578,14 @@ Haiku 5.5 constraints that affect the code:
   person's name or title on record, cannot claim someone's email under another name, every
   claim shows the document it came from, and a document can be deleted. Keep uploads off on a
   hosted demo unless they are being shown.
-- Spend: a rate limit per address and for everyone together, a daily search limit per address
-  (`SEARCH_RATE_PER_DAY`), and a daily budget counter in the service. The daily count is stored
-  in the graph under the day and an HMAC of the address keyed with the signing secret, never the
-  address itself, and earlier days are deleted. Signed GET requests have their own per-minute
+- Spend: a rate limit per address and for everyone together, a weekly search limit per visitor
+  (`SEARCH_RATE_PER_WEEK`, default 5; the address and the device id together, over the ISO week in
+  UTC), a daily one per address (`SEARCH_RATE_PER_DAY`), and a budget counter in the service, per day and in total.
+  Both counts are stored in the graph under the day or week and an HMAC keyed with the signing
+  secret, never the address or id itself, and are deleted once that day or week has passed. One
+  query checks and counts both, and a search that either limit refuses uses up neither. A search
+  that fails after that is still counted. Clearing cookies or changing network gives a visitor five
+  more, so what one address can really reach is the daily limit. Signed GET requests have their own per-minute
   limits; every 429 carries `Retry-After`. `/healthz` is unsigned, so it asks the database at
   most every 30 seconds; each check writes a timestamp (one `Heartbeat` node), because AuraDB
   Free pauses after 72 hours of inactivity and Neo4j's FAQ counts only writes. A request that
@@ -555,8 +593,8 @@ Haiku 5.5 constraints that affect the code:
   answers 200 with `database: false`, and a failure after a search's stream has begun is still
   "Search failed". An answer the reader abandons is charged like a finished one. The budget total is
   stored in the graph and survives restarts. `shortcut:` the rate limit is in memory, and each
-  process reads the stored total once a day; use a shared store and read the total on every
-  check if the service runs more than one instance. The client address is the first
+  process sees what others have spent only when it next charges; use a shared store and read the
+  totals on every check if the service runs more than one instance. The client address is the first
   `x-forwarded-for` entry, which Vercel overwrites itself; behind any other proxy, confirm it
   does the same or the per-IP limit can be bypassed (the daily budget still holds).
 - Notices and standards: `/privacy` (what is kept and who receives questions), a footer that

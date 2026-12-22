@@ -38,12 +38,17 @@ EMBED_MODEL, EMBED_DIM, PRICE_EMBED, _SEARCH_FLOOR, _SKILL_FLOOR = EMBEDDERS[EMB
 
 # USD per million tokens, for the spend counter. Update when prices change.
 PRICE_IN, PRICE_OUT = 0.10, 0.50
-DAILY_MODEL_BUDGET_USD = _float("DAILY_MODEL_BUDGET_USD", 5.0)
+BATCH_PRICE = 0.5  # what a call sent through the Message Batches API costs, as a share of the prices above
+# Ingestion and search together, counted per database: two databases keep two separate totals.
+DAILY_MODEL_BUDGET_USD = _float("DAILY_MODEL_BUDGET_USD", 10.0)
+TOTAL_MODEL_BUDGET_USD = _float("TOTAL_MODEL_BUDGET_USD", 30.0)  # over all days, never reset
 SEARCH_RATE_PER_MIN = int(os.environ.get("SEARCH_RATE_PER_MIN", "20"))  # per client address
 # For everyone together. The address is whatever the web host reports, and not every host reports it honestly.
 SEARCH_RATE_TOTAL_PER_MIN = int(os.environ.get("SEARCH_RATE_TOTAL_PER_MIN", "120"))
-# Per address per day, kept in the graph so it survives a restart. A recruiter tries 5 to 15
-# questions; 20 leaves room for people who share an office address.
+# Per visitor (address and device together) per calendar week, UTC. Kept in the graph, like the next one.
+SEARCH_RATE_PER_WEEK = int(os.environ.get("SEARCH_RATE_PER_WEEK", "5"))
+# Per address per day, whatever the device: what holds when a visitor clears the device cookie.
+# 20 leaves room for people who share an office address.
 SEARCH_RATE_PER_DAY = int(os.environ.get("SEARCH_RATE_PER_DAY", "20"))
 # Every signed GET (graph, person, documents, stats): no model call, but each reaches the database.
 READ_RATE_PER_MIN = int(os.environ.get("READ_RATE_PER_MIN", "60"))
@@ -88,6 +93,7 @@ RRF_K = 60
 TOP_PEOPLE = 10
 ANSWER_PEOPLE = 5  # the written answer sees only these; lower-ranked people's passages are not valid citations
 EVIDENCE_PER_PERSON = 3
+ANSWER_CACHE_DAYS = 7  # a repeated question gets its stored answer, with no model call
 
 GRAPH_VIEW_LINKS = 600  # most links of each kind sent to the landing page's graph
 
