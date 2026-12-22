@@ -218,11 +218,26 @@ in its document; every planted tool appears only where the truth says) and fails
 The hosted demo uses the corpus described here. `--people N --out <folder>` writes the same company
 at another size: ten more fields of work (`corpus/fields.py`), one project for every five people and
 two project emails for every person, in twelve kinds. At 1,000 people that is 4,480 documents; at
-5,000, 22,225. By a count from the truth files (within 15% on the corpus below), the graphs come to about
-11,000 nodes and 32,000 relationships, and 53,000 and 159,000; both fit AuraDB Free by count. Neither
-has been ingested yet, so time, storage and search quality at that size are unmeasured. Reading
-them as batches should cost about $1.65 and $8.20: the same estimate gives $0.14 for the corpus below,
-whose documents cost $0.29 at full price.
+5,000, 22,225. The larger sizes are for local databases so
+far; the hosted demo still has the corpus below.
+
+The 1,000-person corpus was read, loaded and evaluated on 2026-12-22 (local Neo4j 5.26, Claude Haiku
+5.5, `voyage-4-lite`, 78 questions):
+
+| Measure | 1,000 people |
+|---|---|
+| Recall@10: all, multi-hop, unstructured, direct | 0.95, 0.95, 0.95, 0.95 (text similarity alone: 0.26, 0.25, 0.15, 0.49) |
+| Identity precision and recall | 1.00 and 0.98 |
+| Citations that do not resolve; planted instructions that took effect | 0; 0 |
+| "No one qualifies" answered as such | 4 of 5: "LabVIEW" brings up laboratory technicians by text similarity. The written answer says none of them lists it |
+| p95 to ranked results, to complete answer | 1.1 s, 7.6 s |
+| Model cost: `read-batch`, then `ingest-dir`, then the evaluation | $1.79, $0.08, $0.05 |
+| Time: `read-batch`, then `ingest-dir` | 11 minutes, 34 minutes |
+| Graph | 11,145 nodes, 39,462 relationships, 120 MB of store files |
+
+Time per document did not grow with the graph. Five times that, for 5,000 people, is about $9.30, 3
+hours, 55,000 nodes, 196,000 relationships and 600 MB: inside AuraDB Free's limits, but not measured.
+Loading over the network into AuraDB is far slower (377 documents took 35 minutes).
 
 - 136 people (13 per team, plus the three look-alike pairs below), each with a resume in one of four layouts: a classic sectioned PDF,
   a skills-first profile PDF, a Markdown resume with a skills table, and a plain-text resume
