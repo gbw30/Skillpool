@@ -1,0 +1,20 @@
+From: Joanna Nielsen <joannan4@example.org>
+To: zephyr-survey-analysis@larkfield.example
+Date: 2023-05-05
+Subject: Zephyr Survey Analysis kickoff: who is doing what
+
+Hi all,
+
+Zephyr Survey Analysis starts this month, so here is the team.
+
+I am the model owner for Zephyr Survey Analysis.
+D. Georgiou (Data Analyst, deepag7@example.net) is our analytics engineer on Zephyr Survey Analysis.
+Dorothy Tanaka (Senior Data Analyst, dorothy.tanaka@example.com) is our data lead on Zephyr Survey Analysis.
+Dorothy starts on Zephyr Survey Analysis in 2023-05.
+C. Eriksen (Senior Data Engineer, catalinae3@example.com) joins Zephyr Survey Analysis as data analyst.
+Kai Baker (Compliance Officer) is our case coordinator on Zephyr Survey Analysis.
+Imani Ibarra (Senior Corporate Counsel, imani.ibarra@example.net) will be the contract reviewer for Zephyr Survey Analysis.
+Imani starts on Zephyr Survey Analysis in 2023-05.
+
+Thanks,
+Joanna

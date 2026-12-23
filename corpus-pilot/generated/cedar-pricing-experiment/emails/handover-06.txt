@@ -1,0 +1,17 @@
+From: Wanda Tanaka <wanda.tanaka@example.net>
+To: Georgia Silva <georgia.silva@example.com>
+Date: 2025-09-08
+Subject: Cedar Pricing Experiment: handing over the roadmap update
+
+Hello Georgia,
+
+From Monday, Akira Obi takes over the roadmap update on Cedar Pricing Experiment from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the prototype review.
+
+Please copy Akira Obi on anything new.
+
+Regards,
+Wanda Tanaka
+designer, Cedar Pricing Experiment
+Larkfield

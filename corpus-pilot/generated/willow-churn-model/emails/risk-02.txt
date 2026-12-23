@@ -1,0 +1,17 @@
+From: Liam Aguilar <liam.aguilar@example.net>
+To: Anika Nielsen <anika.nielsen@example.org>
+Date: 2023-02-23
+Subject: Willow Churn Model: one risk to watch
+
+Hi Anika,
+
+One thing on Willow Churn Model worries me. We depend on the data quality checks, and only Gustavo Kato knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Best,
+Liam Aguilar
+data analyst, Willow Churn Model
+Larkfield

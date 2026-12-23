@@ -1,0 +1,15 @@
+From: Goran Diaz <goran.diaz@example.net>
+To: Maria Bose <mariab2@example.net>
+Date: 2023-06-03
+Subject: Yarrow Assay Validation: new date for the protocol revision
+
+Hi Maria,
+
+We will be four days late with the protocol revision for Yarrow Assay Validation. The supplier sent the wrong file and we only noticed today.
+
+Ibrahim Flores is on the phone with them now. Nothing else moves, the calibration run included.
+
+Thanks,
+Goran Diaz
+principal investigator, Yarrow Assay Validation
+Larkfield

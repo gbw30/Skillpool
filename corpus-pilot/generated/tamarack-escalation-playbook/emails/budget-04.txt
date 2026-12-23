@@ -1,0 +1,17 @@
+From: Paolo Zamora <paoloz4@example.org>
+To: Ximena Mbeki <xmbeki18@example.org>
+Date: 2023-12-03
+Subject: Tamarack Escalation Playbook: budget question
+
+Hi Ximena,
+
+The Tamarack Escalation Playbook budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the escalation path: twice the hours we planned.
+
+P. Navarro and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the handoff notes?
+
+Regards,
+Paolo Zamora
+escalation owner, Tamarack Escalation Playbook
+Larkfield

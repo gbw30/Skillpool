@@ -1,0 +1,21 @@
+From: Paolo Zamora <paoloz4@example.org>
+To: Karim Gupta <kgupta15@example.net>
+Date: 2023-04-06
+Subject: Tamarack Escalation Playbook: what we decided
+
+Hello Karim,
+
+To confirm what we agreed about Tamarack Escalation Playbook today:
+
+- Priya Navarro owns the help article backlog until the end of the project.
+
+- I own the escalation path.
+
+- Nothing changes on the SQL side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Paolo Zamora
+escalation owner, Tamarack Escalation Playbook
+Larkfield

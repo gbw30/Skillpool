@@ -1,0 +1,17 @@
+From: Sergio Bose <sergio.bose@example.com>
+To: Miguel Reyes <miguelr2@example.org>
+Date: 2023-07-02
+Subject: Walnut Ethics Training: handing over the clause library
+
+Hello Miguel,
+
+From Monday, Vikram Tanaka takes over the clause library on Walnut Ethics Training from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the risk memo.
+
+Please copy Vikram Tanaka on anything new.
+
+Regards,
+Sergio Bose
+operations analyst, Walnut Ethics Training
+Larkfield

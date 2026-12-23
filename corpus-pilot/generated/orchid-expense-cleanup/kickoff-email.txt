@@ -1,0 +1,15 @@
+From: Irina Mazur <imazur97@example.org>
+To: orchid-expense-cleanup@larkfield.example
+Date: 2024-04-05
+Subject: Orchid Expense Cleanup kickoff: who is doing what
+
+Hi all,
+
+Orchid Expense Cleanup starts this month, so here is the team.
+
+I am the budget owner for Orchid Expense Cleanup.
+Anton Park (Senior Accountant, anton.park@example.com) will be the analyst for Orchid Expense Cleanup.
+Nikhil Goldberg (Senior Accountant) joins Orchid Expense Cleanup as finance lead.
+
+Thanks,
+Irina

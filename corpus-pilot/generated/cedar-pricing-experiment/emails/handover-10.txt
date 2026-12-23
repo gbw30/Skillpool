@@ -1,0 +1,17 @@
+From: Emeka Ueda <emekau3@example.org>
+To: Akira Obi <akira.obi@example.net>
+Date: 2025-07-20
+Subject: Cedar Pricing Experiment: handing over the interview guide
+
+Hello Akira,
+
+From Monday, Otto Obi takes over the interview guide on Cedar Pricing Experiment from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the prototype review.
+
+Please copy Otto Obi on anything new.
+
+Best,
+Emeka Ueda
+product lead, Cedar Pricing Experiment
+Larkfield

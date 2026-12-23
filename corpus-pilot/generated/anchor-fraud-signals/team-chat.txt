@@ -1,0 +1,7 @@
+#anchor-fraud-signals channel, exported 2023-09-08
+
+[09:02] Catalina Eriksen: does anyone have the latest copy of the metric definitions?
+[09:05] Darius Andersson: thanks. the SQL piece for Anchor Fraud Signals is nearly there.
+[09:08] Catalina Eriksen: Darius, can you look at the dashboard review after that?
+[09:11] Darius Andersson: yes, will do.
+[09:14] Naomi Richter: reminder that the Anchor Fraud Signals review is on Thursday. Catalina is presenting.

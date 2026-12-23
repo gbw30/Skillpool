@@ -1,0 +1,23 @@
+Dalia Murphy
+dalia.murphy@example.net
+
+I'm a DevOps Engineer based in Tampa.
+
+Where I've worked
+
+I joined Mistral Telecom in 2019 as a DevOps Engineer. I moved a legacy system to a new platform and cut deploy time in half, leaning on Linux. I mentored two junior colleagues through their first year. I built and ran services that handled millions of requests a day, mostly in Java.
+
+I joined Obsidian Games in 2016 as a Backend Engineer and stayed until 2019. I handled a key vendor relationship and renegotiated the contract. I wrote the deploy tooling the rest of the team uses, built on Docker.
+
+What I'm good at
+
+I'd call myself an expert in Go, Jenkins and Carbon Accounting. I'm advanced in Docker, AWS, Linux and Java. I'm at an intermediate level in Lean Manufacturing. I'm a beginner in PostgreSQL.
+
+Education
+
+I studied Computer Science at Northfield Polytechnic (BSc, 2014).
+I also hold the ITIL Foundation.
+
+On the side
+
+Hackathon Entry: a side project I built in my own time.

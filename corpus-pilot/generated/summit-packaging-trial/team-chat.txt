@@ -1,0 +1,7 @@
+#summit-packaging-trial channel, exported 2025-12-09
+
+[09:02] Alejandro Mazur: does anyone have the latest copy of the downtime log?
+[09:05] Ivan Jensen: thanks. the Quality Control piece for Summit Packaging Trial is nearly there.
+[09:08] Alejandro Mazur: Ivan, can you look at the changeover checklist after that?
+[09:11] Ivan Jensen: can it wait until tomorrow? I am out this afternoon.
+[09:14] Yusuf Vargas: reminder that the Summit Packaging Trial review is on Thursday. Alejandro is presenting.

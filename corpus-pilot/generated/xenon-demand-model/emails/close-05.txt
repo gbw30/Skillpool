@@ -1,0 +1,17 @@
+From: Maria Fujita <maria.fujita@example.com>
+To: Emeka Jimenez <emeka.jimenez@example.com>
+Date: 2025-11-15
+Subject: Xenon Demand Model: closing out
+
+Hello Emeka,
+
+We are nearly done with Xenon Demand Model. What is left is the model evaluation, which Sofia Morales will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Regards,
+Maria Fujita
+analytics engineer, Xenon Demand Model
+Larkfield

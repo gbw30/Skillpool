@@ -1,0 +1,15 @@
+From: Chidi Murphy <chidi.murphy@example.net>
+To: Hana Alvarez <hanaa1@example.com>
+Date: 2023-11-05
+Subject: Nimbus Search Redesign: moving the review
+
+Hi Hana,
+
+Can we move the Nimbus Search Redesign review to the afternoon? K. Nkosi is travelling in the morning and should be there.
+
+I would like twenty minutes on the app store submission and the rest on the component audit.
+
+Regards,
+Chidi Murphy
+QA lead, Nimbus Search Redesign
+Larkfield

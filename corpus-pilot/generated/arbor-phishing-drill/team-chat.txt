@@ -1,0 +1,7 @@
+#arbor-phishing-drill channel, exported 2024-08-12
+
+[09:02] Sofia Gupta: quick update: I finished the vendor review yesterday.
+[09:05] Paolo Zamora: thanks. the AWS piece for Arbor Phishing Drill is nearly there.
+[09:08] Sofia Gupta: Paolo, can you look at the incident drill after that?
+[09:11] Paolo Zamora: sure, after lunch.
+[09:14] Wei Takahashi: reminder that the Arbor Phishing Drill review is on Thursday. Sofia is presenting.

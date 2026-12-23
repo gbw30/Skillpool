@@ -1,0 +1,17 @@
+From: Yusuf Wang <ywang53@example.org>
+To: Theo Baker <theo.baker@example.org>
+Date: 2024-02-05
+Subject: Crane Checkout Interviews: stuck on the roadmap update
+
+Hi Theo,
+
+I am blocked on the roadmap update for Crane Checkout Interviews. I need a decision from you before Thursday, or we lose the week.
+
+Hiroshi Olsen has the background if you want a second opinion.
+
+The choice is between waiting for the full numbers and going ahead with what we have. I would go ahead.
+
+Regards,
+Yusuf Wang
+product lead, Crane Checkout Interviews
+Larkfield

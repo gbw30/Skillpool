@@ -1,0 +1,17 @@
+From: Theo Varga <tvarga38@example.net>
+To: Mateo Khan <mateo.khan@example.net>
+Date: 2025-04-15
+Subject: Dune Generator Installation: one risk to watch
+
+Hi Mateo,
+
+One thing on Dune Generator Installation worries me. We depend on the permit package, and only Lars Barros knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Regards,
+Theo Varga
+program owner, Dune Generator Installation
+Larkfield

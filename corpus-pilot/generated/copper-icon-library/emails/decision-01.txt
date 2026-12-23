@@ -1,0 +1,21 @@
+From: Marcus Tran <mtran24@example.org>
+To: Ursula Yamamoto <ursulay7@example.org>
+Date: 2025-06-06
+Subject: Copper Icon Library: what we decided
+
+Hello Ursula,
+
+To confirm what we agreed about Copper Icon Library today:
+
+- F. Park owns the interview guide until the end of the project.
+
+- I own the roadmap update.
+
+- Nothing changes on the Prototyping side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Marcus Tran
+researcher, Copper Icon Library
+Larkfield

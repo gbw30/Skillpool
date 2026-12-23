@@ -1,0 +1,15 @@
+From: Georgia Cabrera <georgia.cabrera@example.com>
+To: quartz-press-retrofit@larkfield.example
+Date: 2023-02-01
+Subject: Quartz Press Retrofit kickoff: who is doing what
+
+Hi all,
+
+Quartz Press Retrofit starts this month, so here is the team.
+
+I am the maintenance lead for Quartz Press Retrofit.
+miguel.greco@example.com (Senior Maintenance Technician) is our process owner on Quartz Press Retrofit.
+E. Schneider (Maintenance Technician, emeka.schneider@example.org) is our line lead on Quartz Press Retrofit.
+
+Thanks,
+Georgia

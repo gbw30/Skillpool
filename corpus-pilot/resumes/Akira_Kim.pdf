@@ -1,0 +1,63 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (skillpool)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 <<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+>>
+>>
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Contents 5 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 1108
+>>
+stream
+BT /F1 10 Tf 12 TL 54 728 Td (Akira Kim - Frontend Engineer) Tj T* (Contact: akira.kim@example.net, 555-0168) Tj T* (Location: Tampa) Tj T* T* (Core skills) Tj T* (Expert: React, Swift, Copywriting) Tj T* (Advanced: JavaScript) Tj T* (Intermediate: GraphQL, Vue, Kotlin) Tj T* (Beginner: CSS) Tj T* T* (Career history) Tj T* (2019 to present: Frontend Engineer, Mistral Telecom) Tj T* (    Shipped features used by thousands of customers every week, mostly in Kotlin.) Tj T* (    Worked with three other departments on a company-wide deadline and hit it.) Tj T* (    Set up the test suite and brought flaky tests under control.) Tj T* (2016 to 2019: Frontend Engineer, Pinebridge Health) Tj T* (    Wrote the documentation new joiners still start with.) Tj T* (    Rebuilt the signup flow and raised completion by a fifth, using React.) Tj T* (2014 to 2016: Frontend Engineer, Emberline Retail) Tj T* (    Trained the wider team on a new process.) Tj T* (    Paired with designers to turn mockups into working screens.) Tj T* T* (Education: BA in Software Engineering, University of Westmarch, 2012) Tj T* ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000166 00000 n 
+0000000374 00000 n 
+trailer
+<<
+/Size 6
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+1534
+%%EOF

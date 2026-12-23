@@ -1,0 +1,17 @@
+From: Benedikt Zamora <benediktz2@example.com>
+To: robin-press-tour@larkfield.example
+Date: 2024-01-06
+Subject: Robin Press Tour kickoff: who is doing what
+
+Hi all,
+
+Robin Press Tour starts this month, so here is the team.
+
+I am the editor for Robin Press Tour.
+Fatima Yang (Senior Journalist) will be the community contact for Robin Press Tour.
+gabriela.castillo@example.com (Senior Video Producer) joins Robin Press Tour as press lead.
+Zanele Mwangi (Journalist, zanelem1@example.org) is our producer on Robin Press Tour.
+Paolo Novak (Electrician) joins Robin Press Tour as site lead.
+
+Thanks,
+Benedikt

@@ -1,0 +1,7 @@
+#falcon-cost-cleanup channel, exported 2024-10-05
+
+[09:02] Amara Baker: morning. the load test plan is done on my side.
+[09:04] Hassan Torres: thanks. the Go piece for Falcon Cost Cleanup is nearly there.
+[09:06] Amara Baker: Hassan, can you look at the capacity forecast after that?
+[09:08] Hassan Torres: sure, after lunch.
+[09:10] Ursula Kumar: reminder that the Falcon Cost Cleanup review is on Thursday. Amara is presenting.

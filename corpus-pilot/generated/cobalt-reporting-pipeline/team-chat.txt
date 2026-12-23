@@ -1,0 +1,7 @@
+#cobalt-reporting-pipeline channel, exported 2024-11-03
+
+[09:02] Wei Nielsen: morning. the data backfill is done on my side.
+[09:05] Lars Tran: thanks. the dbt piece for Cobalt Reporting Pipeline is nearly there.
+[09:08] Wei Nielsen: Lars, can you look at the metric definitions after that?
+[09:11] Lars Tran: can it wait until tomorrow? I am out this afternoon.
+[09:14] Salma Larsen: reminder that the Cobalt Reporting Pipeline review is on Thursday. Wei is presenting.

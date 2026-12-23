@@ -1,0 +1,19 @@
+From: Gareth Ibarra <gibarra20@example.net>
+To: nectar-forecast-refresh@larkfield.example
+Date: 2025-03-07
+Subject: Nectar Forecast Refresh kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Nectar Forecast Refresh. This is who is on it.
+
+I am the finance lead for Nectar Forecast Refresh.
+Diego Ortiz (Planning Manager) is our budget owner on Nectar Forecast Refresh.
+Ruth Walker (Senior Planning Manager) joins Nectar Forecast Refresh as analyst.
+Ruth starts on Nectar Forecast Refresh in 2025-03.
+Wanda Contreras (Senior Accountant, wanda.contreras@example.org) joins Nectar Forecast Refresh as controller.
+Vasquez, Ahmed (Analytical Chemist) will be the principal investigator for Nectar Forecast Refresh.
+Lorenzo Zamora (Senior Research Scientist) joins Nectar Forecast Refresh as bench lead.
+
+Thanks,
+Gareth

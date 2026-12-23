@@ -1,0 +1,21 @@
+From: Sunita Andersson <sunita.andersson@example.net>
+To: Ravi Rahman <ravir3@example.com>
+Date: 2024-02-25
+Subject: Umbra Data Platform: what we decided
+
+Hello Ravi,
+
+To confirm what we agreed about Umbra Data Platform today:
+
+- Deepa Georgiou owns the data quality checks until the end of the project.
+
+- I own the model evaluation.
+
+- Nothing changes on the BigQuery side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Sunita Andersson
+data analyst, Umbra Data Platform
+Larkfield

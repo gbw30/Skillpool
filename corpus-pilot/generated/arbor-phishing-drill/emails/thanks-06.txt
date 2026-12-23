@@ -1,0 +1,17 @@
+From: Wei Takahashi <wei.takahashi@example.net>
+To: Paolo Zamora <paoloz4@example.org>
+Date: 2024-02-01
+Subject: Arbor Phishing Drill: thank you
+
+Dear Paolo,
+
+Thank you for the incident drill last week. It got Arbor Phishing Drill over the hardest part.
+
+S. Gupta told me how late you stayed. Please take Friday afternoon off.
+
+I have said the same to your manager.
+
+Thanks,
+Wei Takahashi
+security lead, Arbor Phishing Drill
+Larkfield

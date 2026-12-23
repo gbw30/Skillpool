@@ -1,0 +1,63 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (skillpool)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 <<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+>>
+>>
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Contents 5 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 1220
+>>
+stream
+BT /F1 10 Tf 12 TL 54 728 Td (Mehmet Abbasi) Tj T* (Senior Analytics Engineer) Tj T* (mehmet.abbasi@example.net | 555-0109 | Toronto) Tj T* T* (EXPERIENCE) Tj T* (Senior Analytics Engineer, Tallgrass Bank \(2019 to present\)) Tj T* (- Cut a nightly job from four hours to forty minutes by rewriting it with dbt.) Tj T* (- Trained the wider team on a new process.) Tj T* T* (Junior Analytics Engineer, Paperbirch Publishing \(2017 to 2019\)) Tj T* (- Built the pipelines that feed the company's weekly reporting, mostly in Tableau.) Tj T* (- Wrote the documentation new joiners still start with.) Tj T* (- Turned loose questions from other teams into dashboards people trust, using Tableau.) Tj T* T* (Analytics Engineer, Quillon Software \(2014 to 2017\)) Tj T* (- Handled a key vendor relationship and renegotiated the contract.) Tj T* (- Trained and shipped a forecasting model that the finance team still uses.) Tj T* T* (EDUCATION) Tj T* (MSc in Statistics, Sablewood University, 2010) Tj T* T* (SKILLS) Tj T* (Python \(advanced\), Looker \(expert\), Excel \(intermediate\), Tableau \(expert\), dbt) Tj T* (\(intermediate\)) Tj T* T* (PROJECTS) Tj T* (Portfolio Site: a side project I built in my own time.) Tj T* ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000166 00000 n 
+0000000374 00000 n 
+trailer
+<<
+/Size 6
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+1646
+%%EOF

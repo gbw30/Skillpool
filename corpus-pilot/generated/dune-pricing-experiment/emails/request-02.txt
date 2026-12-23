@@ -1,0 +1,15 @@
+From: Theo Baker <theo.baker@example.org>
+To: Liam Edwards <liam.edwards@example.net>
+Date: 2025-02-20
+Subject: Dune Pricing Experiment: a favor
+
+Hi Liam,
+
+Could you spare an hour for Dune Pricing Experiment this week? Felix Ito is putting together the prototype review and would value your view.
+
+No preparation needed. Felix Ito will bring a draft.
+
+Regards,
+Theo Baker
+design lead, Dune Pricing Experiment
+Larkfield

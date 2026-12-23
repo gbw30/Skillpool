@@ -1,0 +1,21 @@
+From: Theo Dang <theod2@example.org>
+To: Ravi Rahman <ravir3@example.com>
+Date: 2024-03-15
+Subject: Umbra Data Platform: what we decided
+
+Hello Ravi,
+
+To confirm what we agreed about Umbra Data Platform today:
+
+- Deepa Georgiou owns the metric definitions until the end of the project.
+
+- I own the model evaluation.
+
+- Nothing changes on the dbt side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Theo Dang
+analytics engineer, Umbra Data Platform
+Larkfield

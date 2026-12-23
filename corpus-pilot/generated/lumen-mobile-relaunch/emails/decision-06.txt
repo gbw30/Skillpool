@@ -1,0 +1,21 @@
+From: Elena Olsen <eolsen40@example.org>
+To: Samir Silva <samirs9@example.net>
+Date: 2023-01-17
+Subject: Lumen Mobile Relaunch: what we decided
+
+Hello Samir,
+
+To confirm what we agreed about Lumen Mobile Relaunch today:
+
+- Lena Lambert owns the performance budget until the end of the project.
+
+- I own the app store submission.
+
+- Nothing changes on the React side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Elena Olsen
+QA lead, Lumen Mobile Relaunch
+Larkfield

@@ -1,0 +1,18 @@
+Edgar Farouk
+edgar.farouk@example.net
+
+I'm a Systems Administrator based in Pune.
+
+Where I've worked
+
+I joined Corvid Analytics in 2021 as a Systems Administrator. I automated account cleanup and removed hundreds of stale logins, drawing on Linux. I trained the wider team on a new process. I led the response to a phishing incident and wrote the playbook that followed.
+
+I joined Quillon Software in 2018 as a Junior Systems Administrator and stayed until 2021. I handled a key vendor relationship and renegotiated the contract. I closed out an external audit with no major findings.
+
+What I'm good at
+
+I'd call myself an expert in Linux. I'm advanced in Incident Response and Wireshark. I'm at an intermediate level in AWS, Active Directory, Python and Okta.
+
+Education
+
+I studied Information Security at Sablewood University (BA, 2016).

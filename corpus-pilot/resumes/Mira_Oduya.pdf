@@ -1,0 +1,63 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (skillpool)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 <<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+>>
+>>
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Contents 5 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 1008
+>>
+stream
+BT /F1 10 Tf 12 TL 54 728 Td (Mira Oduya - Senior Platform Engineer) Tj T* (Contact: mira.oduya@example.org, 555-0106) Tj T* (Location: Pune) Tj T* T* (Core skills) Tj T* (Expert: Jenkins, Python) Tj T* (Advanced: PostgreSQL) Tj T* (Beginner: Linux, Java, Redis, Go) Tj T* T* (Career history) Tj T* (2022 to present: Senior Platform Engineer, Stonebridge Capital) Tj T* (    Wrote the deploy tooling the rest of the team uses, built on Python.) Tj T* (    Wrote the documentation new joiners still start with.) Tj T* (2020 to 2022: DevOps Engineer, Pinebridge Health) Tj T* (    Built and ran services that handled millions of requests a day, mostly in Linux.) Tj T* (    Took over a stalled project and delivered it within a quarter.) Tj T* (    Owned the on-call rotation and reduced pages by 40 percent.) Tj T* T* (Education: BSc in Computer Science, Harborview University, 2017) Tj T* (Certification: ITIL Foundation) Tj T* (Side project: Hackathon Entry: a side project I built in my own time.) Tj T* ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000166 00000 n 
+0000000374 00000 n 
+trailer
+<<
+/Size 6
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+1434
+%%EOF

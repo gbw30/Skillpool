@@ -1,0 +1,21 @@
+From: Nina Osei <ninao4@example.org>
+To: Olga Weber <olgaw3@example.net>
+Date: 2025-12-19
+Subject: Cinder Billing Rewrite: what we decided
+
+Hello Olga,
+
+To confirm what we agreed about Cinder Billing Rewrite today:
+
+- A. Ivanov owns the capacity forecast until the end of the project.
+
+- I own the load test plan.
+
+- Nothing changes on the Docker side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Nina Osei
+backend engineer, Cinder Billing Rewrite
+Larkfield

@@ -1,0 +1,17 @@
+From: Isaac Gupta <isaacg7@example.com>
+To: plover-documentary-series@larkfield.example
+Date: 2023-03-21
+Subject: Plover Documentary Series kickoff: who is doing what
+
+Hi all,
+
+Plover Documentary Series starts this month, so here is the team.
+
+I am the community contact for Plover Documentary Series.
+Nina Contreras (Public Relations Manager) is our editor on Plover Documentary Series.
+Erin Richter (Public Relations Manager) will be the press lead for Plover Documentary Series.
+Nguyen, Nasser (Public Relations Manager, nassern5@example.net) is our producer on Plover Documentary Series.
+Greta Vasquez (Data Analyst, greta.vasquez@example.org) will be the data analyst for Plover Documentary Series.
+
+Thanks,
+Isaac

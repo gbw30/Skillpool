@@ -1,0 +1,15 @@
+From: Emeka Tiwari <emekat6@example.net>
+To: Sunita Olsen <sunita.olsen@example.com>
+Date: 2023-02-04
+Subject: Quartz Accessibility Fixes: moving the review
+
+Hi Sunita,
+
+Can we move the Quartz Accessibility Fixes review to the afternoon? G. Fontaine is travelling in the morning and should be there.
+
+I would like twenty minutes on the release checklist and the rest on the app store submission.
+
+Best,
+Emeka Tiwari
+inventory planner, Quartz Accessibility Fixes
+Larkfield

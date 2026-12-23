@@ -1,0 +1,17 @@
+From: Akira Nielsen <akiran7@example.com>
+To: Gabriela Horvat <gabrielah3@example.net>
+Date: 2023-06-04
+Subject: Delta Churn Model: handing over the data backfill
+
+Hello Gabriela,
+
+From Monday, Tamar Molina takes over the data backfill on Delta Churn Model from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the dashboard review.
+
+Please copy Tamar Molina on anything new.
+
+Best,
+Akira Nielsen
+community contact, Delta Churn Model
+Larkfield

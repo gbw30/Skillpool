@@ -1,0 +1,17 @@
+From: Alice Williams <alice.williams@example.com>
+To: Lorenzo Bianchi <lorenzob9@example.org>
+Date: 2025-05-17
+Subject: Basalt Access Review: one risk to watch
+
+Hi Lorenzo,
+
+One thing on Basalt Access Review worries me. We depend on the vendor review, and only N. Tanaka knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Best,
+Alice Williams
+security reviewer, Basalt Access Review
+Larkfield

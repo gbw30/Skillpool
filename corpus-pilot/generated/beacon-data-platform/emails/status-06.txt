@@ -1,0 +1,17 @@
+From: Andre Almeida <andrea5@example.net>
+To: Jamal Phillips <jphillips49@example.net>
+Date: 2023-09-21
+Subject: Beacon Data Platform: where we are
+
+Hi Jamal,
+
+A short update on Beacon Data Platform. I finished the model evaluation yesterday, and Eleni Moreau is about halfway through the data quality checks.
+
+The BigQuery side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Thanks,
+Andre Almeida
+model owner, Beacon Data Platform
+Larkfield

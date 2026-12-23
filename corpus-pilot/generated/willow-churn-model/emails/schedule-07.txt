@@ -1,0 +1,15 @@
+From: Gustavo Kato <gustavo.kato@example.com>
+To: Karim Oduya <karim.oduya@example.net>
+Date: 2023-08-06
+Subject: Willow Churn Model: moving the review
+
+Hi Karim,
+
+Can we move the Willow Churn Model review to the afternoon? Liam Aguilar is travelling in the morning and should be there.
+
+I would like twenty minutes on the data quality checks and the rest on the metric definitions.
+
+Best,
+Gustavo Kato
+tech lead, Willow Churn Model
+Larkfield

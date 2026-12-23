@@ -1,0 +1,18 @@
+From: Noah Lindberg <noah.lindberg@example.net>
+To: atlas-migration@larkfield.example
+Date: 2025-05-23
+Subject: Atlas Migration kickoff: who is doing what
+
+Hi all,
+
+Atlas Migration starts this month, so here is the team.
+
+I am the tech lead for Atlas Migration.
+Diego Adeyemi (Platform Engineer, diegoa3@example.net) joins Atlas Migration as site reliability engineer.
+Ngozi Shah (Senior Site Reliability Engineer, nshah47@example.org) is our backend engineer on Atlas Migration.
+Helena Dogan (Compensation Analyst, hdogan20@example.org) is our compensation analyst on Atlas Migration.
+D. Dang (Recruiter) joins Atlas Migration as people lead.
+Imani Takahashi (Contract Partnerships Manager, imani.takahashi@halvorsen.example) from Halvorsen Consulting will be the operations analyst for Atlas Migration.
+
+Thanks,
+Noah

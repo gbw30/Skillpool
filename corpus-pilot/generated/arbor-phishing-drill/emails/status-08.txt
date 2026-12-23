@@ -1,0 +1,17 @@
+From: Hana Takahashi <htakahashi53@example.org>
+To: Paolo Zamora <paoloz4@example.org>
+Date: 2024-03-25
+Subject: Arbor Phishing Drill: where we are
+
+Hi Paolo,
+
+A short update on Arbor Phishing Drill. I finished the patch schedule yesterday, and Sofia Gupta is about halfway through the incident drill.
+
+The Python side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Hana Takahashi
+security reviewer, Arbor Phishing Drill
+Larkfield

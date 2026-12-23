@@ -1,0 +1,18 @@
+From: Sana Toure <sana.toure@example.net>
+To: ridge-review-cycle@larkfield.example
+Date: 2023-05-28
+Subject: Ridge Review Cycle kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Ridge Review Cycle. This is who is on it.
+
+I am the compensation analyst for Ridge Review Cycle.
+Weber, Magnus (Learning Specialist, magnus.weber@example.org) will be the program owner for Ridge Review Cycle.
+Lars Diaz (Learning Specialist) will be the people lead for Ridge Review Cycle.
+N. Horvat (Senior Recruiter) joins Ridge Review Cycle as recruiter.
+Khoury, Greta (Executive Chef, gretak6@example.org) joins Ridge Review Cycle as event lead.
+Arjun Santos (Senior Event Planner) is our guest services contact on Ridge Review Cycle.
+
+Thanks,
+Sana

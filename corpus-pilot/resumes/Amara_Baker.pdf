@@ -1,0 +1,63 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (skillpool)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 <<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+>>
+>>
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Contents 5 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 1095
+>>
+stream
+BT /F1 10 Tf 12 TL 54 728 Td (Amara Baker) Tj T* (DevOps Engineer) Tj T* (amara.baker@example.com | 555-0118 | Recife) Tj T* T* (EXPERIENCE) Tj T* (DevOps Engineer, Halcyon Freight \(2023 to present\)) Tj T* (- Owned the on-call rotation and reduced pages by 40 percent.) Tj T* (- Took over a stalled project and delivered it within a quarter.) Tj T* (- Moved a legacy system to a new platform and cut deploy time in half, leaning on Python.) Tj T* T* (Junior DevOps Engineer, Pinebridge Health \(2021 to 2023\)) Tj T* (- Worked with three other departments on a company-wide deadline and hit it.) Tj T* (- Built and ran services that handled millions of requests a day, mostly in PostgreSQL.) Tj T* (- Trained the wider team on a new process.) Tj T* T* (EDUCATION) Tj T* (BSc in Computer Science, Riverton State University, 2019) Tj T* T* (SKILLS) Tj T* (Docker \(intermediate\), Java \(expert\), Redis \(advanced\), Python \(beginner\), Go \(advanced\),) Tj T* (Kubernetes \(advanced\), PostgreSQL \(intermediate\), Speech Writing \(intermediate\), Case) Tj T* (Management \(expert\)) Tj T* ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000166 00000 n 
+0000000374 00000 n 
+trailer
+<<
+/Size 6
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+1521
+%%EOF

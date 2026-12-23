@@ -1,0 +1,7 @@
+#arbor-lab-accreditation channel, exported 2025-12-10
+
+[09:02] Ximena Mbeki: does anyone have the latest copy of the calibration run?
+[09:05] Nikhil Andersson: thanks. the Microscopy piece for Arbor Lab Accreditation is nearly there.
+[09:08] Ximena Mbeki: Nikhil, can you look at the stability report after that?
+[09:11] Nikhil Andersson: sure, after lunch.
+[09:14] Lorenzo Iyer: reminder that the Arbor Lab Accreditation review is on Thursday. Ximena is presenting.

@@ -1,0 +1,16 @@
+From: Anders Ito <anders.ito@example.com>
+To: aspen-backup-audit@larkfield.example
+Date: 2025-05-08
+Subject: Aspen Backup Audit kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Aspen Backup Audit. This is who is on it.
+
+I am the compliance contact for Aspen Backup Audit.
+F. Larsen (Security Engineer) will be the security lead for Aspen Backup Audit.
+Cyrus Sorensen (Systems Administrator) will be the IT lead for Aspen Backup Audit.
+Bianchi, Kenji (Site Supervisor) joins Aspen Backup Audit as design lead.
+
+Thanks,
+Anders

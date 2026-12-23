@@ -1,0 +1,18 @@
+From: Sana Alvarez <sanaa4@example.org>
+To: alder-enzyme-screen@larkfield.example
+Date: 2024-04-21
+Subject: Alder Enzyme Screen kickoff: who is doing what
+
+Hi all,
+
+Alder Enzyme Screen starts this month, so here is the team.
+
+I am the method reviewer for Alder Enzyme Screen.
+Valdez, Martha (Microbiologist) will be the bench lead for Alder Enzyme Screen.
+Katarina Vasquez (Laboratory Technician) will be the sample coordinator for Alder Enzyme Screen.
+Ewa Suzuki (Senior Laboratory Technician) joins Alder Enzyme Screen as principal investigator.
+C. Flores (Process Engineer) joins Alder Enzyme Screen as maintenance lead.
+Benedikt Ivanov (Senior Quality Inspector) is our quality lead on Alder Enzyme Screen.
+
+Thanks,
+Sana

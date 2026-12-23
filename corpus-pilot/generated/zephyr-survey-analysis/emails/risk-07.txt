@@ -1,0 +1,17 @@
+From: Dorothy Tanaka <dorothy.tanaka@example.com>
+To: Joanna Nielsen <joannan4@example.org>
+Date: 2023-03-05
+Subject: Zephyr Survey Analysis: one risk to watch
+
+Hi Joanna,
+
+One thing on Zephyr Survey Analysis worries me. We depend on the metric definitions, and only Deepa Georgiou knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Thanks,
+Dorothy Tanaka
+data lead, Zephyr Survey Analysis
+Larkfield

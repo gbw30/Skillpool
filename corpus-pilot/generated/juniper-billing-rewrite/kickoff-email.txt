@@ -1,0 +1,17 @@
+From: Darius Martins <dariusm4@example.org>
+To: juniper-billing-rewrite@larkfield.example
+Date: 2023-06-13
+Subject: Juniper Billing Rewrite kickoff: who is doing what
+
+Hi all,
+
+Juniper Billing Rewrite starts this month, so here is the team.
+
+I am the backend engineer for Juniper Billing Rewrite.
+Salma Rosen (Site Reliability Engineer, salmar7@example.org) is our site reliability engineer on Juniper Billing Rewrite.
+N. Toure (Senior Platform Engineer, ntoure52@example.org) is our release manager on Juniper Billing Rewrite.
+Stefan Osei (DevOps Engineer) is our tech lead on Juniper Billing Rewrite.
+Nkosi, Anika (Recruiter) will be the compensation analyst for Juniper Billing Rewrite.
+
+Thanks,
+Darius

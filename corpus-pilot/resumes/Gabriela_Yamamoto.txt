@@ -1,0 +1,18 @@
+Gabriela Yamamoto
+gyamamoto83@example.org
+
+I'm a Machine Learning Engineer based in Osaka.
+
+Where I've worked
+
+I joined Redfern Robotics in 2022 as a Machine Learning Engineer. I trained and shipped a forecasting model that the finance team still uses. I worked with three other departments on a company-wide deadline and hit it.
+
+I joined Copperleaf Studios in 2019 as a Junior Machine Learning Engineer and stayed until 2022. I built the pipelines that feed the company's weekly reporting, mostly in Python. I mentored two junior colleagues through their first year.
+
+What I'm good at
+
+I'd call myself an expert in Excel, SQL and BigQuery. I'm advanced in PyTorch. I'm at an intermediate level in Python and pandas. I'm a beginner in Tableau.
+
+Education
+
+I studied Statistics at Cedar Valley College (BA, 2017).

@@ -1,0 +1,17 @@
+From: Deepa Georgiou <deepag7@example.net>
+To: Ravi Rahman <ravir3@example.com>
+Date: 2024-08-02
+Subject: Umbra Data Platform: handing over the metric definitions
+
+Hello Ravi,
+
+From Monday, Theo Dang takes over the metric definitions on Umbra Data Platform from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the model evaluation.
+
+Please copy Theo Dang on anything new.
+
+Thanks,
+Deepa Georgiou
+data lead, Umbra Data Platform
+Larkfield

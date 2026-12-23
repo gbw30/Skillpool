@@ -1,0 +1,15 @@
+From: Jasmine Ozturk <jasmineo9@example.org>
+To: Priya Garcia <priyag1@example.net>
+Date: 2023-09-21
+Subject: Dynamo Disaster Recovery Test: a favor
+
+Hi Priya,
+
+Could you spare an hour for Dynamo Disaster Recovery Test this week? A. Chen is putting together the rollback runbook and would value your view.
+
+No preparation needed. A. Chen will bring a draft.
+
+Best,
+Jasmine Ozturk
+site reliability engineer, Dynamo Disaster Recovery Test
+Larkfield

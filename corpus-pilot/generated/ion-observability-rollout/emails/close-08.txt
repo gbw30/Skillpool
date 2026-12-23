@@ -1,0 +1,17 @@
+From: Liam Reyes <liam.reyes@example.net>
+To: Ahmed Mahlangu <amahlangu67@example.net>
+Date: 2023-01-20
+Subject: Ion Observability Rollout: closing out
+
+Hello Ahmed,
+
+We are nearly done with Ion Observability Rollout. What is left is the load test plan, which Dalia Murphy will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Best,
+Liam Reyes
+tech lead, Ion Observability Rollout
+Larkfield

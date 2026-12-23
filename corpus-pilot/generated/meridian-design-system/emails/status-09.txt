@@ -1,0 +1,17 @@
+From: Agnes Wojcik <agnes.wojcik@example.com>
+To: Nikhil Stewart <nikhils7@example.com>
+Date: 2025-02-09
+Subject: Meridian Design System: where we are
+
+Hi Nikhil,
+
+A short update on Meridian Design System. I finished the app store submission yesterday, and Tomas Ortiz is about halfway through the accessibility pass.
+
+The Figma side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Agnes Wojcik
+frontend lead, Meridian Design System
+Larkfield

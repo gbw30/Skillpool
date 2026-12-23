@@ -1,0 +1,17 @@
+From: Tomas Nakamura <tomasn6@example.com>
+To: cobalt-lab-accreditation@larkfield.example
+Date: 2024-01-17
+Subject: Cobalt Lab Accreditation kickoff: who is doing what
+
+Hi all,
+
+Cobalt Lab Accreditation starts this month, so here is the team.
+
+I am the sample coordinator for Cobalt Lab Accreditation.
+Nikhil Andersson (Research Scientist) joins Cobalt Lab Accreditation as method reviewer.
+Mariam Shapiro (Research Scientist, mariams3@example.net) joins Cobalt Lab Accreditation as principal investigator.
+Thabo Cisneros (Microbiologist, thaboc5@example.org) will be the bench lead for Cobalt Lab Accreditation.
+Thabo starts on Cobalt Lab Accreditation in 2024-01.
+
+Thanks,
+Tomas

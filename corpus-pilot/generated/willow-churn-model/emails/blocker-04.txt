@@ -1,0 +1,17 @@
+From: Liam Aguilar <liam.aguilar@example.net>
+To: Karim Oduya <karim.oduya@example.net>
+Date: 2023-03-21
+Subject: Willow Churn Model: stuck on the data quality checks
+
+Hi Karim,
+
+I am blocked on the data quality checks for Willow Churn Model. I need a decision from you before Thursday, or we lose the week.
+
+Anika Nielsen has the background if you want a second opinion.
+
+The choice is between waiting for the full numbers and going ahead with what we have. I would go ahead.
+
+Thanks,
+Liam Aguilar
+data analyst, Willow Churn Model
+Larkfield

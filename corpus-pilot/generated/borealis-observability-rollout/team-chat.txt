@@ -1,0 +1,8 @@
+#borealis-observability-rollout channel, exported 2025-11-02
+
+[09:02] Rafael Rosen: quick update: I finished the capacity forecast yesterday.
+[09:06] Nina Navarro: nice. I am still on the Redis part of Borealis Observability Rollout.
+[09:10] Rafael Rosen: Nina, can you look at the capacity forecast after that?
+[09:14] Nina Navarro: sure, after lunch.
+[09:18] Nina Navarro: I used Rust for two years at my last job, so I can take that part.
+[09:22] Irina Mazur: reminder that the Borealis Observability Rollout review is on Thursday. Rafael is presenting.

@@ -1,0 +1,19 @@
+From: Gabriela Yamamoto <gyamamoto83@example.org>
+To: Daniel Lopez <daniell3@example.com>
+Date: 2023-09-08
+Subject: Yarrow Metrics Catalog: comments on the dashboard review
+
+Hi Daniel,
+
+I read the dashboard review for Yarrow Metrics Catalog. We are close. Two things before it goes out:
+
+1. The dbt section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Ingrid Contreras should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Gabriela Yamamoto
+data lead, Yarrow Metrics Catalog
+Larkfield

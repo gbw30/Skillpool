@@ -1,0 +1,7 @@
+#summit-mobile-relaunch channel, exported 2025-10-14
+
+[09:02] Gareth Ibarra: heads up, I am going to be late with the performance budget.
+[09:06] Gustavo Fontaine: nice. I am still on the Kotlin part of Summit Mobile Relaunch.
+[09:10] Gareth Ibarra: Gustavo, can you look at the release checklist after that?
+[09:14] Gustavo Fontaine: sure, after lunch.
+[09:18] Diego Novak: reminder that the Summit Mobile Relaunch review is on Thursday. Gareth is presenting.

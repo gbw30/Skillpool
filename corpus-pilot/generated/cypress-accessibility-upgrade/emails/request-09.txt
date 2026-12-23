@@ -1,0 +1,15 @@
+From: Diego Adeyemi <diegoa3@example.net>
+To: Ravi Morales <ravi.morales@example.org>
+Date: 2023-10-25
+Subject: Cypress Accessibility Upgrade: a favor
+
+Hi Ravi,
+
+Could you spare an hour for Cypress Accessibility Upgrade this week? Lena Jimenez is putting together the floor plan and would value your view.
+
+No preparation needed. Lena Jimenez will bring a draft.
+
+Thanks,
+Diego Adeyemi
+tech lead, Cypress Accessibility Upgrade
+Larkfield

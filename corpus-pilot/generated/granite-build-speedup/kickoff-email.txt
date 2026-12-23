@@ -1,0 +1,19 @@
+From: Nasser Toure <ntoure52@example.org>
+To: granite-build-speedup@larkfield.example
+Date: 2025-03-03
+Subject: Granite Build Speedup kickoff: who is doing what
+
+Hi all,
+
+Granite Build Speedup starts this month, so here is the team.
+
+I am the release manager for Granite Build Speedup.
+T. Quispe (Site Reliability Engineer) joins Granite Build Speedup as backend engineer.
+S. Aydin (Senior Site Reliability Engineer, saydin28@example.com) will be the tech lead for Granite Build Speedup.
+Sunita Dang (DevOps Engineer) joins Granite Build Speedup as site reliability engineer.
+V. Dubois (Energy Engineer) will be the sustainability lead for Granite Build Speedup.
+M. Ozturk (Senior Environmental Scientist) joins Granite Build Speedup as reporting owner.
+Sunita Thapa (Contract Account Executive, sunita.thapa@brightline.example) from Brightline Partners is our deal lead on Granite Build Speedup.
+
+Thanks,
+Nasser

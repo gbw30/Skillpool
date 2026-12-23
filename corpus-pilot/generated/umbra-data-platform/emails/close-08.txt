@@ -1,0 +1,17 @@
+From: Theo Dang <theod2@example.org>
+To: Sunita Andersson <sunita.andersson@example.net>
+Date: 2024-08-03
+Subject: Umbra Data Platform: closing out
+
+Hello Sunita,
+
+We are nearly done with Umbra Data Platform. What is left is the metric definitions, which Deepa Georgiou will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Best,
+Theo Dang
+analytics engineer, Umbra Data Platform
+Larkfield

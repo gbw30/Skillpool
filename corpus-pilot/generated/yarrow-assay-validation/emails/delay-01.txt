@@ -1,0 +1,15 @@
+From: Ibrahim Flores <ibrahim.flores@example.net>
+To: Yara Mendoza <yara.mendoza@example.net>
+Date: 2023-09-24
+Subject: Yarrow Assay Validation: new date for the sample log
+
+Hi Yara,
+
+We will be four days late with the sample log for Yarrow Assay Validation. The supplier sent the wrong file and we only noticed today.
+
+Goran Diaz is on the phone with them now. Nothing else moves, the protocol revision included.
+
+Regards,
+Ibrahim Flores
+method reviewer, Yarrow Assay Validation
+Larkfield

@@ -1,0 +1,17 @@
+From: Stefan Osei <stefano3@example.org>
+To: Aisha Chen <aisha.chen@example.com>
+Date: 2023-11-14
+Subject: Harbor Migration: stuck on the capacity forecast
+
+Hi Aisha,
+
+I am blocked on the capacity forecast for Harbor Migration. I need a decision from you before Thursday, or we lose the week.
+
+Tomas Banerjee has the background if you want a second opinion.
+
+The choice is between waiting for the full numbers and going ahead with what we have. I would go ahead.
+
+Best,
+Stefan Osei
+release manager, Harbor Migration
+Larkfield

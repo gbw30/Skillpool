@@ -1,0 +1,7 @@
+#umbra-data-platform channel, exported 2024-07-12
+
+[09:02] Sunita Andersson: does anyone have the latest copy of the model evaluation?
+[09:06] Ravi Rahman: thanks. the BigQuery piece for Umbra Data Platform is nearly there.
+[09:10] Sunita Andersson: Ravi, can you look at the data backfill after that?
+[09:14] Ravi Rahman: yes, will do.
+[09:18] Deepa Georgiou: reminder that the Umbra Data Platform review is on Thursday. Sunita is presenting.

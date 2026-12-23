@@ -1,0 +1,21 @@
+From: Naomi Richter <naomi.richter@example.org>
+To: Catalina Eriksen <catalinae3@example.com>
+Date: 2023-03-09
+Subject: Anchor Fraud Signals: what we decided
+
+Hello Catalina,
+
+To confirm what we agreed about Anchor Fraud Signals today:
+
+- D. Andersson owns the data quality checks until the end of the project.
+
+- I own the dashboard review.
+
+- Nothing changes on the SQL side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Naomi Richter
+analytics engineer, Anchor Fraud Signals
+Larkfield

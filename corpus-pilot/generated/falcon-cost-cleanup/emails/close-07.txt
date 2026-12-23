@@ -1,0 +1,17 @@
+From: Hassan Torres <hassan.torres@example.net>
+To: Lucia Silva <lsilva95@example.net>
+Date: 2024-04-10
+Subject: Falcon Cost Cleanup: closing out
+
+Hello Lucia,
+
+We are nearly done with Falcon Cost Cleanup. What is left is the cutover checklist, which Amara Baker will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Regards,
+Hassan Torres
+tech lead, Falcon Cost Cleanup
+Larkfield

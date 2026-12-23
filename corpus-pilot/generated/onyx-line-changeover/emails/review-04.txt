@@ -1,0 +1,19 @@
+From: Olga Edwards <olgae4@example.org>
+To: Darius Dang <dariusd7@example.com>
+Date: 2025-08-26
+Subject: Onyx Line Changeover: comments on the downtime log
+
+Hi Darius,
+
+I read the downtime log for Onyx Line Changeover. We are close. Two things before it goes out:
+
+1. The Production Scheduling section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. O. Garcia should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Best,
+Olga Edwards
+quality lead, Onyx Line Changeover
+Larkfield

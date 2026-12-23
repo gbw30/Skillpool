@@ -1,0 +1,767 @@
+[
+ {
+  "q": "Who has hands-on experience with Kafka?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Diego_Adeyemi.pdf",
+   "resumes/Dmitri_Dang.pdf",
+   "resumes/Helena_Dogan.pdf",
+   "resumes/Ngozi_Shah.md",
+   "resumes/Noah_Lindberg.md"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Terraform?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Irina_Mazur.txt",
+   "resumes/Nina_Navarro.pdf",
+   "resumes/Olga_Weber.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with WebAssembly?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Astrid_Almeida.txt",
+   "resumes/Lucia_Amari.pdf",
+   "resumes/Sunita_Mazur.pdf",
+   "resumes/Uma_Costa.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Flutter?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Bruno_Haddad.pdf",
+   "resumes/Elena_Olsen.pdf",
+   "resumes/Lena_Lambert.txt",
+   "resumes/Samir_Silva.md"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Snowflake?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Deepa_Georgiou.md",
+   "resumes/Ravi_Rahman.pdf",
+   "resumes/Sunita_Andersson.txt",
+   "resumes/Theo_Dang.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Airflow?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Astrid_Ferrari.md",
+   "resumes/Daniel_Lopez.pdf",
+   "resumes/Layla_Singh.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Splunk?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Arjun_Oconnor.pdf",
+   "resumes/Ayumi_Guerrero.pdf",
+   "resumes/Cyrus_Sorensen.txt",
+   "resumes/Eleni_Cisneros.pdf",
+   "resumes/Gabriela_Georgiou.txt",
+   "resumes/Jin_Amari.pdf",
+   "resumes/Jonas_Shah.txt",
+   "resumes/Karim_Achebe.pdf",
+   "resumes/Nikhil_Goldberg.md"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Amplitude?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Akira_Obi.txt",
+   "resumes/Chloe_Popescu.pdf",
+   "resumes/Emeka_Ueda.md",
+   "resumes/Georgia_Silva.pdf",
+   "resumes/Otto_Obi.pdf",
+   "resumes/Ursula_Yamamoto.md",
+   "resumes/Wanda_Tanaka.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Marketo?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Adrian_Okonkwo.pdf",
+   "resumes/Boris_Ahmadi.pdf",
+   "resumes/Dalia_Kumar.pdf",
+   "resumes/Hana_Ueda.pdf",
+   "resumes/Ingrid_Fernandez.md",
+   "resumes/Magnus_Keller.pdf",
+   "resumes/Malik_Cohen.txt",
+   "resumes/Maria_Das.pdf",
+   "resumes/Milan_Ortiz.md",
+   "resumes/Oscar_Torres.pdf",
+   "resumes/Victor_Gomez.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Gong?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Akira_Jimenez.pdf",
+   "resumes/Akira_Rao.pdf",
+   "resumes/Chloe_Baker.pdf",
+   "resumes/Felix_Fontaine.md",
+   "resumes/Ingrid_Fernandez.md",
+   "resumes/Karim_Yilmaz.pdf",
+   "resumes/Tessa_Laurent.md",
+   "resumes/Yusra_Schneider.txt"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Anaplan?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Carlos_Santos.pdf",
+   "resumes/Diego_Ortiz.txt",
+   "resumes/Gareth_Carvalho.txt",
+   "resumes/Gareth_Dubois.pdf",
+   "resumes/Hassan_Georgiou.txt",
+   "resumes/Liam_Reyes.txt",
+   "resumes/Priya_Zhang.txt",
+   "resumes/Ruth_Dang.md",
+   "resumes/Sergio_Andersson.md",
+   "resumes/Tomas_Mancini.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Greenhouse?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Anika_Mahlangu.pdf",
+   "resumes/Dalia_Ziegler.pdf",
+   "resumes/Deepa_Silva.pdf",
+   "resumes/Harriet_Nielsen.pdf",
+   "resumes/Layla_Cisneros.pdf",
+   "resumes/Milan_Ortiz.md",
+   "resumes/Salma_Hansen.pdf",
+   "resumes/Wanda_Watanabe.pdf",
+   "resumes/Zoe_Kato.txt"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Intercom?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Adrian_Lindberg.pdf",
+   "resumes/Deepa_Schneider.pdf",
+   "resumes/Dorothy_Rossi.md",
+   "resumes/Erin_Richter.md",
+   "resumes/Esther_Vasquez.pdf",
+   "resumes/Mateo_Alvarez.pdf",
+   "resumes/Mateo_Engel.pdf",
+   "resumes/Priya_Navarro.txt",
+   "resumes/Ravi_Stewart.txt",
+   "resumes/Yusra_Meyer.txt"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Westlaw?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Beatriz_Valdez.pdf",
+   "resumes/Bruno_Hughes.md",
+   "resumes/Jorge_Dogan.txt",
+   "resumes/Nina_Pacheco.pdf",
+   "resumes/Yara_Ramos.md"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Relativity?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Beatriz_Campbell.md",
+   "resumes/Ivan_Toure.md",
+   "resumes/Quentin_Chopra.pdf",
+   "resumes/Tomas_Demir.md",
+   "resumes/Ursula_Kumar.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Kinaxis?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Andre_Khan.md",
+   "resumes/Jonas_Hernandez.pdf",
+   "resumes/Maria_Varga.md",
+   "resumes/Pablo_Chopra.pdf",
+   "resumes/Vikram_Bianchi.md",
+   "resumes/Zoe_Zhang.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with FourKites?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Aisha_Andersson.pdf",
+   "resumes/Amara_Mendoza.pdf",
+   "resumes/Elena_Ortiz.pdf",
+   "resumes/Samir_Mwangi.pdf",
+   "resumes/Yusuf_Rao.md"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Ignition SCADA?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Darius_Dang.md",
+   "resumes/Kenji_Sato.pdf",
+   "resumes/Olga_Edwards.md",
+   "resumes/Otto_Garcia.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Minitab?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Gareth_Engel.pdf",
+   "resumes/Kenji_Sato.pdf",
+   "resumes/Lars_Aguilar.pdf",
+   "resumes/Milan_Brennan.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Benchling?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Gareth_Dubois.pdf",
+   "resumes/Goran_Diaz.pdf",
+   "resumes/Ibrahim_Flores.txt",
+   "resumes/Maria_Bose.txt",
+   "resumes/Martha_Valdez.pdf",
+   "resumes/Yara_Mendoza.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with LabWare?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Beatriz_Demir.md",
+   "resumes/Goran_Diaz.pdf",
+   "resumes/Goran_Wang.txt",
+   "resumes/Lorenzo_Kato.pdf",
+   "resumes/Maria_Tanaka.pdf",
+   "resumes/Martha_Jensen.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Cority?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Diego_Olsen.pdf",
+   "resumes/Helena_Bauer.pdf",
+   "resumes/Simone_Okonkwo.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Epic Systems?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Chloe_Cabrera.md",
+   "resumes/Hiroshi_Lee.pdf",
+   "resumes/Rafael_Walker.md",
+   "resumes/Ursula_Baker.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Procore?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Alejandro_Mazur.pdf",
+   "resumes/Jonas_Quispe.pdf",
+   "resumes/Paolo_Novak.pdf",
+   "resumes/Ximena_Navarro.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Revit?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Andre_Abbasi.pdf",
+   "resumes/Darius_Ueda.pdf",
+   "resumes/Kenji_Vasquez.pdf",
+   "resumes/Ravi_Lee.pdf",
+   "resumes/Salma_Sato.pdf",
+   "resumes/Yusra_Iyer.txt"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with PVsyst?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Anton_Mahlangu.md",
+   "resumes/Olga_Mazur.pdf",
+   "resumes/Victor_Dubois.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with EnergyPlus?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Andre_Dang.pdf",
+   "resumes/Hiroshi_Yusupov.pdf",
+   "resumes/Tariq_Farouk.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Moodle?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Alice_Diaz.md",
+   "resumes/Catalina_Contreras.md",
+   "resumes/Tamar_Delgado.pdf",
+   "resumes/Vikram_Yamamoto.txt"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Articulate Storyline?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Dorothy_Obi.pdf",
+   "resumes/Grace_Tanaka.txt",
+   "resumes/Naomi_Oconnor.pdf",
+   "resumes/Rafael_Thapa.txt"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Cvent?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Astrid_Greco.pdf",
+   "resumes/Elena_Singh.pdf",
+   "resumes/Erin_Ibarra.pdf",
+   "resumes/Olga_Dubois.txt",
+   "resumes/Renata_Ferrari.pdf",
+   "resumes/Sana_Yusupov.txt"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with MarketMan?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Abena_Rahman.md",
+   "resumes/Alice_Ozturk.md",
+   "resumes/Arjun_Farouk.pdf",
+   "resumes/Hiroshi_Iyer.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with DaVinci Resolve?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Erin_Richter.md",
+   "resumes/Greta_Vasquez.txt",
+   "resumes/Isaac_Gupta.pdf",
+   "resumes/Nasser_Nguyen.pdf",
+   "resumes/Nina_Contreras.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Cision?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Benedikt_Zamora.pdf",
+   "resumes/Grace_Aguilar.pdf",
+   "resumes/Ngozi_Vega.pdf"
+  ]
+ },
+ {
+  "q": "Who worked on Fjord Trade Show?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Adrian_Hoang.pdf",
+   "resumes/Ahmed_Aguilar.pdf",
+   "resumes/Daniel_Dang.pdf",
+   "resumes/Magnus_Achebe.md",
+   "resumes/Rafael_Contreras.md",
+   "resumes/Yusuf_Kowalski.pdf"
+  ]
+ },
+ {
+  "q": "Who worked on Garnet Solar Rollout?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Anton_Mahlangu.md",
+   "resumes/Olga_Mazur.pdf",
+   "resumes/Victor_Dubois.pdf"
+  ]
+ },
+ {
+  "q": "Who worked on Juniper Billing Rewrite?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Anika_Nkosi.pdf",
+   "resumes/Darius_Martins.md",
+   "resumes/Nasser_Toure.pdf",
+   "resumes/Salma_Rosen.md",
+   "resumes/Stefan_Osei.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Rust?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Aisha_Ivanov.pdf",
+   "resumes/Nina_Navarro.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Svelte?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Bruno_Haddad.pdf",
+   "resumes/Tomas_Ortiz.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Databricks?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Darius_Martins.md",
+   "resumes/Layla_Singh.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with CrowdStrike?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Nikhil_Goldberg.md",
+   "resumes/Zoe_Kato.txt"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Miro?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Ibrahim_Bauer.txt",
+   "resumes/Wanda_Tanaka.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Webflow?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Adrian_Okonkwo.pdf",
+   "resumes/Alejandro_Toure.md"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with DocuSign?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Camille_Sorensen.txt",
+   "resumes/Chloe_Baker.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with QuickBooks?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Diego_Ortiz.txt",
+   "resumes/Kamala_Keller.md"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with BambooHR?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Akira_Jensen.pdf",
+   "resumes/Zoe_Kato.txt"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Freshdesk?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Lena_Farouk.txt",
+   "resumes/Ravi_Stewart.txt"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Ironclad?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Erin_Mwangi.pdf",
+   "resumes/Ivan_Toure.md"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Coupa?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Elena_Ortiz.pdf",
+   "resumes/Ruth_Fujita.txt"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Mastercam?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Lars_Aguilar.pdf",
+   "resumes/Miguel_Greco.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with ChemDraw?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Lorenzo_Kato.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Intelex?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Rafael_Walker.md",
+   "resumes/Zoe_Toure.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Bluebeam?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Quentin_Popescu.pdf",
+   "resumes/Yusra_Iyer.txt"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with OpenLCA?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Hiroshi_Fischer.pdf",
+   "resumes/Tariq_Farouk.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Camtasia?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Miguel_Wojcik.pdf",
+   "resumes/Naomi_Oconnor.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Resy?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Alice_Ozturk.md",
+   "resumes/Camille_Keller.pdf"
+  ]
+ },
+ {
+  "q": "Who has hands-on experience with Audacity?",
+  "tag": "unstructured",
+  "expected": [
+   "resumes/Benedikt_Zamora.pdf",
+   "resumes/Grace_Aguilar.pdf"
+  ]
+ },
+ {
+  "q": "Who is an expert in pandas and also knows BigQuery?",
+  "tag": "direct",
+  "expected": [
+   "resumes/Andre_Almeida.pdf",
+   "resumes/Joanna_Martins.pdf",
+   "resumes/Karim_Oduya.pdf",
+   "resumes/Lars_Tran.pdf",
+   "resumes/Sofia_Morales.pdf"
+  ]
+ },
+ {
+  "q": "Who is an expert in Excel and also knows Accounts Payable?",
+  "tag": "direct",
+  "expected": [
+   "resumes/Dalia_Eriksen.md",
+   "resumes/Felix_Chen.pdf",
+   "resumes/Julia_Yilmaz.txt",
+   "resumes/Noah_Schneider.pdf"
+  ]
+ },
+ {
+  "q": "Who is an expert in Swift and also knows Budget Control?",
+  "tag": "direct",
+  "expected": [
+   "resumes/Helena_Sokolov.md",
+   "resumes/Lucia_Amari.pdf"
+  ]
+ },
+ {
+  "q": "Who is an expert in Recruiting and also knows Compensation Planning?",
+  "tag": "direct",
+  "expected": [
+   "resumes/Dalia_Ziegler.pdf",
+   "resumes/Grace_Hoffman.txt",
+   "resumes/Henrik_Gallagher.md",
+   "resumes/Milan_Ortiz.md"
+  ]
+ },
+ {
+  "q": "Who is an expert in Zendesk and also knows Welding?",
+  "tag": "direct",
+  "expected": [
+   "resumes/Catalina_Flores.md",
+   "resumes/Lars_Vega.pdf"
+  ]
+ },
+ {
+  "q": "Who is an expert in TypeScript and also knows Node.js?",
+  "tag": "direct",
+  "expected": [
+   "resumes/Ayumi_Demir.pdf",
+   "resumes/Bruno_Haddad.pdf",
+   "resumes/Chidi_Murphy.pdf",
+   "resumes/Nasser_Zhang.txt"
+  ]
+ },
+ {
+  "q": "Who is an expert in Electrical Installation and also knows Excel?",
+  "tag": "direct",
+  "expected": [
+   "resumes/Noah_Moreau.pdf",
+   "resumes/Uma_Ferrari.pdf"
+  ]
+ },
+ {
+  "q": "Who is an expert in Roadmapping and also knows Usability Testing?",
+  "tag": "direct",
+  "expected": [
+   "resumes/Darius_Dang.md",
+   "resumes/Karim_Pacheco.md",
+   "resumes/Nadia_Silva.txt",
+   "resumes/Tamar_Laurent.pdf"
+  ]
+ },
+ {
+  "q": "Who is an expert in React and also knows TypeScript?",
+  "tag": "direct",
+  "expected": [
+   "resumes/Darius_Phillips.md",
+   "resumes/Elena_Olsen.pdf",
+   "resumes/Eleni_Ortiz.pdf",
+   "resumes/Gustavo_Fontaine.pdf",
+   "resumes/Samir_Silva.md",
+   "resumes/Sunita_Olsen.pdf"
+  ]
+ },
+ {
+  "q": "Who is an expert in Okta and also knows Wireshark?",
+  "tag": "direct",
+  "expected": [
+   "resumes/Cyrus_Sorensen.txt",
+   "resumes/Dmitri_Jimenez.pdf",
+   "resumes/Farid_Stewart.txt",
+   "resumes/Grace_Gomez.pdf",
+   "resumes/Ingrid_Chen.pdf",
+   "resumes/Joanna_Weber.pdf",
+   "resumes/Linh_Abbasi.txt",
+   "resumes/Theo_Chopra.pdf",
+   "resumes/Wei_Takahashi.pdf"
+  ]
+ },
+ {
+  "q": "Who is an expert in Incident Investigation and also knows Health Education?",
+  "tag": "direct",
+  "expected": [
+   "resumes/Agnes_Takahashi.pdf",
+   "resumes/Chloe_Cabrera.md"
+  ]
+ },
+ {
+  "q": "Who is an expert in HubSpot and also knows Public Speaking?",
+  "tag": "direct",
+  "expected": [
+   "resumes/Akira_Rao.pdf",
+   "resumes/Boris_Murphy.md",
+   "resumes/Dmitri_Ibarra.pdf",
+   "resumes/Felix_Fontaine.md",
+   "resumes/Greta_Ozturk.md",
+   "resumes/Harriet_Almeida.pdf",
+   "resumes/Karim_Hoang.txt",
+   "resumes/Lorenzo_Lambert.pdf",
+   "resumes/Nadia_Laurent.pdf",
+   "resumes/Otto_Rahman.pdf",
+   "resumes/Rafael_Rosen.txt",
+   "resumes/Sergio_Bose.txt",
+   "resumes/Tamar_Mendoza.pdf"
+  ]
+ },
+ {
+  "q": "Who has COBOL experience?",
+  "tag": "none",
+  "expected": []
+ },
+ {
+  "q": "Who has Fortran experience?",
+  "tag": "none",
+  "expected": []
+ },
+ {
+  "q": "Who has ABAP experience?",
+  "tag": "none",
+  "expected": []
+ },
+ {
+  "q": "Who has LabVIEW experience?",
+  "tag": "none",
+  "expected": []
+ },
+ {
+  "q": "Who has Verilog experience?",
+  "tag": "none",
+  "expected": []
+ },
+ {
+  "q": "Who worked on Echo Audit Preparation?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Julia_Mohamed.pdf",
+   "resumes/Julia_Yilmaz.txt",
+   "resumes/Tomas_Mancini.pdf"
+  ]
+ },
+ {
+  "q": "Who worked on Fathom Quarter Close?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Jakub_Mohamed.md",
+   "resumes/Liam_Diaz.pdf",
+   "resumes/Lorenzo_Varga.pdf"
+  ]
+ },
+ {
+  "q": "Who worked on Glacier Carrier Tender?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Elena_Ortiz.pdf",
+   "resumes/Mateo_Pacheco.pdf",
+   "resumes/Milan_Ziegler.txt"
+  ]
+ },
+ {
+  "q": "Who worked on Helix Returns Overhaul?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Andre_Khan.md",
+   "resumes/Marco_Pacheco.txt",
+   "resumes/Omar_Walker.pdf"
+  ]
+ },
+ {
+  "q": "Who worked on Indigo Line Changeover?",
+  "tag": "multi_hop",
+  "expected": [
+   "resumes/Hassan_Sharma.md",
+   "resumes/Victor_Romano.txt",
+   "resumes/Yusra_Edwards.pdf"
+  ]
+ }
+]

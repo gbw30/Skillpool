@@ -1,0 +1,22 @@
+Akira Obi
+akira.obi@example.net
+
+I'm a Product Manager based in Recife.
+
+Where I've worked
+
+I joined Emberline Retail in 2023 as a Product Manager. I interviewed more than sixty customers and turned the notes into product changes. I presented quarterly results to the leadership team.
+
+I joined Redfern Robotics in 2020 as a Product Manager and stayed until 2023. I settled arguments that opinion could not, drawing on Figma. I ran the weekly planning meeting and kept it to thirty minutes. I kept three product lines moving, relying on A/B Testing day to day.
+
+What I'm good at
+
+I'd call myself an expert in Accessibility and Usability Testing. I'm advanced in User Research and A/B Testing. I'm at an intermediate level in Prototyping. I'm a beginner in Figma.
+
+Education
+
+I studied Human-Computer Interaction at Harborview University (BSc, 2017).
+
+On the side
+
+Fieldnotes: a side project I built in my own time.

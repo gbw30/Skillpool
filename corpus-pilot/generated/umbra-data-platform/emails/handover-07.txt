@@ -1,0 +1,17 @@
+From: Sunita Andersson <sunita.andersson@example.net>
+To: Ravi Rahman <ravir3@example.com>
+Date: 2024-12-07
+Subject: Umbra Data Platform: handing over the metric definitions
+
+Hello Ravi,
+
+From Monday, T. Dang takes over the metric definitions on Umbra Data Platform from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the dashboard review.
+
+Please copy T. Dang on anything new.
+
+Regards,
+Sunita Andersson
+data analyst, Umbra Data Platform
+Larkfield

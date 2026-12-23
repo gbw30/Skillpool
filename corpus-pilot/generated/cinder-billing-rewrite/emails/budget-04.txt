@@ -1,0 +1,17 @@
+From: Nina Navarro <nina.navarro@example.org>
+To: Olga Weber <olgaw3@example.net>
+Date: 2025-02-22
+Subject: Cinder Billing Rewrite: budget question
+
+Hi Olga,
+
+The Cinder Billing Rewrite budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the on-call handover: twice the hours we planned.
+
+Aisha Ivanov and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the load test plan?
+
+Thanks,
+Nina Navarro
+site reliability engineer, Cinder Billing Rewrite
+Larkfield

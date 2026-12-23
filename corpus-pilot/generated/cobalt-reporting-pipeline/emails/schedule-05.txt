@@ -1,0 +1,15 @@
+From: Lars Tran <lars.tran@example.com>
+To: Wei Nielsen <wei.nielsen@example.net>
+Date: 2024-12-14
+Subject: Cobalt Reporting Pipeline: moving the review
+
+Hi Wei,
+
+Can we move the Cobalt Reporting Pipeline review to the afternoon? Salma Larsen is travelling in the morning and should be there.
+
+I would like twenty minutes on the metric definitions and the rest on the data backfill.
+
+Best,
+Lars Tran
+model owner, Cobalt Reporting Pipeline
+Larkfield

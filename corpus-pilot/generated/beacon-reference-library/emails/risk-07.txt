@@ -1,0 +1,17 @@
+From: Alejandro Sato <alejandros3@example.com>
+To: Mariam Shapiro <mariams3@example.net>
+Date: 2023-02-07
+Subject: Beacon Reference Library: one risk to watch
+
+Hi Mariam,
+
+One thing on Beacon Reference Library worries me. We depend on the sample log, and only Alice Kovacs knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Thanks,
+Alejandro Sato
+method reviewer, Beacon Reference Library
+Larkfield

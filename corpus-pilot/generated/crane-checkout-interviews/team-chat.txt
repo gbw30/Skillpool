@@ -1,0 +1,7 @@
+#crane-checkout-interviews channel, exported 2024-07-18
+
+[09:02] Hiroshi Olsen: morning. the roadmap update is done on my side.
+[09:05] Yusuf Wang: nice. I am still on the Roadmapping part of Crane Checkout Interviews.
+[09:08] Hiroshi Olsen: Yusuf, can you look at the interview guide after that?
+[09:11] Yusuf Wang: on it.
+[09:14] Anika Vasquez: reminder that the Crane Checkout Interviews review is on Thursday. Hiroshi is presenting.

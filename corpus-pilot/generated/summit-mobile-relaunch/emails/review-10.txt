@@ -1,0 +1,19 @@
+From: Astrid Almeida <astrid.almeida@example.com>
+To: Lena Lopez <llopez67@example.org>
+Date: 2025-02-12
+Subject: Summit Mobile Relaunch: comments on the app store submission
+
+Hi Lena,
+
+I read the app store submission for Summit Mobile Relaunch. We are close. Two things before it goes out:
+
+1. The Swift section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Diego Novak should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Best,
+Astrid Almeida
+frontend lead, Summit Mobile Relaunch
+Larkfield

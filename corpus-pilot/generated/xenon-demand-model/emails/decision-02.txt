@@ -1,0 +1,21 @@
+From: Jin Rahman <jinr6@example.com>
+To: Maria Fujita <maria.fujita@example.com>
+Date: 2025-07-21
+Subject: Xenon Demand Model: what we decided
+
+Hello Maria,
+
+To confirm what we agreed about Xenon Demand Model today:
+
+- Sofia Morales owns the data backfill until the end of the project.
+
+- I own the model evaluation.
+
+- Nothing changes on the Tableau side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Jin Rahman
+data lead, Xenon Demand Model
+Larkfield

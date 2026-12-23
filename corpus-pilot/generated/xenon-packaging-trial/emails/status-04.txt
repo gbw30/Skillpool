@@ -1,0 +1,17 @@
+From: Benedikt Ivanov <benedikti1@example.org>
+To: Arjun Takahashi <arjunt3@example.com>
+Date: 2025-01-20
+Subject: Xenon Packaging Trial: where we are
+
+Hi Arjun,
+
+A short update on Xenon Packaging Trial. I finished the first article inspection yesterday, and Renata Fontaine is about halfway through the shift handover sheet.
+
+The Root Cause Analysis side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Thanks,
+Benedikt Ivanov
+process owner, Xenon Packaging Trial
+Larkfield

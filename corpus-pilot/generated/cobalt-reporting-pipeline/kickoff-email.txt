@@ -1,0 +1,17 @@
+From: Sofia Morales <sofia.morales@example.net>
+To: cobalt-reporting-pipeline@larkfield.example
+Date: 2024-01-15
+Subject: Cobalt Reporting Pipeline kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Cobalt Reporting Pipeline. This is who is on it.
+
+I am the analytics engineer for Cobalt Reporting Pipeline.
+L. Tran (Senior Data Engineer) is our model owner on Cobalt Reporting Pipeline.
+Wei Nielsen (Analytics Engineer, wei.nielsen@example.net) will be the data analyst for Cobalt Reporting Pipeline.
+Pereira, Marcus (Senior Process Engineer, marcusp3@example.com) joins Cobalt Reporting Pipeline as maintenance lead.
+S. Larsen (Process Engineer) will be the quality lead for Cobalt Reporting Pipeline.
+
+Thanks,
+Sofia

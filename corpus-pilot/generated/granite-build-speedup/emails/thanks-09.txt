@@ -1,0 +1,17 @@
+From: Nasser Toure <ntoure52@example.org>
+To: Mateo Ozturk <mozturk98@example.com>
+Date: 2025-06-17
+Subject: Granite Build Speedup: thank you
+
+Dear Mateo,
+
+Thank you for the capacity forecast last week. It got Granite Build Speedup over the hardest part.
+
+Stefan Aydin told me how late you stayed. Please take Friday afternoon off.
+
+I have said the same to your manager.
+
+Best,
+Nasser Toure
+release manager, Granite Build Speedup
+Larkfield

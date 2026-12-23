@@ -1,0 +1,21 @@
+From: Gustavo Marino <gmarino59@example.com>
+To: Akira Nielsen <akiran7@example.com>
+Date: 2023-01-09
+Subject: Delta Churn Model: what we decided
+
+Hello Akira,
+
+To confirm what we agreed about Delta Churn Model today:
+
+- G. Horvat owns the dashboard review until the end of the project.
+
+- I own the data backfill.
+
+- Nothing changes on the pandas side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Gustavo Marino
+data lead, Delta Churn Model
+Larkfield

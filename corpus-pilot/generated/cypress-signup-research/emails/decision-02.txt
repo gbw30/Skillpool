@@ -1,0 +1,21 @@
+From: Lorenzo Bergman <lbergman48@example.com>
+To: Rosa Aguilar <rosaa1@example.org>
+Date: 2025-11-06
+Subject: Cypress Signup Research: what we decided
+
+Hello Rosa,
+
+To confirm what we agreed about Cypress Signup Research today:
+
+- Bianca Haddad owns the experiment plan until the end of the project.
+
+- I own the prototype review.
+
+- Nothing changes on the Roadmapping side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Lorenzo Bergman
+researcher, Cypress Signup Research
+Larkfield

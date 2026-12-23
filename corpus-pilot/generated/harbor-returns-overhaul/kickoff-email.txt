@@ -1,0 +1,16 @@
+From: Lars Adeyemi <lars.adeyemi@example.org>
+To: harbor-returns-overhaul@larkfield.example
+Date: 2024-02-26
+Subject: Harbor Returns Overhaul kickoff: who is doing what
+
+Hi all,
+
+Harbor Returns Overhaul starts this month, so here is the team.
+
+I am the buyer for Harbor Returns Overhaul.
+X. Papadakis (Demand Planner) joins Harbor Returns Overhaul as inventory planner.
+Amara Mendoza (Logistics Coordinator, amara.mendoza@example.com) joins Harbor Returns Overhaul as warehouse contact.
+Ahmed Diaz (Analytics Engineer) will be the data lead for Harbor Returns Overhaul.
+
+Thanks,
+Lars

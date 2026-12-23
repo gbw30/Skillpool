@@ -1,0 +1,21 @@
+From: Theo Okonkwo <tokonkwo26@example.net>
+To: Agnes Rosen <agnesr6@example.net>
+Date: 2025-08-10
+Subject: Raven Checkout Redesign: what we decided
+
+Hello Agnes,
+
+To confirm what we agreed about Raven Checkout Redesign today:
+
+- Ayumi Demir owns the release checklist until the end of the project.
+
+- I own the app store submission.
+
+- Nothing changes on the CSS side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Theo Okonkwo
+security lead, Raven Checkout Redesign
+Larkfield

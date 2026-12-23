@@ -1,0 +1,19 @@
+From: Daniel Lopez <daniell3@example.com>
+To: Layla Singh <lsingh20@example.net>
+Date: 2025-04-18
+Subject: Vertex Reporting Pipeline: comments on the model evaluation
+
+Hi Layla,
+
+I read the model evaluation for Vertex Reporting Pipeline. We are close. Two things before it goes out:
+
+1. The Excel section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Astrid Ferrari should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Best,
+Daniel Lopez
+data lead, Vertex Reporting Pipeline
+Larkfield

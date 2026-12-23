@@ -1,0 +1,17 @@
+From: Jin Amari <jamari75@example.com>
+To: Ayumi Guerrero <ayumig3@example.net>
+Date: 2024-09-13
+Subject: Acorn Access Review: where we are
+
+Hi Ayumi,
+
+A short update on Acorn Access Review. I finished the access audit yesterday, and Eleni Cisneros is about halfway through the patch schedule.
+
+The Python side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Thanks,
+Jin Amari
+IT lead, Acorn Access Review
+Larkfield

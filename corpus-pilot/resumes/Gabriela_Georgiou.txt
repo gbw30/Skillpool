@@ -1,0 +1,20 @@
+Gabriela Georgiou
+gabriela.georgiou@example.com
+
+I'm a Senior Security Analyst based in Toronto.
+
+Where I've worked
+
+I joined Halcyon Freight in 2018 as a Senior Security Analyst. I automated account cleanup and removed hundreds of stale logins, drawing on Active Directory. I wrote the documentation new joiners still start with. I closed out an external audit with no major findings.
+
+I joined Ironbark Systems in 2015 as a Junior Security Analyst and stayed until 2018. I mentored two junior colleagues through their first year. I led the response to a phishing incident and wrote the playbook that followed. I trained the wider team on a new process.
+
+I joined Pinebridge Health in 2013 as a Security Analyst and stayed until 2015. I looked after Okta for a company of two thousand people. I presented quarterly results to the leadership team. I took over a stalled project and delivered it within a quarter.
+
+What I'm good at
+
+I'm advanced in Wireshark, Incident Response and Okta. I'm at an intermediate level in Zendesk. I'm a beginner in Active Directory and AWS.
+
+Education
+
+I studied Information Security at Harborview University (BSc, 2010).

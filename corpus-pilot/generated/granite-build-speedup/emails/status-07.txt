@@ -1,0 +1,17 @@
+From: Mateo Ozturk <mozturk98@example.com>
+To: Tamar Quispe <tquispe56@example.net>
+Date: 2025-04-15
+Subject: Granite Build Speedup: where we are
+
+Hi Tamar,
+
+A short update on Granite Build Speedup. I finished the capacity forecast yesterday, and Stefan Aydin is about halfway through the load test plan.
+
+The Jenkins side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Mateo Ozturk
+reporting owner, Granite Build Speedup
+Larkfield

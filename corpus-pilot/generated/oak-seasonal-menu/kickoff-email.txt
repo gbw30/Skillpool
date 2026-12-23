@@ -1,0 +1,16 @@
+From: Alice Ozturk <aliceo9@example.org>
+To: oak-seasonal-menu@larkfield.example
+Date: 2025-03-01
+Subject: Oak Seasonal Menu kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Oak Seasonal Menu. This is who is on it.
+
+I am the food safety owner for Oak Seasonal Menu.
+Zhang, Elena (Senior Event Planner, ezhang69@example.com) will be the kitchen lead for Oak Seasonal Menu.
+Dmitri Nkosi (Catering Manager) is our event lead on Oak Seasonal Menu.
+Esther Nkosi (Analytics Engineer, enkosi24@example.net) joins Oak Seasonal Menu as data analyst.
+
+Thanks,
+Alice

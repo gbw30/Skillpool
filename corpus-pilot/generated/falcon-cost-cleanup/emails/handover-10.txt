@@ -1,0 +1,17 @@
+From: Lucia Silva <lsilva95@example.net>
+To: Hassan Torres <hassan.torres@example.net>
+Date: 2024-03-04
+Subject: Falcon Cost Cleanup: handing over the rollback runbook
+
+Hello Hassan,
+
+From Monday, Amara Baker takes over the rollback runbook on Falcon Cost Cleanup from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the on-call handover.
+
+Please copy Amara Baker on anything new.
+
+Thanks,
+Lucia Silva
+backend engineer, Falcon Cost Cleanup
+Larkfield

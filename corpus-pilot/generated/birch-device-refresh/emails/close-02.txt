@@ -1,0 +1,17 @@
+From: Benedikt Suzuki <benedikts3@example.org>
+To: Zanele Baker <zbaker17@example.com>
+Date: 2023-04-10
+Subject: Birch Device Refresh: closing out
+
+Hello Zanele,
+
+We are nearly done with Birch Device Refresh. What is left is the patch schedule, which Emeka Olsen will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Best,
+Benedikt Suzuki
+IT lead, Birch Device Refresh
+Larkfield

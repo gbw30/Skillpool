@@ -1,0 +1,19 @@
+From: Jasmine Ozturk <jasmineo9@example.org>
+To: Aisha Chen <aisha.chen@example.com>
+Date: 2023-12-22
+Subject: Dynamo Disaster Recovery Test: comments on the on-call handover
+
+Hi Aisha,
+
+I read the on-call handover for Dynamo Disaster Recovery Test. We are close. Two things before it goes out:
+
+1. The Jenkins section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Ngozi Shah should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Jasmine Ozturk
+site reliability engineer, Dynamo Disaster Recovery Test
+Larkfield

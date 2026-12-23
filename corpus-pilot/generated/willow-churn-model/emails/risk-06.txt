@@ -1,0 +1,17 @@
+From: Darius Martins <dariusm4@example.org>
+To: Karim Oduya <karim.oduya@example.net>
+Date: 2023-04-25
+Subject: Willow Churn Model: one risk to watch
+
+Hi Karim,
+
+One thing on Willow Churn Model worries me. We depend on the dashboard review, and only Gustavo Kato knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Thanks,
+Darius Martins
+release manager, Willow Churn Model
+Larkfield

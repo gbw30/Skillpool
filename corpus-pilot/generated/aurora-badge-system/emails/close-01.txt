@@ -1,0 +1,17 @@
+From: Magnus Zamora <magnus.zamora@example.org>
+To: Jasmine Morales <jasmine.morales@example.com>
+Date: 2024-06-02
+Subject: Aurora Badge System: closing out
+
+Hello Jasmine,
+
+We are nearly done with Aurora Badge System. What is left is the patch schedule, which Diego Novak will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Best,
+Magnus Zamora
+security lead, Aurora Badge System
+Larkfield

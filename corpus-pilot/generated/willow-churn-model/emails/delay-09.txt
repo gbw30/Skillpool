@@ -1,0 +1,15 @@
+From: Darius Martins <dariusm4@example.org>
+To: Karim Oduya <karim.oduya@example.net>
+Date: 2023-11-23
+Subject: Willow Churn Model: new date for the data quality checks
+
+Hi Karim,
+
+We will be four days late with the data quality checks for Willow Churn Model. The supplier sent the wrong file and we only noticed today.
+
+Anika Nielsen is on the phone with them now. Nothing else moves, the dashboard review included.
+
+Regards,
+Darius Martins
+release manager, Willow Churn Model
+Larkfield

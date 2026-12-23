@@ -1,0 +1,15 @@
+From: Cyrus Sorensen <cyrus.sorensen@example.com>
+To: Anders Ito <anders.ito@example.com>
+Date: 2025-07-08
+Subject: Aspen Backup Audit: moving the review
+
+Hi Anders,
+
+Can we move the Aspen Backup Audit review to the afternoon? Kenji Bianchi is travelling in the morning and should be there.
+
+I would like twenty minutes on the incident drill and the rest on the access audit.
+
+Thanks,
+Cyrus Sorensen
+IT lead, Aspen Backup Audit
+Larkfield

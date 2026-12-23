@@ -1,0 +1,8 @@
+#lumen-mobile-relaunch channel, exported 2023-12-26
+
+[09:02] Samir Silva: morning. the app store submission is done on my side.
+[09:05] Bruno Haddad: nice. I am still on the React part of Lumen Mobile Relaunch.
+[09:08] Samir Silva: Bruno, can you look at the release checklist after that?
+[09:11] Bruno Haddad: on it.
+[09:14] Bruno Haddad: I used Svelte for two years at my last job, so I can take that part.
+[09:17] Lena Lambert: reminder that the Lumen Mobile Relaunch review is on Thursday. Samir is presenting.

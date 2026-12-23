@@ -51,6 +51,7 @@ SCHEMA = [
     ),
     "CREATE CONSTRAINT spend_day IF NOT EXISTS FOR (n:Spend) REQUIRE n.day IS UNIQUE",
     "CREATE CONSTRAINT search_count_key IF NOT EXISTS FOR (n:SearchCount) REQUIRE n.key IS UNIQUE",
+    "CREATE CONSTRAINT answer_key IF NOT EXISTS FOR (n:Answer) REQUIRE n.key IS UNIQUE",
     "CREATE INDEX person_surname IF NOT EXISTS FOR (n:Person) ON (n.surnameKey)",
     "CREATE INDEX document_job IF NOT EXISTS FOR (n:Document) ON (n.jobId)",
 ]
@@ -97,6 +98,7 @@ def reset_vectors() -> None:
         run(f"DROP INDEX {name} IF EXISTS")
     run(CLEAR_VECTORS)
     run(SET_EMBEDDING_MODEL, model=config.EMBED_MODEL)
+    run(DOCUMENTS_CHANGED)
     init_db()
 
 
@@ -359,6 +361,33 @@ MATCH (c:Chunk)-[:CHUNK_OF]->(d:Document) WHERE c.id IN $ids
 RETURN c.id AS chunkId, c.text AS text, d.id AS docId, d.path AS path
 """
 
+# --- stored answers ----------------------------------------------------------
+# A repeated question gets the answer written before, until the documents change or it is too old.
+# The version is a number that goes up whenever documents are written, removed or re-embedded.
+
+CORPUS_VERSION = "OPTIONAL MATCH (m:Meta {id: 'corpus'}) RETURN coalesce(m.version, 0) AS version"
+
+DOCUMENTS_CHANGED = """
+MERGE (m:Meta {id: 'corpus'}) SET m.version = coalesce(m.version, 0) + 1
+WITH m
+MATCH (a:Answer) DELETE a
+"""
+
+STORED_ANSWER = """
+MATCH (a:Answer {key: $key}) WHERE a.at > datetime() - duration({days: $days})
+RETURN a.results AS results, a.text AS text
+"""
+
+STORE_ANSWER = """
+OPTIONAL MATCH (old:Answer) WHERE old.at <= datetime() - duration({days: $days})
+DELETE old
+WITH DISTINCT 1 AS one
+OPTIONAL MATCH (m:Meta {id: 'corpus'})
+WITH coalesce(m.version, 0) AS now WHERE now = $version
+MERGE (a:Answer {key: $key})
+SET a.results = $results, a.text = $text, a.at = datetime()
+"""
+
 # --- read views -----------------------------------------------------------
 
 PERSON = """
@@ -395,10 +424,16 @@ RETURN COUNT { (:Document) } AS documents, COUNT { (:Chunk) } AS chunks,
        COUNT { (:Chunk)-[:MAY_MENTION]->(:Person) } AS unconfirmedMentions
 """
 
+SIZE = "RETURN COUNT { () } AS nodes, COUNT { ()-->() } AS relationships"
+
 # --- graph view (landing page) ------------------------------------------------
 # Organisation projects, the people on them, and the skills those projects used. Bounded,
 # because the landing page draws every row it is given.
 
+# The graph view draws a part of a large index; these are what the index holds.
+OVERVIEW_TOTALS = """
+RETURN COUNT { (:Person) } AS people, COUNT { (:Project {scope: 'org'}) } AS projects, COUNT { (:Skill) } AS skills
+"""
 OVERVIEW_WORKED_ON = """
 MATCH (p:Person)-[:WORKED_ON]->(pr:Project {scope: 'org'})
 RETURN p.id AS person, p.name AS personName, pr.id AS project, pr.name AS projectName
@@ -419,17 +454,34 @@ RETURN p.id AS person, s.id AS skill ORDER BY person, skill LIMIT $limit
 # --- model spend (PRD R19) ---------------------------------------------------
 # Kept in the graph so the daily cap survives a restart of the service.
 
-SPEND_ON = "MATCH (s:Spend {day: $day}) RETURN sum(s.usd) AS usd"
-
-ADD_SPEND = "MERGE (s:Spend {day: $day}) ON CREATE SET s.usd = $usd ON MATCH SET s.usd = s.usd + $usd"
-
-# Searches per address per day. `key` is the day plus a keyed hash of the address; no address is stored.
-COUNT_SEARCH = """
-MERGE (c:SearchCount {key: $key}) ON CREATE SET c.day = $day, c.n = 1 ON MATCH SET c.n = c.n + 1
-RETURN c.n AS n
+SPEND_ON = """
+MATCH (s:Spend)
+RETURN sum(CASE s.day WHEN $day THEN s.usd ELSE 0 END) AS day, sum(s.usd) AS total
 """
 
-FORGET_SEARCH_COUNTS = "MATCH (c:SearchCount) WHERE c.day <> $day DELETE c"
+# Returns the new totals, which include what other processes on this database have charged.
+ADD_SPEND = """
+MERGE (s:Spend {day: $day}) ON CREATE SET s.usd = $usd ON MATCH SET s.usd = s.usd + $usd
+WITH s.usd AS day
+MATCH (every:Spend)
+RETURN day, sum(every.usd) AS total
+"""
+
+# Searches per address per day, and per visitor (address and device) per week. `key` is the day or
+# week plus a keyed hash; no address or device id is stored. Both counts go up first, which locks
+# them until the query ends, and go back down if either is over: a refused search uses up neither.
+COUNT_SEARCH = """
+MERGE (d:SearchCount {key: $dayKey}) ON CREATE SET d.day = $day, d.n = 0
+MERGE (w:SearchCount {key: $weekKey}) ON CREATE SET w.week = $week, w.n = 0
+SET d.n = d.n + 1, w.n = w.n + 1
+WITH d, w, d.n > $perDay AS dayOver, w.n > $perWeek AS weekOver
+SET d.n = d.n - CASE WHEN dayOver OR weekOver THEN 1 ELSE 0 END,
+    w.n = w.n - CASE WHEN dayOver OR weekOver THEN 1 ELSE 0 END
+RETURN dayOver, weekOver
+"""
+
+# A count has a day or a week, never both, and comparing the missing one gives null, not true.
+FORGET_SEARCH_COUNTS = "MATCH (c:SearchCount) WHERE c.day <> $day OR c.week <> $week DELETE c"
 
 # AuraDB Free pauses an instance after 72 hours of inactivity, and Neo4j's Free-tier FAQ counts
 # only writes as activity, so the health check always changes something.
@@ -494,6 +546,7 @@ def delete_document(doc_id: str) -> bool:
         tx.run(_STRIP_SOURCES, ids=ids).consume()
         tx.run(_DELETE_DOC, id=doc_id).consume()
         tx.run(_DELETE_ORPHANS).consume()
+        tx.run(DOCUMENTS_CHANGED).consume()
         return bool(found)
 
     with driver().session(database=os.environ.get("NEO4J_DATABASE", "neo4j")) as session:
@@ -514,6 +567,7 @@ def overview(limit: int) -> dict:
 
     return {
         "people": named(people), "projects": named(projects), "skills": named(skills),
+        "totals": run(OVERVIEW_TOTALS)[0],
         "workedOn": [[r["person"], r["project"]] for r in worked],
         "used": [[r["project"], r["skill"]] for r in used],
         "has": [[r["person"], r["skill"]] for r in has],

@@ -20,7 +20,7 @@ Do this first, so nothing can run up a bill while you deploy.
 
 1. **Anthropic.** In the Claude Console, open your organization's settings, then **Limits**
    (on some accounts it is under **Billing**, then **Spend limits**). Set the monthly
-   organization limit to **$5**. Calls stop when it is reached, until the next month.
+   organization limit to **$30**. Calls stop when it is reached, until the next month.
 2. **Voyage (MongoDB Atlas).** Atlas documents no hard spending cap for model API keys. Set a
    **billing alert** instead: in Atlas, open the organization, then **Alerts**, and add a
    billing alert for an amount above **$5**. Embedding a search question costs a tiny fraction
@@ -32,9 +32,11 @@ Do this first, so nothing can run up a bill while you deploy.
    stop spending. With uploads off the hosted demo does not use AWS at all; the alert covers
    the bucket's storage and anything else on the account.
 4. **The app's own cap.** The service stops calling Claude and Voyage for the rest of the day
-   once its daily total reaches `DAILY_MODEL_BUDGET_USD` (default 5). Step 4 sets it to **0.50**,
-   so one busy day cannot use the whole month's $5. The total is stored in the graph, so a
-   restart does not reset it.
+   once its daily total reaches `DAILY_MODEL_BUDGET_USD` (**10**), and for good once ingestion and
+   search together reach `TOTAL_MODEL_BUDGET_USD` (**30**). Both totals are stored in the graph, so
+   a restart does not reset them. Each database has its own: spend against a local database is not
+   seen here. To count it, lower the total on Render by what was spent elsewhere. Anthropic's
+   limit above is the one that covers everything, but it starts again every month.
 
 ## 2. Make the secrets (owner)
 
@@ -59,6 +61,26 @@ did, on 2026-11-16), run from `service/`. It changes no data:
 ```bash
 uv run --env-file .env --env-file <aura file> skillpool init-db
 ```
+
+### Replacing the corpus from a local database
+
+Loading documents straight into AuraDB is slow (about half a second a document over the network).
+A corpus already loaded into a local Neo4j 5 moves in minutes as a dump. It replaces everything in
+AuraDB, the spend record included, so copy the `Spend` nodes into the local database first
+(`MERGE (s:Spend {day: ...})`, adding to `usd`), and delete its `Answer` and `SearchCount` nodes.
+
+```bash
+docker stop <container>
+docker run --rm -v <its data volume>:/data -v "$PWD/dump":/dumps neo4j:5-community \
+  neo4j-admin database dump neo4j --to-path=/dumps
+docker start <container>
+# AURA_URI, AURA_USER and AURA_PASS are the three values of the credentials file.
+docker run --rm -v "$PWD/dump":/dumps -e AURA_URI -e AURA_USER -e AURA_PASS --entrypoint bash neo4j:5-community -c \
+  'neo4j-admin database upload neo4j --from-path=/dumps --to-uri="$AURA_URI" --to-user="$AURA_USER" --to-password="$AURA_PASS" --overwrite-destination=true'
+```
+
+Then run `init-db` as above, and set `SOURCE_BASE_URL` on the service to the folder the corpus was
+loaded from: the paths are the same in every corpus, so the old value opens the wrong files.
 
 ## 4. Deploy the service on Render (owner)
 
@@ -85,11 +107,13 @@ and take about a minute to start again; step 6 keeps the service and the databas
    | `NEO4J_USERNAME` | from the same file |
    | `NEO4J_PASSWORD` | from the same file |
    | `SERVICE_SIGNING_SECRET` | the value from step 2 |
-   | `SOURCE_BASE_URL` | `https://github.com/gbw30/Skillpool/blob/main/corpus` |
-   | `DAILY_MODEL_BUDGET_USD` | `0.50` |
-   | `SEARCH_RATE_PER_MIN` | `5` (searches per visitor per minute) |
+   | `SOURCE_BASE_URL` | `https://github.com/gbw30/Skillpool/blob/main/corpus-pilot` (the folder the database was loaded from; `.../corpus` for the small corpus) |
+   | `DAILY_MODEL_BUDGET_USD` | `10` |
+   | `TOTAL_MODEL_BUDGET_USD` | `30` (over all days, ingestion and search together) |
+   | `SEARCH_RATE_PER_MIN` | `5` (searches per internet address per minute) |
    | `SEARCH_RATE_TOTAL_PER_MIN` | `20` (searches per minute for everyone together) |
-   | `SEARCH_RATE_PER_DAY` | `20` (searches per visitor per day, counted in AuraDB; the default) |
+   | `SEARCH_RATE_PER_WEEK` | `5` (searches per visitor per week, counted in AuraDB; the default) |
+   | `SEARCH_RATE_PER_DAY` | `20` (searches per internet address per day, counted in AuraDB; the default) |
 
    Leave the `S3_*` and `AWS_*` variables out: they are only used for uploads.
 4. Create the service and wait for the first deploy. Open
@@ -118,6 +142,9 @@ public. Only the web app holds the signing secret.
 4. Deploy. Changing a variable later needs a **Redeploy** to take effect.
 
 An update that changes the access cookie (2026-11-16 did) signs everyone out once.
+The service refuses a search that comes without a device id, so the update that added the weekly
+limit needs the web app deployed first, or at the same time. The update that stores answers added a
+uniqueness rule: run `skillpool init-db` once more against AuraDB, as in step 3. It keeps the data.
 
 ## 5b. Turn on security reports (owner)
 
@@ -149,7 +176,7 @@ every demo.
 ## 7. Check the live site
 
 1. Open the Vercel address. You get the access page. Enter the access code.
-2. The home page says **Indexed** with 143 people, and the brain lights a path under the
+2. The home page says **Indexed** with 1,024 people, and the brain lights a path under the
    question.
 3. Search "Who has hands-on experience with Kafka?". People appear with quoted passages, and
    the short answer is written out.
@@ -172,6 +199,9 @@ answers come from.
 | "Index unreachable · showing a sample" | The service is asleep or down, `SERVICE_URL` is wrong, or the two signing secrets differ |
 | `/healthz` shows `"database":false` | AuraDB is paused, or a `NEO4J_*` value is wrong |
 | A search says "The search index is not reachable right now." | AuraDB is paused or deleted: its `NEO4J_URI` host no longer resolves. Resume it in the Aura console. If it is gone, make a new instance, run `init-db` and `ingest-dir ../corpus` against it from `service/` with the extraction cache (README, Deploy), then set the new `NEO4J_*` values on Render |
-| "Today's search budget is used up." | The day's `DAILY_MODEL_BUDGET_USD` is used up; it resets at midnight on the server's clock (UTC on Render) |
+| "The whole budget for this demo is used up." | Spend over all days has reached `TOTAL_MODEL_BUDGET_USD`; raise it to go on |
+| "Today's budget is used up." | The day's `DAILY_MODEL_BUDGET_USD` is used up; it resets at midnight on the server's clock (UTC on Render) |
+| "You have used this week's 5 searches." | That browser's weekly limit, `SEARCH_RATE_PER_WEEK`; it resets on Monday at 00:00 UTC |
+| "Your browser did not send the cookie that counts searches." on every try | The browser blocks cookies, or the site on Vercel is older than the service on Render: redeploy it |
 | Searches fail every time, with no budget message | The Anthropic monthly limit is reached, or a key is wrong; the service's log on Render shows which |
 | "Open source" answers 404 | `SOURCE_BASE_URL` is missing on the service |

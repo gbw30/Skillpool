@@ -1,0 +1,17 @@
+From: Zoe Kato <zkato70@example.net>
+To: Arjun Ziegler <aziegler83@example.com>
+Date: 2025-02-28
+Subject: Amber Zero Trust Rollout: budget question
+
+Hi Arjun,
+
+The Amber Zero Trust Rollout budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the vendor review: twice the hours we planned.
+
+Anders Ito and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the access audit?
+
+Regards,
+Zoe Kato
+program lead, Amber Zero Trust Rollout
+Larkfield

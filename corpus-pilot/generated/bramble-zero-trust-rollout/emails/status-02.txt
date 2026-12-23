@@ -1,0 +1,17 @@
+From: Sofia Gupta <sofiag4@example.com>
+To: Magnus Zamora <magnus.zamora@example.org>
+Date: 2024-06-20
+Subject: Bramble Zero Trust Rollout: where we are
+
+Hi Magnus,
+
+A short update on Bramble Zero Trust Rollout. I finished the vendor review yesterday, and A. Gupta is about halfway through the access audit.
+
+The Wireshark side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Sofia Gupta
+security lead, Bramble Zero Trust Rollout
+Larkfield

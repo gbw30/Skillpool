@@ -1,0 +1,15 @@
+From: Wei Nielsen <wei.nielsen@example.net>
+To: Sofia Morales <sofia.morales@example.net>
+Date: 2024-07-11
+Subject: Cobalt Reporting Pipeline: moving the review
+
+Hi Sofia,
+
+Can we move the Cobalt Reporting Pipeline review to the afternoon? Salma Larsen is travelling in the morning and should be there.
+
+I would like twenty minutes on the data quality checks and the rest on the data backfill.
+
+Regards,
+Wei Nielsen
+data analyst, Cobalt Reporting Pipeline
+Larkfield

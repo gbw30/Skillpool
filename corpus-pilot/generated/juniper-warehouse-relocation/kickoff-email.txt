@@ -1,0 +1,17 @@
+From: Milan Ziegler <mziegler80@example.net>
+To: juniper-warehouse-relocation@larkfield.example
+Date: 2024-01-02
+Subject: Juniper Warehouse Relocation kickoff: who is doing what
+
+Hi all,
+
+Juniper Warehouse Relocation starts this month, so here is the team.
+
+I am the inventory planner for Juniper Warehouse Relocation.
+Ruth Fujita (Demand Planner, ruthf5@example.org) will be the buyer for Juniper Warehouse Relocation.
+Dalia Guerrero (Senior Procurement Specialist) will be the logistics lead for Juniper Warehouse Relocation.
+zbaker17@example.com (Senior Public Relations Manager) will be the community contact for Juniper Warehouse Relocation.
+Petra Tiwari (Video Producer, petrat2@example.com) joins Juniper Warehouse Relocation as producer.
+
+Thanks,
+Milan

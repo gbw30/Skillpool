@@ -1,0 +1,17 @@
+From: Miguel Reyes <miguelr2@example.org>
+To: Dmitri Ibarra <dmitrii2@example.net>
+Date: 2025-06-13
+Subject: Lantern Bid Response: handing over the account plan
+
+Hello Dmitri,
+
+From Monday, Camille Sorensen takes over the account plan on Lantern Bid Response from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the pipeline review.
+
+Please copy Camille Sorensen on anything new.
+
+Regards,
+Miguel Reyes
+partner manager, Lantern Bid Response
+Larkfield

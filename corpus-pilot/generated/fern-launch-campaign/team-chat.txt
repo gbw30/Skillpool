@@ -1,0 +1,8 @@
+#fern-launch-campaign channel, exported 2023-11-14
+
+[09:02] Magnus Keller: heads up, I am going to be late with the results report.
+[09:06] Dalia Kumar: thanks. the Google Analytics piece for Fern Launch Campaign is nearly there.
+[09:10] Magnus Keller: Dalia, can you look at the campaign brief after that?
+[09:14] Dalia Kumar: can it wait until tomorrow? I am out this afternoon.
+[09:18] Adrian Okonkwo: I have run Webflow for a whole team before, happy to own it here.
+[09:22] Adrian Okonkwo: reminder that the Fern Launch Campaign review is on Thursday. Magnus is presenting.

@@ -1,0 +1,17 @@
+From: Mariam Shapiro <mariams3@example.net>
+To: Alice Kovacs <alice.kovacs@example.net>
+Date: 2023-09-18
+Subject: Beacon Reference Library: stuck on the stability report
+
+Hi Alice,
+
+I am blocked on the stability report for Beacon Reference Library. I need a decision from you before Thursday, or we lose the week.
+
+Alejandro Sato has the background if you want a second opinion.
+
+The choice is between waiting for the full numbers and going ahead with what we have. I would go ahead.
+
+Regards,
+Mariam Shapiro
+bench lead, Beacon Reference Library
+Larkfield

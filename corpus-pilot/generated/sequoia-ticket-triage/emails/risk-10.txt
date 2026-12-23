@@ -1,0 +1,17 @@
+From: Olga Moreau <olgam5@example.com>
+To: Ruth Walker <ruth.walker@example.com>
+Date: 2023-03-24
+Subject: Sequoia Ticket Triage: one risk to watch
+
+Hi Ruth,
+
+One thing on Sequoia Ticket Triage worries me. We depend on the handoff notes, and only N. Keller knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Thanks,
+Olga Moreau
+support lead, Sequoia Ticket Triage
+Larkfield

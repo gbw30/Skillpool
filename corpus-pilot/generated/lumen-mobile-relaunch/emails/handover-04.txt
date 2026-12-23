@@ -1,0 +1,17 @@
+From: Lena Lambert <lena.lambert@example.com>
+To: Samir Silva <samirs9@example.net>
+Date: 2023-03-25
+Subject: Lumen Mobile Relaunch: handing over the release checklist
+
+Hello Samir,
+
+From Monday, Elena Olsen takes over the release checklist on Lumen Mobile Relaunch from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the accessibility pass.
+
+Please copy Elena Olsen on anything new.
+
+Best,
+Lena Lambert
+web engineer, Lumen Mobile Relaunch
+Larkfield

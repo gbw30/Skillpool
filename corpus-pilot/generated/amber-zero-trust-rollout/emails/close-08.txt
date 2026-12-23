@@ -1,0 +1,17 @@
+From: Zoe Kato <zkato70@example.net>
+To: Arjun Ziegler <aziegler83@example.com>
+Date: 2025-01-25
+Subject: Amber Zero Trust Rollout: closing out
+
+Hello Arjun,
+
+We are nearly done with Amber Zero Trust Rollout. What is left is the laptop inventory, which M. Ahmadi will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Regards,
+Zoe Kato
+program lead, Amber Zero Trust Rollout
+Larkfield

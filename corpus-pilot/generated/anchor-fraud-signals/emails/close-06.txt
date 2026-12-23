@@ -1,0 +1,17 @@
+From: Catalina Eriksen <catalinae3@example.com>
+To: Darius Andersson <darius.andersson@example.net>
+Date: 2023-07-01
+Subject: Anchor Fraud Signals: closing out
+
+Hello Darius,
+
+We are nearly done with Anchor Fraud Signals. What is left is the data backfill, which Naomi Richter will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Thanks,
+Catalina Eriksen
+data lead, Anchor Fraud Signals
+Larkfield

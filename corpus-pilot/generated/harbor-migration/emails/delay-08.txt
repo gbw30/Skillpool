@@ -1,0 +1,15 @@
+From: Tomas Banerjee <tomas.banerjee@example.net>
+To: Aisha Chen <aisha.chen@example.com>
+Date: 2023-08-24
+Subject: Harbor Migration: new date for the cutover checklist
+
+Hi Aisha,
+
+We will be four days late with the cutover checklist for Harbor Migration. The supplier sent the wrong file and we only noticed today.
+
+J. Kato is on the phone with them now. Nothing else moves, the on-call handover included.
+
+Regards,
+Tomas Banerjee
+model owner, Harbor Migration
+Larkfield

@@ -1,0 +1,17 @@
+From: Ngozi Shah <nshah47@example.org>
+To: Priya Garcia <priyag1@example.net>
+Date: 2023-05-24
+Subject: Dynamo Disaster Recovery Test: where we are
+
+Hi Priya,
+
+A short update on Dynamo Disaster Recovery Test. I finished the rollback runbook yesterday, and Aisha Chen is about halfway through the on-call handover.
+
+The Jenkins side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Ngozi Shah
+tech lead, Dynamo Disaster Recovery Test
+Larkfield

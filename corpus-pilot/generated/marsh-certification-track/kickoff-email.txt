@@ -1,0 +1,19 @@
+From: Petra Andersson <petraa9@example.net>
+To: marsh-certification-track@larkfield.example
+Date: 2023-04-18
+Subject: Marsh Certification Track kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Marsh Certification Track. This is who is on it.
+
+I am the facilitator for Marsh Certification Track.
+Dorothy Obi (Corporate Trainer) will be the program lead for Marsh Certification Track.
+Iyer, Ravi (Instructional Designer, ravi.iyer@example.org) joins Marsh Certification Track as assessment lead.
+Achebe, Amara (Instructional Designer) joins Marsh Certification Track as course author.
+Akira Abbasi (Demand Planner, akiraa5@example.org) is our buyer on Marsh Certification Track.
+Jonas Hernandez (Logistics Coordinator) joins Marsh Certification Track as inventory planner.
+Jonas starts on Marsh Certification Track in 2023-04.
+
+Thanks,
+Petra

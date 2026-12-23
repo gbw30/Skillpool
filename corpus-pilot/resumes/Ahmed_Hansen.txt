@@ -1,0 +1,18 @@
+Ahmed Hansen
+ahmed.hansen@example.com
+
+I'm a Senior Frontend Engineer based in Nairobi.
+
+Where I've worked
+
+I joined Stonebridge Capital in 2019 as a Senior Frontend Engineer. I paired with designers to turn mockups into working screens. I took over a stalled project and delivered it within a quarter.
+
+I joined Fernhill Insurance in 2015 as a Frontend Engineer and stayed until 2019. I set up the test suite and brought flaky tests under control. I wrote the documentation new joiners still start with.
+
+What I'm good at
+
+I'd call myself an expert in JavaScript, Kotlin and Swift. I'm advanced in TypeScript, CSS and Speech Writing. I'm at an intermediate level in React, Figma and Cost Estimating.
+
+Education
+
+I studied Software Engineering at Lakeshore Institute of Technology (BSc, 2011).

@@ -1,0 +1,63 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (skillpool)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 <<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+>>
+>>
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Contents 5 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 1278
+>>
+stream
+BT /F1 10 Tf 12 TL 54 728 Td (Sunita Mazur) Tj T* (Senior Data Engineer) Tj T* (sunita.mazur@example.net | 555-0166 | Denver) Tj T* T* (EXPERIENCE) Tj T* (Senior Data Engineer, Paperbirch Publishing \(2023 to present\)) Tj T* (- Turned loose questions from other teams into dashboards people trust, using PyTorch.) Tj T* (- Mentored two junior colleagues through their first year.) Tj T* T* (Machine Learning Engineer, Larkspur Foods \(2021 to 2023\)) Tj T* (- Trained and shipped a forecasting model that the finance team still uses.) Tj T* (- Worked with three other departments on a company-wide deadline and hit it.) Tj T* T* (Data Engineer, Saltmarsh Media \(2017 to 2021\)) Tj T* (- Built the pipelines that feed the company's weekly reporting, mostly in Looker.) Tj T* (- Trained the wider team on a new process.) Tj T* (- Cut a nightly job from four hours to forty minutes by rewriting it with BigQuery.) Tj T* T* (EDUCATION) Tj T* (BA in Statistics, Ashgrove College, 2013) Tj T* T* (SKILLS) Tj T* (PyTorch \(expert\), Looker \(advanced\), SQL \(beginner\), BigQuery \(intermediate\), Tableau) Tj T* (\(advanced\), Solution Selling \(expert\), Email Marketing \(intermediate\)) Tj T* T* (PROJECTS) Tj T* (Portfolio Site: a side project I built in my own time.) Tj T* ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000166 00000 n 
+0000000374 00000 n 
+trailer
+<<
+/Size 6
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+1704
+%%EOF

@@ -1,0 +1,17 @@
+From: Lena Singh <lenas3@example.net>
+To: Arjun Takahashi <arjunt3@example.com>
+Date: 2025-02-08
+Subject: Badger Password Reset Rework: where we are
+
+Hi Arjun,
+
+A short update on Badger Password Reset Rework. I finished the incident drill yesterday, and Rosa Ahmadi is about halfway through the patch schedule.
+
+The AWS side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Lena Singh
+security lead, Badger Password Reset Rework
+Larkfield

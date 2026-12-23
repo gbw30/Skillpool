@@ -7,17 +7,17 @@ import pytest
 from pypdf import PdfWriter
 from pypdf.generic import DecodedStreamObject, DictionaryObject, NameObject
 
-from skillpool import config, llm, signing, storage
+from skillpool import config, graph, llm, signing, storage
 from skillpool.cli import identity_scores
 from skillpool.ingest.chunk import chunk
-from skillpool.ingest import extract as extraction
+from skillpool.ingest import batch, extract as extraction
 from skillpool.ingest.extract import Extraction, PersonFacts, ProjectDef, ProjectSkill, SkillFact
 from skillpool.ingest.job import Prepared, _write_order
 from skillpool.ingest.parse import ParseError, parse, parse_safely
 from skillpool.ingest.resolve import Context, Name, better_name, decide, name_match, parse_name, score
 from skillpool.ingest.verify import Locator, verify
 from skillpool.search.fuse import rrf
-from skillpool.search import synthesize
+from skillpool.search import answers, retrieve, synthesize
 from skillpool.search.retrieve import _by_evidence, _ranked, _skill_strength
 from skillpool.search.synthesize import NO_SUMMARY, check_sentence, validated
 from skillpool.text import skill_id, slug, snippet
@@ -571,3 +571,171 @@ def test_a_long_file_name_keeps_its_extension():
     name = "n" * 130 + ".pdf"
     assert storage.safe_path(name) == "n" * 116 + ".pdf"
     assert storage.safe_path("a/" + "b" * 200) == "a/" + "b" * 120
+
+
+class FakeLedger:
+    """The Spend nodes of one database, shared by every process that uses it."""
+
+    def __init__(self, **days):
+        self.days = days
+
+    def run(self, query, **p):
+        if query == graph.ADD_SPEND:
+            self.days[p["day"]] = self.days.get(p["day"], 0.0) + p["usd"]
+        else:
+            assert query == graph.SPEND_ON
+        return [{"day": self.days.get(p["day"], 0.0), "total": sum(self.days.values())}]
+
+
+def test_spend_is_capped_per_day_and_in_total(monkeypatch):
+    ledger = FakeLedger(**{"2026-01-01": 25.0})
+    monkeypatch.setattr(graph, "run", ledger.run)
+    monkeypatch.setattr(llm, "_spend", {})
+    monkeypatch.setattr(llm, "_today", lambda: "2026-01-02")
+    monkeypatch.setattr(config, "DAILY_MODEL_BUDGET_USD", 4.0)
+    monkeypatch.setattr(config, "TOTAL_MODEL_BUDGET_USD", 30.0)
+    llm._check_budget()
+    assert llm.budget_left() == 4.0
+    ledger.days["2026-01-02"] = 3.0  # charged by another process on the same database
+    llm._charge(1.0)
+    assert llm.spent_today() == 4.0 and llm.spent_total() == 29.0
+    with pytest.raises(llm.BudgetExceeded, match="Today"):
+        llm._check_budget()
+    monkeypatch.setattr(llm, "_today", lambda: "2026-01-03")  # a new day resets the first cap only
+    llm._charge(1.0)
+    assert llm.spent_today() == 1.0
+    with pytest.raises(llm.BudgetExceeded, match="whole"):
+        llm._check_budget()
+
+
+# --- reading in batches ----------------------------------------------------------
+
+def test_a_batch_fills_the_cache_ingest_reads_from_and_is_paid_for_once(tmp_path, monkeypatch):
+    root = tmp_path / "docs"
+    root.mkdir()
+    for name, text in {"a.md": "Atlas", "b.md": "Borealis", "long.md": "x " * config.LONG_DOC_CHARS}.items():
+        (root / name).write_text(text)
+    files = sorted(root.iterdir())
+    monkeypatch.setattr(config, "EXTRACT_CACHE_DIR", str(tmp_path / "cache"))
+    monkeypatch.setattr(llm, "_check_budget", lambda: None)
+    monkeypatch.setattr(llm, "budget_left", lambda: 1.0)
+    charged, sent, ready = [], [], []
+    monkeypatch.setattr(llm, "_charge", charged.append)
+
+    class Usage:
+        input_tokens, output_tokens = 1000, 1000
+
+    def row(key, kind, text="", stop="end_turn"):
+        message = type("M", (), {"usage": Usage, "stop_reason": stop, "content": [type("B", (), {"type": "text", "text": text})]})
+        return type("Row", (), {"custom_id": key, "result": type("R", (), {"type": kind, "message": message})})
+
+    class Batches:
+        def create(self, requests):
+            sent.append(requests)
+            return type("Batch", (), {"id": f"batch-{len(sent)}"})
+
+        def retrieve(self, batch_id):
+            return type("Batch", (), {"processing_status": "ended" if ready else "in_progress"})
+
+        def results(self, batch_id):
+            good = Extraction(kind="other", people=[], projects=[]).model_dump_json()
+            keys = [r["custom_id"] for r in sent[int(batch_id[-1]) - 1]]
+            return [row(keys[0], "succeeded", good), *(row(k, "succeeded", '{"kind": "ot', "max_tokens") for k in keys[1:])]
+
+    monkeypatch.setattr(llm, "_claude", lambda: type("C", (), {"messages": type("Ms", (), {"batches": Batches()})}))
+
+    def stopped(seconds):
+        raise KeyboardInterrupt
+
+    monkeypatch.setattr(batch.time, "sleep", stopped)
+    with pytest.raises(KeyboardInterrupt):
+        batch.read_folder(root, files)  # stopped while the batch is still running
+    assert len(sent) == 1 and [len(r["custom_id"]) for r in sent[0]] == [64, 64]
+    assert sent[0][0]["params"]["output_config"]["format"]["type"] == "json_schema"
+
+    ready.append(True)
+    # The first batch is picked up again; only the document it failed on is sent a second time.
+    assert batch.read_folder(root, files) == {"read": 2, "sent": 1, "leftForIngest": 1, "overBudget": 0}
+    assert [len(s) for s in sent] == [2, 1]
+    one = (1000 * config.PRICE_IN + 1000 * config.PRICE_OUT) / 1e6 / 2  # half price, cut-off answers included
+    assert charged == [pytest.approx(2 * one), pytest.approx(one)]
+    (root / "c.md").write_text("Cinder")
+    monkeypatch.setattr(llm, "budget_left", lambda: 0.00001)
+    assert batch.read_folder(root, sorted(root.iterdir()))["overBudget"] == 1 and len(sent) == 2
+    monkeypatch.setattr(extraction, "_call", lambda text, name: pytest.fail("ingest asked the model again"))
+    for name, text in (("a.md", "Atlas"), ("b.md", "Borealis")):
+        assert extraction.extract(text, [], name).kind == "other"
+
+
+# --- stored answers ---------------------------------------------------------------
+
+def test_a_repeated_question_is_answered_without_the_model(monkeypatch):
+    stored, version, asked = {}, [1], []
+
+    def run(query, **p):
+        if query == graph.STORED_ANSWER:
+            return [stored[p["key"]]] if p["key"] in stored else []
+        if query == graph.CORPUS_VERSION:
+            return [{"version": version[0]}]
+        assert query == graph.STORE_ANSWER
+        if p["version"] == version[0]:
+            stored[p["key"]] = {"results": p["results"], "text": p["text"]}
+        return []
+
+    def answer(question, results):
+        asked.append(question)
+        yield from ("Aaron fits [1]. ", "Bea does not [2].")
+
+    monkeypatch.setenv("SERVICE_SIGNING_SECRET", "secret")
+    monkeypatch.setattr(graph, "run", run)
+    monkeypatch.setattr(answers, "search", lambda question, mode: {"confidence": "ok", "people": [mode]})
+    monkeypatch.setattr(synthesize, "answer", answer)
+    first = list(answers.respond("Who knows Docker?", "hybrid"))
+    again = list(answers.respond("  who knows  docker ", "hybrid"))
+    assert len(asked) == 1 and again[0] == first[0]
+    assert again[1][1]["text"] == "".join(data["text"] for _, data in first[1:])
+    assert "docker" not in " ".join(stored).lower()  # the question itself is not kept
+    list(answers.respond("Who knows Docker?", "vector"))
+    list(answers.respond("Who knows C++?", "hybrid"))
+    list(answers.respond("Who knows C?", "hybrid"))
+    assert len(asked) == 4
+
+    # Documents that change while an answer is being written keep it from being stored.
+    events = answers.respond("Who knows Python?", "hybrid")
+    next(events)
+    version[0] = 2
+    list(events)
+    list(answers.respond("Who knows Python?", "hybrid"))
+    assert len(asked) == 6
+    # Nothing usable was written: ask again next time.
+    monkeypatch.setattr(synthesize, "answer", lambda q, r: asked.append(q) or iter([synthesize.NO_SUMMARY]))
+    list(answers.respond("Who knows Go?", "hybrid"))
+    list(answers.respond("Who knows Go?", "hybrid"))
+    assert len(asked) == 8
+
+
+def test_text_alone_has_to_be_a_closer_match(monkeypatch):
+    floors = []
+
+    def run(query, **params):
+        if query == graph.VECTOR_PEOPLE:
+            floors.append(params["floor"])
+        return []
+
+    monkeypatch.setattr(graph, "run", run)
+    for found in ([], [{"id": "kafka", "name": "Kafka"}]):  # nothing asked for is in the graph, then a skill is
+        monkeypatch.setattr(retrieve, "understand", lambda question, mode, found=found: ([0.0], found, []))
+        assert retrieve.search("Who has LabVIEW experience?", "hybrid")["confidence"] == "none"
+    retrieve.search("Who has LabVIEW experience?", "vector")  # the evaluation's baseline keeps the plain floor
+    assert floors == [config.TEXT_ONLY_FLOOR, config.VECTOR_FLOOR, config.VECTOR_FLOOR]
+    assert config.TEXT_ONLY_FLOOR > config.VECTOR_FLOOR
+
+
+def test_a_stored_answer_does_not_outlive_a_change_to_how_people_are_found(monkeypatch):
+    monkeypatch.setenv("SERVICE_SIGNING_SECRET", "secret")
+    before = answers._key("Who knows Docker?", "hybrid")
+    monkeypatch.setattr(config, "TEXT_ONLY_FLOOR", config.TEXT_ONLY_FLOOR + 0.01)
+    floor_changed = answers._key("Who knows Docker?", "hybrid")
+    monkeypatch.setattr(answers, "_RULES", answers._RULES + 1)
+    assert len({before, floor_changed, answers._key("Who knows Docker?", "hybrid")}) == 3
+

@@ -1,0 +1,17 @@
+From: Nina Navarro <nina.navarro@example.org>
+To: Irina Mazur <irina.mazur@example.net>
+Date: 2025-07-07
+Subject: Borealis Observability Rollout: stuck on the on-call handover
+
+Hi Irina,
+
+I am blocked on the on-call handover for Borealis Observability Rollout. I need a decision from you before Thursday, or we lose the week.
+
+Olga Weber has the background if you want a second opinion.
+
+The choice is between waiting for the full numbers and going ahead with what we have. I would go ahead.
+
+Thanks,
+Nina Navarro
+release manager, Borealis Observability Rollout
+Larkfield

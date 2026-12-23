@@ -1,0 +1,17 @@
+From: Sana Brennan <sbrennan59@example.com>
+To: pioneer-account-settings@larkfield.example
+Date: 2025-04-16
+Subject: Pioneer Account Settings kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Pioneer Account Settings. This is who is on it.
+
+I am the mobile engineer for Pioneer Account Settings.
+Ferrari, Valentina (Web Developer) joins Pioneer Account Settings as web engineer.
+Paolo Park (Senior Web Developer) will be the QA lead for Pioneer Account Settings.
+Daniel Barros (Senior Laboratory Technician, danielb6@example.net) will be the sample coordinator for Pioneer Account Settings.
+Bianca Baker (Research Scientist, bbaker70@example.com) will be the method reviewer for Pioneer Account Settings.
+
+Thanks,
+Sana

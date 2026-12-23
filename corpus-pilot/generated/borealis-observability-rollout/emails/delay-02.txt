@@ -1,0 +1,15 @@
+From: Irina Mazur <irina.mazur@example.net>
+To: Nina Navarro <nina.navarro@example.org>
+Date: 2025-09-17
+Subject: Borealis Observability Rollout: new date for the cutover checklist
+
+Hi Nina,
+
+We will be four days late with the cutover checklist for Borealis Observability Rollout. The supplier sent the wrong file and we only noticed today.
+
+O. Weber is on the phone with them now. Nothing else moves, the on-call handover included.
+
+Best,
+Irina Mazur
+tech lead, Borealis Observability Rollout
+Larkfield

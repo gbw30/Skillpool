@@ -1,0 +1,21 @@
+From: Georgia Bianchi <georgia.bianchi@example.com>
+To: Lars Barros <lars.barros@example.org>
+Date: 2023-03-28
+Subject: Flint Accessibility Upgrade: what we decided
+
+Hello Lars,
+
+To confirm what we agreed about Flint Accessibility Upgrade today:
+
+- Kai Mancini owns the floor plan until the end of the project.
+
+- I own the contractor schedule.
+
+- Nothing changes on the Electrical Installation side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Georgia Bianchi
+design lead, Flint Accessibility Upgrade
+Larkfield

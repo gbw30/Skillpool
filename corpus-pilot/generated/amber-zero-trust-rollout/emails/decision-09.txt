@@ -1,0 +1,21 @@
+From: Anders Ito <anders.ito@example.com>
+To: Zoe Kato <zkato70@example.net>
+Date: 2025-05-02
+Subject: Amber Zero Trust Rollout: what we decided
+
+Hello Zoe,
+
+To confirm what we agreed about Amber Zero Trust Rollout today:
+
+- Arjun Ziegler owns the access audit until the end of the project.
+
+- I own the laptop inventory.
+
+- Nothing changes on the Incident Response side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Anders Ito
+security lead, Amber Zero Trust Rollout
+Larkfield

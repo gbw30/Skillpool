@@ -1,0 +1,21 @@
+From: Kenji Bianchi <kenjib8@example.org>
+To: Quentin Popescu <quentinp3@example.org>
+Date: 2023-09-22
+Subject: Crane Loading Dock Extension: what we decided
+
+Hello Quentin,
+
+To confirm what we agreed about Crane Loading Dock Extension today:
+
+- R. Ibarra owns the permit package until the end of the project.
+
+- I own the punch list.
+
+- Nothing changes on the Permit Applications side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Kenji Bianchi
+design lead, Crane Loading Dock Extension
+Larkfield

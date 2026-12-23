@@ -1,0 +1,17 @@
+From: Bruno Haddad <bruno.haddad@example.com>
+To: Samir Silva <samirs9@example.net>
+Date: 2023-03-16
+Subject: Lumen Mobile Relaunch: closing out
+
+Hello Samir,
+
+We are nearly done with Lumen Mobile Relaunch. What is left is the performance budget, which L. Lambert will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Regards,
+Bruno Haddad
+frontend lead, Lumen Mobile Relaunch
+Larkfield

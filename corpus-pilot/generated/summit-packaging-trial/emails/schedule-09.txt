@@ -1,0 +1,15 @@
+From: Adrian Jensen <ajensen98@example.org>
+To: Ivan Jensen <ivan.jensen@example.net>
+Date: 2025-04-26
+Subject: Summit Packaging Trial: moving the review
+
+Hi Ivan,
+
+Can we move the Summit Packaging Trial review to the afternoon? Milan Brennan is travelling in the morning and should be there.
+
+I would like twenty minutes on the changeover checklist and the rest on the tooling order.
+
+Best,
+Adrian Jensen
+design lead, Summit Packaging Trial
+Larkfield

@@ -1,0 +1,16 @@
+From: Mateo Khan <mateo.khan@example.net>
+To: dune-generator-installation@larkfield.example
+Date: 2025-01-24
+Subject: Dune Generator Installation kickoff: who is doing what
+
+Hi all,
+
+Dune Generator Installation starts this month, so here is the team.
+
+I am the permit contact for Dune Generator Installation.
+Lars Barros (Site Supervisor, lars.barros@example.org) will be the site lead for Dune Generator Installation.
+Renata Fischer (Facilities Manager) joins Dune Generator Installation as design lead.
+T. Varga (Senior People Partner) is our program owner on Dune Generator Installation.
+
+Thanks,
+Mateo

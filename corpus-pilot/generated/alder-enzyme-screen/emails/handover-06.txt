@@ -1,0 +1,17 @@
+From: Benedikt Ivanov <benedikti1@example.org>
+To: Catalina Flores <catalina.flores@example.com>
+Date: 2024-04-08
+Subject: Alder Enzyme Screen: handing over the calibration run
+
+Hello Catalina,
+
+From Monday, Sana Alvarez takes over the calibration run on Alder Enzyme Screen from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the sample log.
+
+Please copy Sana Alvarez on anything new.
+
+Thanks,
+Benedikt Ivanov
+quality lead, Alder Enzyme Screen
+Larkfield

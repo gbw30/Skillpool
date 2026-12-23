@@ -1,0 +1,7 @@
+#nimbus-search-redesign channel, exported 2023-09-28
+
+[09:02] Katarina Nkosi: heads up, I am going to be late with the release checklist.
+[09:05] Hana Alvarez: thanks. the GraphQL piece for Nimbus Search Redesign is nearly there.
+[09:08] Katarina Nkosi: Hana, can you look at the app store submission after that?
+[09:11] Hana Alvarez: yes, will do.
+[09:14] Chidi Murphy: reminder that the Nimbus Search Redesign review is on Thursday. Katarina is presenting.

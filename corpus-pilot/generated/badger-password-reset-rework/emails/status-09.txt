@@ -1,0 +1,17 @@
+From: Arjun Castillo <arjun.castillo@example.com>
+To: Simone Guerrero <simone.guerrero@example.net>
+Date: 2025-09-11
+Subject: Badger Password Reset Rework: where we are
+
+Hi Simone,
+
+A short update on Badger Password Reset Rework. I finished the access audit yesterday, and Lena Singh is about halfway through the laptop inventory.
+
+The Okta side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Thanks,
+Arjun Castillo
+quality lead, Badger Password Reset Rework
+Larkfield

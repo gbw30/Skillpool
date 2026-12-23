@@ -1,0 +1,17 @@
+From: Wanda Pacheco <wpacheco37@example.com>
+To: Ivan Petrov <ipetrov69@example.net>
+Date: 2023-01-02
+Subject: Crane Loading Dock Extension: handing over the contractor schedule
+
+Hello Ivan,
+
+From Monday, Rafael Ibarra takes over the contractor schedule on Crane Loading Dock Extension from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the punch list.
+
+Please copy Rafael Ibarra on anything new.
+
+Best,
+Wanda Pacheco
+documentation owner, Crane Loading Dock Extension
+Larkfield

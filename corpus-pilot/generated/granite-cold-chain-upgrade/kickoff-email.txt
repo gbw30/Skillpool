@@ -1,0 +1,17 @@
+From: Diego Yang <dyang39@example.net>
+To: granite-cold-chain-upgrade@larkfield.example
+Date: 2023-01-25
+Subject: Granite Cold Chain Upgrade kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Granite Cold Chain Upgrade. This is who is on it.
+
+I am the warehouse contact for Granite Cold Chain Upgrade.
+Ruth Fujita (Demand Planner, ruthf5@example.org) is our buyer on Granite Cold Chain Upgrade.
+A. Khan (Procurement Specialist, andrek4@example.com) will be the inventory planner for Granite Cold Chain Upgrade.
+Elena Ortiz (Procurement Specialist, elena.ortiz@example.net) is our logistics lead on Granite Cold Chain Upgrade.
+Sergio Andersson (Facilities Manager) joins Granite Cold Chain Upgrade as trades coordinator.
+
+Thanks,
+Diego

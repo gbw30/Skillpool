@@ -1,0 +1,19 @@
+From: Ngozi Shah <nshah47@example.org>
+To: Aisha Chen <aisha.chen@example.com>
+Date: 2023-04-05
+Subject: Dynamo Disaster Recovery Test: comments on the capacity forecast
+
+Hi Aisha,
+
+I read the capacity forecast for Dynamo Disaster Recovery Test. We are close. Two things before it goes out:
+
+1. The AWS section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Jasmine Ozturk should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Best,
+Ngozi Shah
+tech lead, Dynamo Disaster Recovery Test
+Larkfield

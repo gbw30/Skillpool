@@ -31,6 +31,8 @@ export type PersonProfile = {
 
 /** The landing page's graph: organisation projects, the people on them, and the skills they used. */
 export type GraphData = {
+  /** What the index holds. The lists below are the part the graph draws. */
+  totals?: { people: number; projects: number; skills: number };
   people: { id: string; name: string }[];
   projects: { id: string; name: string }[];
   skills: { id: string; name: string }[];
@@ -96,6 +98,6 @@ export const FAILURE_REASONS: Record<string, string> = {
   too_slow: "Took too long to open",
   fetch_failed: "The upload did not arrive",
   refused: "The model declined to read this document",
-  budget_exceeded: "Today's processing budget is used up",
+  budget_exceeded: "The processing budget is used up",
   internal_error: "Something went wrong while processing",
 };

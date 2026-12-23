@@ -1,0 +1,17 @@
+From: Theo Dang <theod2@example.org>
+To: Deepa Georgiou <deepag7@example.net>
+Date: 2024-07-01
+Subject: Umbra Data Platform: budget question
+
+Hi Deepa,
+
+The Umbra Data Platform budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the model evaluation: twice the hours we planned.
+
+Sunita Andersson and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the data backfill?
+
+Best,
+Theo Dang
+analytics engineer, Umbra Data Platform
+Larkfield

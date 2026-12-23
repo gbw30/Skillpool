@@ -1,0 +1,7 @@
+#delta-churn-model channel, exported 2023-07-06
+
+[09:02] Gabriela Horvat: morning. the dashboard review is done on my side.
+[09:04] Akira Nielsen: thanks. the Tableau piece for Delta Churn Model is nearly there.
+[09:06] Gabriela Horvat: Akira, can you look at the dashboard review after that?
+[09:08] Akira Nielsen: on it.
+[09:10] Tamar Molina: reminder that the Delta Churn Model review is on Thursday. Gabriela is presenting.

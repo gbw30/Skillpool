@@ -51,8 +51,13 @@ def search(question: str, mode: str = "hybrid") -> dict:
     skill_ids = [s["id"] for s in skills]
     project_ids = [p["id"] for p in projects]
 
+    # Nothing the question asks for is in the graph, so text similarity is the only evidence left and
+    # has to be closer: "LabVIEW", which nobody has, brought up every laboratory technician by job title.
+    # The evaluation's text-only baseline ("vector") keeps the plain floor.
+    alone = mode != "vector" and not skill_ids and not project_ids
     by_text = graph.run(
-        graph.VECTOR_PEOPLE, k=config.VECTOR_K, embedding=vector, floor=config.VECTOR_FLOOR
+        graph.VECTOR_PEOPLE, k=config.VECTOR_K, embedding=vector,
+        floor=config.TEXT_ONLY_FLOOR if alone else config.VECTOR_FLOOR,
     )
     direct = graph.run(graph.DIRECT_SKILL, skills=skill_ids) if skill_ids else []
     path_rows = graph.run(graph.PROJECT_PATH, projects=project_ids, skills=skill_ids) if skill_ids or project_ids else []

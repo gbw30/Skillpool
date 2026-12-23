@@ -1,0 +1,21 @@
+From: Jin Rahman <jinr6@example.com>
+To: Sunita Andersson <sunita.andersson@example.net>
+Date: 2025-05-14
+Subject: Xenon Demand Model: what we decided
+
+Hello Sunita,
+
+To confirm what we agreed about Xenon Demand Model today:
+
+- Maria Fujita owns the data quality checks until the end of the project.
+
+- I own the data backfill.
+
+- Nothing changes on the SQL side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Jin Rahman
+data lead, Xenon Demand Model
+Larkfield

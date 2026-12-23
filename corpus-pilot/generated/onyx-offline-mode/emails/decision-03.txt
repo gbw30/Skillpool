@@ -1,0 +1,21 @@
+From: Linh Baker <lbaker59@example.org>
+To: Aisha Oduya <aoduya36@example.org>
+Date: 2023-04-05
+Subject: Onyx Offline Mode: what we decided
+
+Hello Aisha,
+
+To confirm what we agreed about Onyx Offline Mode today:
+
+- Victor Dogan owns the performance budget until the end of the project.
+
+- I own the accessibility pass.
+
+- Nothing changes on the Kotlin side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Linh Baker
+QA lead, Onyx Offline Mode
+Larkfield

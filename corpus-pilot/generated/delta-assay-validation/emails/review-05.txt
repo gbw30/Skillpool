@@ -1,0 +1,19 @@
+From: Lena Rao <lrao61@example.net>
+To: Mei Kumar <mei.kumar@example.net>
+Date: 2023-11-13
+Subject: Delta Assay Validation: comments on the protocol revision
+
+Hi Mei,
+
+I read the protocol revision for Delta Assay Validation. We are close. Two things before it goes out:
+
+1. The Cell Culture section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Lorenzo Zamora should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Lena Rao
+bench lead, Delta Assay Validation
+Larkfield

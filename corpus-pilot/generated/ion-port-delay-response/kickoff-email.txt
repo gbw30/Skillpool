@@ -1,0 +1,16 @@
+From: Goran Wang <goranw9@example.com>
+To: ion-port-delay-response@larkfield.example
+Date: 2023-02-04
+Subject: Ion Port Delay Response kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Ion Port Delay Response. This is who is on it.
+
+I am the logistics lead for Ion Port Delay Response.
+Nakamura, Elena (Senior Warehouse Manager) will be the buyer for Ion Port Delay Response.
+Nikhil Alvarez (Logistics Coordinator) joins Ion Port Delay Response as warehouse contact.
+P. Chopra (Senior Demand Planner) will be the inventory planner for Ion Port Delay Response.
+
+Thanks,
+Goran

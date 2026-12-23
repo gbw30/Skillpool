@@ -1,0 +1,17 @@
+From: Liam Reyes <liam.reyes@example.net>
+To: Dalia Murphy <dalia.murphy@example.net>
+Date: 2023-04-02
+Subject: Ion Observability Rollout: handing over the capacity forecast
+
+Hello Dalia,
+
+From Monday, Ahmed Mahlangu takes over the capacity forecast on Ion Observability Rollout from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the load test plan.
+
+Please copy Ahmed Mahlangu on anything new.
+
+Best,
+Liam Reyes
+tech lead, Ion Observability Rollout
+Larkfield

@@ -1,0 +1,63 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (skillpool)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 <<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+>>
+>>
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Contents 5 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 1293
+>>
+stream
+BT /F1 10 Tf 12 TL 54 728 Td (Ahmed Tran - IT Administrator) Tj T* (Contact: atran49@example.org, 555-0136) Tj T* (Location: Toronto) Tj T* T* (Core skills) Tj T* (Expert: Incident Response, Linux) Tj T* (Advanced: Vulnerability Management, Active Directory) Tj T* (Intermediate: AWS, Okta, Nutrition) Tj T* (Beginner: Python) Tj T* T* (Career history) Tj T* (2020 to present: IT Administrator, Driftwood Travel) Tj T* (    Looked after Linux for a company of two thousand people.) Tj T* (    Wrote the documentation new joiners still start with.) Tj T* (2017 to 2020: Junior IT Administrator, Emberline Retail) Tj T* (    Led the response to a phishing incident and wrote the playbook that followed.) Tj T* (    Worked with three other departments on a company-wide deadline and hit it.) Tj T* (    Automated account cleanup and removed hundreds of stale logins, drawing on Python.) Tj T* (2013 to 2017: Junior IT Administrator, Obsidian Games) Tj T* (    Trained the wider team on a new process.) Tj T* (    Closed out an external audit with no major findings.) Tj T* (    Mentored two junior colleagues through their first year.) Tj T* T* (Education: MSc in Information Security, University of Westmarch, 2011) Tj T* (Side project: Mapstack: a side project I built in my own time.) Tj T* ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000166 00000 n 
+0000000374 00000 n 
+trailer
+<<
+/Size 6
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+1719
+%%EOF

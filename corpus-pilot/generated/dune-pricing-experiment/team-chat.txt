@@ -1,0 +1,7 @@
+#dune-pricing-experiment channel, exported 2025-08-18
+
+[09:02] Daniel Barros: heads up, I am going to be late with the experiment plan.
+[09:05] Felix Ito: nice. I am still on the A/B Testing part of Dune Pricing Experiment.
+[09:08] Daniel Barros: Felix, can you look at the findings deck after that?
+[09:11] Felix Ito: on it.
+[09:14] Otto Lopez: reminder that the Dune Pricing Experiment review is on Thursday. Daniel is presenting.

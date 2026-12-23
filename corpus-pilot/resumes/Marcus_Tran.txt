@@ -1,0 +1,24 @@
+Marcus Tran
+mtran24@example.org
+
+I'm a Product Manager based in Denver.
+
+Where I've worked
+
+I joined Ironbark Systems in 2020 as a Product Manager. I kept three product lines moving, relying on SQL day to day. I trained the wider team on a new process. I interviewed more than sixty customers and turned the notes into product changes.
+
+I joined Tallgrass Bank in 2016 as a Junior Product Manager and stayed until 2020. I worked with three other departments on a company-wide deadline and hit it. I led a redesign that cut support tickets by a quarter. I wrote the documentation new joiners still start with.
+
+I joined Stonebridge Capital in 2014 as a Product Manager and stayed until 2016. I settled arguments that opinion could not, drawing on A/B Testing. I took over a stalled project and delivered it within a quarter.
+
+What I'm good at
+
+I'd call myself an expert in Copywriting. I'm advanced in A/B Testing and Accessibility. I'm at an intermediate level in SQL. I'm a beginner in Prototyping and Roadmapping.
+
+Education
+
+I studied Human-Computer Interaction at Lakeshore Institute of Technology (BA, 2010).
+
+On the side
+
+Fieldnotes: a side project I built in my own time.

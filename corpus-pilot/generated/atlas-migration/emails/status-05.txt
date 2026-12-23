@@ -1,0 +1,17 @@
+From: Diego Adeyemi <diegoa3@example.net>
+To: Helena Dogan <hdogan20@example.org>
+Date: 2025-02-22
+Subject: Atlas Migration: where we are
+
+Hi Helena,
+
+A short update on Atlas Migration. I finished the on-call handover yesterday, and Ngozi Shah is about halfway through the cutover checklist.
+
+The Postgres side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Thanks,
+Diego Adeyemi
+site reliability engineer, Atlas Migration
+Larkfield

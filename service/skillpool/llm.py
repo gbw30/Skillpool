@@ -1,4 +1,4 @@
-"""Claude and embedding calls, with a daily spend counter (PRD R19)."""
+"""Claude and embedding calls, with a counter that caps spend per day and in total (PRD R19)."""
 import datetime
 import threading
 import time
@@ -12,11 +12,11 @@ from . import config, graph
 
 _lock = threading.Lock()
 _clients: dict = {}
-# Today's spend: read from the graph on first use, then kept here and written through, so a
-# restart does not reset the cap.
-# shortcut: a process only sees its own charges after that first read; with several instances
-# the cap can be overshot. Read the stored total on every check when running more than one.
-_spend: dict[str, float] = {}
+# Spend today and over all days: read from the graph on first use, then kept here and written
+# through, so a restart does not reset the caps.
+# shortcut: another process's charges are seen only when this one next charges; with several
+# instances the caps can be overshot by a call or two each. Read on every check if that matters.
+_spend: dict[str, dict[str, float]] = {}
 
 
 class BudgetExceeded(Exception):
@@ -43,28 +43,37 @@ def _today() -> str:
     return datetime.date.today().isoformat()
 
 
-def _spent(day: str) -> float:
+def _spent() -> dict[str, float]:
+    day = _today()
     with _lock:
         if day not in _spend:
-            _spend[day] = float(graph.run(graph.SPEND_ON, day=day)[0]["usd"])
+            _spend[day] = graph.run(graph.SPEND_ON, day=day)[0]
         return _spend[day]
 
 
 def spent_today() -> float:
-    return _spent(_today())
+    return _spent()["day"]
+
+
+def spent_total() -> float:
+    return _spent()["total"]
+
+
+def budget_left() -> float:
+    return min(config.DAILY_MODEL_BUDGET_USD - spent_today(), config.TOTAL_MODEL_BUDGET_USD - spent_total())
 
 
 def _check_budget() -> None:
+    if spent_total() >= config.TOTAL_MODEL_BUDGET_USD:
+        raise BudgetExceeded("The whole budget for this demo is used up.")
     if spent_today() >= config.DAILY_MODEL_BUDGET_USD:
-        raise BudgetExceeded("daily model budget reached")
+        raise BudgetExceeded("Today's budget is used up.")
 
 
 def _charge(usd: float) -> None:
     day = _today()
-    _spent(day)  # load the stored total before adding to it
-    with _lock:
-        _spend[day] += usd
-    graph.run(graph.ADD_SPEND, day=day, usd=usd)
+    with _lock:  # held across the write, so two threads cannot store their totals out of order
+        _spend[day] = graph.run(graph.ADD_SPEND, day=day, usd=usd)[0]
 
 
 def _charge_claude(usage) -> None:
@@ -123,23 +132,62 @@ def embed(texts: list[str], query: bool = False) -> list[list[float]]:
     return out
 
 
+def _request(system: str, user: str, max_tokens: int) -> dict:
+    return {
+        "model": config.CLAUDE_MODEL, "max_tokens": max_tokens, "system": system,
+        "messages": [{"role": "user", "content": user}], "output_config": {"effort": "low"},
+    }
+
+
 def parse(system: str, user: str, output_format: type, max_tokens: int = 16000):
     """One structured-output call. Returns a validated instance of `output_format`."""
     _check_budget()
-    resp = _claude().messages.parse(
-        model=config.CLAUDE_MODEL,
-        max_tokens=max_tokens,
-        system=system,
-        messages=[{"role": "user", "content": user}],
-        output_format=output_format,
-        output_config={"effort": "low"},
-    )
+    resp = _claude().messages.parse(**_request(system, user, max_tokens), output_format=output_format)
     _charge_claude(resp.usage)
     if resp.stop_reason == "refusal":
         raise Refused("model declined the request")
     if resp.stop_reason == "max_tokens" or resp.parsed_output is None:
         raise ValueError(f"incomplete model output (stop_reason={resp.stop_reason})")
     return resp.parsed_output
+
+
+def start_batch(system: str, users: dict[str, str], output_format: type, max_tokens: int = 16000) -> str:
+    """Send many structured-output calls as one batch, at half price. `users` maps an id of up to 64
+    characters to its message. Returns the batch's id. Keep it within `budget_left`: the answers are
+    charged when they are read, whatever they come to."""
+    _check_budget()
+    schema = {"type": "json_schema", "schema": anthropic.transform_schema(output_format)}
+    requests = []
+    for key, user in users.items():
+        params = _request(system, user, max_tokens)
+        params["output_config"]["format"] = schema
+        requests.append({"custom_id": key, "params": params})
+    return _claude().messages.batches.create(requests=requests).id
+
+
+def batch_ended(batch_id: str) -> bool:
+    return _claude().messages.batches.retrieve(batch_id).processing_status == "ended"
+
+
+def batch_results(batch_id: str, output_format: type) -> Iterator[tuple[str, object | None]]:
+    """(id, validated output) of every request in a finished batch. None where there is no usable
+    answer. Charges what the answers used, so read a batch's results once."""
+    used = 0.0
+    try:
+        for row in _claude().messages.batches.results(batch_id):
+            if row.result.type != "succeeded":  # errored, expired and cancelled requests are not billed
+                yield row.custom_id, None
+                continue
+            message = row.result.message
+            used += message.usage.input_tokens * config.PRICE_IN + message.usage.output_tokens * config.PRICE_OUT
+            text = next((b.text for b in message.content if b.type == "text"), "")
+            try:
+                out = output_format.model_validate_json(text) if message.stop_reason == "end_turn" else None
+            except ValueError:
+                out = None
+            yield row.custom_id, out
+    finally:
+        _charge(config.BATCH_PRICE * used / 1e6)
 
 
 def stream_text(system: str, user: str, max_tokens: int = 4000) -> Iterator[str]:

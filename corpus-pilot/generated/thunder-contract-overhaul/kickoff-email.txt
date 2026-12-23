@@ -1,0 +1,18 @@
+From: Beatriz Valdez <beatrizv4@example.org>
+To: thunder-contract-overhaul@larkfield.example
+Date: 2023-02-20
+Subject: Thunder Contract Overhaul kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Thunder Contract Overhaul. This is who is on it.
+
+I am the compliance lead for Thunder Contract Overhaul.
+Pacheco, Nina (Corporate Counsel, ninap3@example.org) will be the contract reviewer for Thunder Contract Overhaul.
+Jorge Dogan (Senior Paralegal) is our lead counsel on Thunder Contract Overhaul.
+Jorge starts on Thunder Contract Overhaul in 2023-02.
+Yara Ramos (Process Engineer) is our maintenance lead on Thunder Contract Overhaul.
+Bruno Hughes (Process Engineer) is our process owner on Thunder Contract Overhaul.
+
+Thanks,
+Beatriz

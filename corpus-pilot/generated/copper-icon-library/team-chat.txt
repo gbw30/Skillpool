@@ -1,0 +1,7 @@
+#copper-icon-library channel, exported 2025-10-11
+
+[09:02] Ursula Yamamoto: heads up, I am going to be late with the interview guide.
+[09:06] Felix Ito: nice. I am still on the Accessibility part of Copper Icon Library.
+[09:10] Ursula Yamamoto: Felix, can you look at the findings deck after that?
+[09:14] Felix Ito: can it wait until tomorrow? I am out this afternoon.
+[09:18] Marcus Tran: reminder that the Copper Icon Library review is on Thursday. Ursula is presenting.

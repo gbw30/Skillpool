@@ -1,0 +1,15 @@
+From: Nasser Toure <ntoure52@example.org>
+To: Victor Dubois <victor.dubois@example.net>
+Date: 2025-07-15
+Subject: Granite Build Speedup: a favor
+
+Hi Victor,
+
+Could you spare an hour for Granite Build Speedup this week? S. Dang is putting together the rollback runbook and would value your view.
+
+No preparation needed. S. Dang will bring a draft.
+
+Regards,
+Nasser Toure
+release manager, Granite Build Speedup
+Larkfield

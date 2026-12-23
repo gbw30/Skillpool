@@ -1,0 +1,15 @@
+From: Farid Johnson <fjohnson85@example.org>
+To: garnet-customer-stories@larkfield.example
+Date: 2024-04-13
+Subject: Garnet Customer Stories kickoff: who is doing what
+
+Hi all,
+
+Garnet Customer Stories starts this month, so here is the team.
+
+I am the campaign lead for Garnet Customer Stories.
+Maria Das (Marketing Analyst) joins Garnet Customer Stories as content owner.
+Almeida, Naomi (Senior Marketing Analyst) is our marketing analyst on Garnet Customer Stories.
+
+Thanks,
+Farid

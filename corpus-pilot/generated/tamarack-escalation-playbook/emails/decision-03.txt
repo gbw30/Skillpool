@@ -1,0 +1,21 @@
+From: Quentin Jensen <quentinj8@example.com>
+To: Adrian Lindberg <adrian.lindberg@example.net>
+Date: 2023-02-25
+Subject: Tamarack Escalation Playbook: what we decided
+
+Hello Adrian,
+
+To confirm what we agreed about Tamarack Escalation Playbook today:
+
+- Paolo Zamora owns the handoff notes until the end of the project.
+
+- I own the macro library.
+
+- Nothing changes on the Zendesk side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Quentin Jensen
+producer, Tamarack Escalation Playbook
+Larkfield

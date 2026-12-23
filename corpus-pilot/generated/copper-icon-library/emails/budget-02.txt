@@ -1,0 +1,17 @@
+From: Marcus Tran <mtran24@example.org>
+To: Felix Ito <fito74@example.org>
+Date: 2025-01-06
+Subject: Copper Icon Library: budget question
+
+Hi Felix,
+
+The Copper Icon Library budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the prototype review: twice the hours we planned.
+
+U. Yamamoto and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the interview guide?
+
+Thanks,
+Marcus Tran
+researcher, Copper Icon Library
+Larkfield

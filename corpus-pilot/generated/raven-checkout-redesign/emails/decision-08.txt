@@ -1,0 +1,21 @@
+From: Theo Okonkwo <tokonkwo26@example.net>
+To: Layla Tran <laylat2@example.org>
+Date: 2025-07-11
+Subject: Raven Checkout Redesign: what we decided
+
+Hello Layla,
+
+To confirm what we agreed about Raven Checkout Redesign today:
+
+- Agnes Rosen owns the release checklist until the end of the project.
+
+- I own the component audit.
+
+- Nothing changes on the Vue side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Theo Okonkwo
+security lead, Raven Checkout Redesign
+Larkfield

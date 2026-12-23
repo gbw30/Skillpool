@@ -1,0 +1,17 @@
+From: Olga Cabrera <olgac2@example.org>
+To: Eleni Moreau <elenim9@example.com>
+Date: 2023-08-05
+Subject: Beacon Data Platform: where we are
+
+Hi Eleni,
+
+A short update on Beacon Data Platform. I finished the data quality checks yesterday, and Andre Almeida is about halfway through the model evaluation.
+
+The Excel side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Olga Cabrera
+analytics engineer, Beacon Data Platform
+Larkfield

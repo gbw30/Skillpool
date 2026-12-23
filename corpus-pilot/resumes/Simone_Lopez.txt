@@ -1,0 +1,24 @@
+Simone Lopez
+simone.lopez@example.com
+
+I'm a Product Manager based in Lisbon.
+
+Where I've worked
+
+I joined Larkspur Foods in 2020 as a Product Manager. I kept three product lines moving, relying on A/B Testing day to day. I ran the weekly planning meeting and kept it to thirty minutes.
+
+I joined Emberline Retail in 2016 as a Product Manager and stayed until 2020. I led a redesign that cut support tickets by a quarter. I trained the wider team on a new process. I interviewed more than sixty customers and turned the notes into product changes.
+
+I joined Tallgrass Bank in 2014 as a Junior Product Manager and stayed until 2016. I handled a key vendor relationship and renegotiated the contract. I settled arguments that opinion could not, drawing on Usability Testing. I mentored two junior colleagues through their first year.
+
+What I'm good at
+
+I'd call myself an expert in User Research and Figma. I'm advanced in A/B Testing. I'm at an intermediate level in Usability Testing, SQL, Accessibility and Employee Relations. I'm a beginner in Jira.
+
+Education
+
+I studied Human-Computer Interaction at Cedar Valley College (BA, 2012).
+
+On the side
+
+Quietcast: a side project I built in my own time.

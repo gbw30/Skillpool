@@ -1,0 +1,21 @@
+From: Felix Ito <fito74@example.org>
+To: Marcus Tran <mtran24@example.org>
+Date: 2025-07-20
+Subject: Copper Icon Library: what we decided
+
+Hello Marcus,
+
+To confirm what we agreed about Copper Icon Library today:
+
+- Farid Park owns the prototype review until the end of the project.
+
+- I own the findings deck.
+
+- Nothing changes on the Accessibility side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Felix Ito
+product analyst, Copper Icon Library
+Larkfield

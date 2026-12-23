@@ -1,0 +1,18 @@
+From: Olga Edwards <olgae4@example.org>
+To: onyx-line-changeover@larkfield.example
+Date: 2025-05-22
+Subject: Onyx Line Changeover kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Onyx Line Changeover. This is who is on it.
+
+I am the quality lead for Onyx Line Changeover.
+Otto Garcia (Senior Maintenance Technician) joins Onyx Line Changeover as process owner.
+Otto starts on Onyx Line Changeover in 2025-05.
+Kenji Sato (Senior Process Engineer) joins Onyx Line Changeover as maintenance lead.
+Kenji starts on Onyx Line Changeover in 2025-05.
+Darius Dang (UX Researcher) will be the product analyst for Onyx Line Changeover.
+
+Thanks,
+Olga

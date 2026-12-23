@@ -22,7 +22,7 @@ export default function PrivacyPage() {
   return (
     <div className="page">
       <div className="mx-auto max-w-2xl">
-        <p className="label">Privacy · updated 21 November 2026</p>
+        <p className="label">Privacy · updated 22 December 2026</p>
         <h1 className="mt-4">What this demo does with <em>your data</em></h1>
         <p className="mt-6 text-muted">
           SkillPool is a portfolio demo run by Gabriel Wong, who decides what happens to the data described here. Write to{" "}
@@ -33,23 +33,33 @@ export default function PrivacyPage() {
         <Part title="What is kept, and for how long">
           <ul className="list-disc space-y-2 pl-5">
             <li>
-              <strong>One cookie</strong>, set when you enter the access code. It holds the time you signed in, sealed so it
-              cannot be forged, and lasts 30 days or until you sign out. It is needed for the site to work. There are no other
-              cookies: no analytics, advertising or tracking.
+              <strong>A sign-in cookie</strong>, set when you enter the access code. It holds the time you signed in, sealed so
+              it cannot be forged, and lasts 30 days or until you sign out.
+            </li>
+            <li>
+              <strong>A device cookie</strong>, set on the first page you open after that. It holds a random number for this
+              browser, sealed the same way, and is used only to limit each visitor to 5 searches a week. It says nothing about
+              you or your device. It lasts until the count starts again, on Monday at midnight UTC, and signing out does not
+              remove it. There are no other cookies: no analytics, advertising or tracking.
             </li>
             <li>
               <strong>Your IP address</strong>, to limit how often one visitor can search, load pages or try an access code.
               It is kept in memory only while a limit needs it: it is dropped with the next request after that minute (ten
-              minutes after a wrong access code), or when the server restarts. For the daily search limit, the service stores a
-              one-way hash of your address and the date, keyed with a secret, and deletes it the first time it runs on a later
-              day. It does not store or log the address itself.
+              minutes after a wrong access code), or when the server restarts. It is not stored or logged itself.
+            </li>
+            <li>
+              <strong>Two search counts</strong>, each stored with a one-way hash keyed with a secret. One is for your address
+              and the date, for the limit of 20 searches a day from one address. The other is for your address and the number in
+              your device cookie together, for the weekly limit. The service deletes each the first time it runs after that day
+              or week has ended.
             </li>
             <li>
               <strong>Your light or dark choice</strong>, and whether you paused the motion, in your own browser only.
             </li>
           </ul>
           <p>
-            Nothing else is asked of you. The cookie and the address are required: without them the site cannot be used.
+            Nothing else is asked of you. The cookies and the address are required: without the sign-in cookie the site does
+            not open, and without the device cookie it does not search.
           </p>
         </Part>
 
@@ -58,7 +68,9 @@ export default function PrivacyPage() {
             A question is sent to Anthropic (Claude), which reads it and writes the short answer, and to Voyage AI (part of
             MongoDB), which turns it into numbers for the search. They receive the question only, not your address or anything
             that identifies you, and may keep it for a time under their own terms. SkillPool itself does not store your
-            questions. A question started from the home page travels in the page address, so it can appear in your browser
+            questions. It does store the answers it writes, for up to 7 days, so that the same question asked again gets the same
+            answer without being sent out again. Each is filed under a one-way hash of the question, keyed with a secret, with
+            nothing about who asked, though an answer can repeat words from the question. A question started from the home page travels in the page address, so it can appear in your browser
             history and in the hosts&rsquo; logs.
           </p>
           <p>Please do not type personal information about real people into the search box.</p>
@@ -67,7 +79,7 @@ export default function PrivacyPage() {
         <Part title="Who handles requests">
           <p>
             Vercel hosts the website and Render hosts the search service. Both keep their own request logs, which include IP
-            addresses. Neo4j AuraDB holds the fictional dataset and the daily counts. Each works under its own privacy policy:{" "}
+            addresses. Neo4j AuraDB holds the fictional dataset, the search counts and the stored answers. Each works under its own privacy policy:{" "}
             <a href="https://vercel.com/legal/privacy-policy">Vercel</a>, <a href="https://render.com/privacy">Render</a>,{" "}
             <a href="https://www.anthropic.com/legal/privacy">Anthropic</a>,{" "}
             <a href="https://www.mongodb.com/legal/privacy/privacy-policy">MongoDB</a> and{" "}
@@ -100,7 +112,7 @@ export default function PrivacyPage() {
           <p>
             You can ask what is held about you, and ask for it to be corrected, deleted or limited, by writing to{" "}
             <a href={`mailto:${CONTACT}`}>{CONTACT}</a>. You get an answer within a month. Since the service keeps no address
-            and no question, there is usually nothing to find.
+            and no question, only the counts above, there is usually nothing that can be traced to you.
           </p>
           <p>
             <strong>You can object</strong> at any time, on grounds relating to your situation, to this use of your data, at

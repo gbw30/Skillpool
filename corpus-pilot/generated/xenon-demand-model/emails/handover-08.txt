@@ -1,0 +1,17 @@
+From: Maria Fujita <maria.fujita@example.com>
+To: Jin Rahman <jinr6@example.com>
+Date: 2025-05-19
+Subject: Xenon Demand Model: handing over the dashboard review
+
+Hello Jin,
+
+From Monday, Sunita Andersson takes over the dashboard review on Xenon Demand Model from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the data quality checks.
+
+Please copy Sunita Andersson on anything new.
+
+Best,
+Maria Fujita
+analytics engineer, Xenon Demand Model
+Larkfield

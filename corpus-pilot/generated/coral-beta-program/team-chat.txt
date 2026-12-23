@@ -1,0 +1,7 @@
+#coral-beta-program channel, exported 2025-10-25
+
+[09:02] Boris Olsen: morning. the interview guide is done on my side.
+[09:05] Jonas Larsen: nice. I am still on the A/B Testing part of Coral Beta Program.
+[09:08] Boris Olsen: Jonas, can you look at the experiment plan after that?
+[09:11] Jonas Larsen: on it.
+[09:14] Kofi Cohen: reminder that the Coral Beta Program review is on Thursday. Boris is presenting.

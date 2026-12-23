@@ -1,0 +1,16 @@
+From: Ivan Toure <ivan.toure@example.net>
+To: wren-contract-overhaul@larkfield.example
+Date: 2023-04-05
+Subject: Wren Contract Overhaul kickoff: who is doing what
+
+Hi all,
+
+Wren Contract Overhaul starts this month, so here is the team.
+
+I am the lead counsel for Wren Contract Overhaul.
+Shah, Ahmed (Corporate Counsel) is our compliance lead on Wren Contract Overhaul.
+Liam Adeyemi (Paralegal, ladeyemi87@example.net) is our case coordinator on Wren Contract Overhaul.
+Ngozi Bianchi (Senior Compliance Officer) is our contract reviewer on Wren Contract Overhaul.
+
+Thanks,
+Ivan

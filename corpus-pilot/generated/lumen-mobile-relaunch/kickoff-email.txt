@@ -1,0 +1,16 @@
+From: Elena Olsen <eolsen40@example.org>
+To: lumen-mobile-relaunch@larkfield.example
+Date: 2023-05-06
+Subject: Lumen Mobile Relaunch kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Lumen Mobile Relaunch. This is who is on it.
+
+I am the QA lead for Lumen Mobile Relaunch.
+B. Haddad (Senior Mobile Developer, bruno.haddad@example.com) is our frontend lead on Lumen Mobile Relaunch.
+S. Silva (Frontend Engineer, samirs9@example.net) joins Lumen Mobile Relaunch as mobile engineer.
+L. Lambert (Mobile Developer) will be the web engineer for Lumen Mobile Relaunch.
+
+Thanks,
+Elena

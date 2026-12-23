@@ -7,6 +7,11 @@ note. So the truth files are exact, and no model is called.
 
 Run from the repo root:
     uv run --project service python corpus/generate.py
+
+That writes the corpus of the hosted demo. With --people and --out it writes a larger one to a
+folder of its own: the same company with ten more fields of work (fields.py), one project for
+every five people, and two project emails for every person.
+    uv run --project service python corpus/generate.py --people 1000 --out corpus-pilot
 """
 import argparse
 import json
@@ -20,10 +25,13 @@ from pathlib import Path
 from pypdf import PdfWriter
 from pypdf.generic import DecodedStreamObject, DictionaryObject, NameObject
 
+import fields
+
 ROOT = Path(__file__).parent
 COMPANY = "Larkfield"
 PEOPLE_PER_TEAM = 13
 PROJECTS_PER_TEAM = 3
+TEAM_PAGE = 25  # people listed on one team page; a larger team gets several
 LEVELS = ["beginner", "intermediate", "advanced", "expert"]
 NOWHERE = ["COBOL", "Fortran", "ABAP", "LabVIEW", "Verilog"]  # in no document at all
 WRITTEN_AS = {"Kubernetes": "k8s", "JavaScript": "JS", "PostgreSQL": "Postgres"}
@@ -343,14 +351,18 @@ def add_contact(rng: random.Random, p: dict, used_emails: set[str], nth: int) ->
     p["key"] = f"resumes/{first}_{last}{f'_{nth}' if nth > 1 else ''}.{ext}"
 
 
-def make_people(rng: random.Random) -> list[dict]:
+def make_people(rng: random.Random, per_team: int) -> list[dict]:
     people, used_names = [], set()
     for team in TEAMS:
-        for _ in range(PEOPLE_PER_TEAM):
+        initials = set()
+        for _ in range(per_team):
             while True:
                 first, last = rng.choice(FIRST), rng.choice(LAST)
-                if (first, last) not in used_names:
+                # In a large team, two people with one initial and surname often share a job title too, and
+                # then no one could say who is meant. The pairs made for that are in make_lookalikes.
+                if (first, last) not in used_names and (per_team == PEOPLE_PER_TEAM or (first[0], last) not in initials):
                     used_names.add((first, last))
+                    initials.add((first[0], last))
                     break
             people.append(new_person(rng, team, first, last))
     # Three pairs of different people with the same full name, in different teams.
@@ -444,9 +456,19 @@ def resume_text(p: dict) -> str:
     return "\n".join(out + (["", "PROJECTS", side] if side else []))
 
 
-def build(seed: int) -> dict:
+def enlarge() -> None:
+    """Add the further fields, project themes, code names and people's names of the larger corpus."""
+    TEAMS.update(fields.MORE_TEAMS)
+    for team, themes in fields.MORE_THEMES.items():
+        TEAMS[team]["themes"] += themes
+    CODENAMES.extend(fields.MORE_CODENAMES)
+    FIRST.extend(fields.MORE_FIRST)
+    LAST.extend(fields.MORE_LAST)
+
+
+def build(seed: int, out: Path = ROOT, per_team: int = PEOPLE_PER_TEAM, projects_per_team: int = PROJECTS_PER_TEAM, emails: int = 0) -> dict:
     rng = random.Random(seed)
-    people = make_people(rng)
+    people = make_people(rng, per_team)
     by_team = {t: [p for p in people if p["team"] == t] for t in TEAMS}
     lookalikes = make_lookalikes(random.Random(seed + 1), people)
     extra_people = [p for pair in lookalikes for p in pair]
@@ -455,7 +477,7 @@ def build(seed: int) -> dict:
 
     def emit(rel: str, lines: list[str]) -> str:
         texts[rel] = "\n".join(lines)
-        write_doc(ROOT / rel, texts[rel])
+        write_doc(out / rel, texts[rel])
         return rel
 
     def mention(doc: str, person: dict, surfaces: list[str]) -> None:
@@ -478,11 +500,12 @@ def build(seed: int) -> dict:
 
     load = Counter()
     projects, said_by = [], {}
-    codenames = iter(CODENAMES)
+    ran: dict[str, tuple[int, dict[str, str]]] = {}  # project -> the year it ran, each person's role on it
     for team_name, spec in TEAMS.items():
-        for j, theme in enumerate(spec["themes"][:PROJECTS_PER_TEAM]):
+        for j in range(projects_per_team):
             i = len(projects)
-            name = f"{next(codenames)} {theme}"
+            # A code name comes round again in a large corpus, always with another theme.
+            name = f"{CODENAMES[i % len(CODENAMES)]} {spec['themes'][j % len(spec['themes'])]}"
             slug = slugify(name)
             folder = f"generated/{slug}"
             skills = rng.sample(spec["skills"], rng.randint(3, 5))
@@ -507,6 +530,7 @@ def build(seed: int) -> dict:
             for p in team:  # two people share a role only when the team's roles run out
                 options = TEAMS[p["team"]]["roles"]
                 role_of[p["key"]] = rng.choice([r for r in options if r not in role_of.values()] or options)
+            ran[slug] = year, role_of
             task = lambda: rng.choice(spec["tasks"])
             written = lambda s: WRITTEN_AS[s] if s in WRITTEN_AS and rng.random() < 0.5 else s
             project = {
@@ -516,7 +540,7 @@ def build(seed: int) -> dict:
             projects.append(project)
             add = lambda rel, lines: project["docs"].append(emit(rel, lines))
             # The tool only a person is credited with: said aloud in the chat (j == 1) or noted in the meeting (j == 2).
-            credited = rng.choice(roster) if j else None
+            credited = rng.choice(roster) if j in (1, 2) else None
             if credited:
                 said_by.setdefault(spec["said"], set()).add(credited["key"])
 
@@ -665,18 +689,49 @@ def build(seed: int) -> dict:
                 mention(rel, pa, [fa])
                 mention(rel, pb, [fb])
 
+    # Project emails, dealt round the projects. Their own random stream: asking for none changes nothing.
+    mail = random.Random(seed + 3)
+    by_key = {p["key"]: p for p in people}
+    for n in range(emails):
+        project = projects[n % len(projects)]
+        roster = [by_key[k] for k in project["roster"]]
+        while True:  # a first name alone, in the greeting, must fit one person
+            three = mail.sample(roster, 3)
+            if len({name_parts(p["name"])[0] for p in three}) == 3:
+                break
+            if len({name_parts(p["name"])[0] for p in roster}) < 3:
+                three = None
+                break
+        if not three:
+            continue
+        kinds = list(fields.EMAILS)
+        kind = kinds[(n // len(projects) + n) % len(kinds)]
+        year, role_of = ran[project["slug"]]
+        lines, who = fields.write_email(
+            mail, kind, project, year, TEAMS[project["team"]], tuple(three), role_of,
+            lambda s: WRITTEN_AS[s] if s in WRITTEN_AS and mail.random() < 0.5 else s,
+            lambda p: surfaces_for(mail, p, roster, prose=True)[0], COMPANY,
+        )
+        rel = f"generated/{project['slug']}/emails/{kind}-{n // len(projects) + 1:02d}.txt"
+        project["docs"].append(emit(rel, lines))
+        for p, forms in who:
+            mention(rel, p, forms)
+
     # Company-wide pages: a page per team, newsletters, and policies that name nobody.
     for team_name, members in by_team.items():
-        rel = f"generated/_company/teams/{slugify(team_name)}.md"
         owned = [p["name"] for p in projects if p["team"] == team_name]
-        emit(rel, [
-            f"# {COMPANY} {team_name}: team page", "", "## Who is on the team", "",
-            *(f"- {p['name']}, {p['title']}" for p in members + [x for x in extra_people if x["team"] == team_name]), "",
-            "## What we own", "", *(f"- {n}" for n in owned), "",
-            "## How to reach us", "", f"Ask in #{slugify(team_name)} or write to {slugify(team_name)}@{COMPANY.lower()}.example.",
-        ])
-        for p in members + [x for x in extra_people if x["team"] == team_name]:
-            mention(rel, p, [p["name"]])
+        everyone = members + [x for x in extra_people if x["team"] == team_name]
+        for page, start in enumerate(range(0, len(everyone), TEAM_PAGE), 1):
+            rel = f"generated/_company/teams/{slugify(team_name)}{f'-{page}' if page > 1 else ''}.md"
+            shown = everyone[start : start + TEAM_PAGE]
+            emit(rel, [
+                f"# {COMPANY} {team_name}: team page{f' {page}' if page > 1 else ''}", "", "## Who is on the team", "",
+                *(f"- {p['name']}, {p['title']}" for p in shown), "",
+                "## What we own", "", *(f"- {n}" for n in owned), "",
+                "## How to reach us", "", f"Ask in #{slugify(team_name)} or write to {slugify(team_name)}@{COMPANY.lower()}.example.",
+            ])
+            for p in shown:
+                mention(rel, p, [p["name"]])
         # A how-to page: the team's tools in passing, and who owns the page.
         rel = f"generated/_company/wiki/{slugify(team_name)}-how-to.{'pdf' if len(owned[0]) % 2 else 'md'}"
         owner, reviewer = rng.sample(members, 2)
@@ -817,7 +872,7 @@ def build(seed: int) -> dict:
         assert item["surface"] in texts[item["doc"]]
 
     check(texts, truth_mentions, projects, said_by)
-    truth = ROOT / "truth"
+    truth = out / "truth"
     truth.mkdir(exist_ok=True)
     (truth / "people.json").write_text(json.dumps([
         {"person": key, "resume": not key.startswith("ghost:"), "mentions": ms} for key, ms in sorted(truth_mentions.items())
@@ -837,6 +892,7 @@ def build(seed: int) -> dict:
 
 def check(texts: dict[str, str], mentions: dict[str, list[dict]], projects: list[dict], said_by: dict[str, set]) -> None:
     """The truth files are only exact if the documents say what they claim. Fail loudly otherwise."""
+    assert len({p["slug"] for p in projects}) == len(projects), "two projects share a name and would become one"
     for key, items in mentions.items():
         for m in items:
             assert m["surface"] in texts[m["doc"]], f"{m['surface']!r} is not written in {m['doc']}"
@@ -859,7 +915,18 @@ def check(texts: dict[str, str], mentions: dict[str, list[dict]], projects: list
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("--seed", type=int, default=7)
+    parser.add_argument("--people", type=int, help="make a larger corpus with about this many people; needs --out")
+    parser.add_argument("--out", type=Path, default=ROOT, help="folder to write to; what an earlier run left there is replaced")
     args = parser.parse_args()
+    if bool(args.people) != (args.out.resolve() != ROOT.resolve()):
+        parser.error("--people and --out go together: the folder of the hosted demo's corpus is never given another size")
+    if args.out.exists() and any(args.out.iterdir()) and not (args.out / "truth" / "projects.json").exists():
+        parser.error(f"{args.out} holds something else")
+    size = {}
+    if args.people:
+        enlarge()
+        per_team = max(PEOPLE_PER_TEAM + 1, round(args.people / len(TEAMS)))
+        size = dict(per_team=per_team, projects_per_team=max(PROJECTS_PER_TEAM, per_team // 5), emails=2 * per_team * len(TEAMS))
     for folder in ("generated", "resumes"):
-        shutil.rmtree(ROOT / folder, ignore_errors=True)
-    print(json.dumps(build(args.seed), indent=1))
+        shutil.rmtree(args.out / folder, ignore_errors=True)
+    print(json.dumps(build(args.seed, args.out, **size), indent=1))

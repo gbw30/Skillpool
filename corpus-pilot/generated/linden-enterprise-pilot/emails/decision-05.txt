@@ -1,0 +1,21 @@
+From: Gareth Diaz <garethd3@example.net>
+To: Lorenzo Lambert <llambert67@example.org>
+Date: 2025-05-09
+Subject: Linden Enterprise Pilot: what we decided
+
+Hello Lorenzo,
+
+To confirm what we agreed about Linden Enterprise Pilot today:
+
+- Yara Phillips owns the pipeline review until the end of the project.
+
+- I own the account plan.
+
+- Nothing changes on the Sales Forecasting side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Gareth Diaz
+success manager, Linden Enterprise Pilot
+Larkfield

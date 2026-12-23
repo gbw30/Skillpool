@@ -1,0 +1,17 @@
+From: Irina Mazur <imazur97@example.org>
+To: Nikhil Goldberg <nikhilg1@example.com>
+Date: 2024-03-02
+Subject: Orchid Expense Cleanup: one risk to watch
+
+Hi Nikhil,
+
+One thing on Orchid Expense Cleanup worries me. We depend on the vendor reconciliation, and only Anton Park knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Regards,
+Irina Mazur
+budget owner, Orchid Expense Cleanup
+Larkfield

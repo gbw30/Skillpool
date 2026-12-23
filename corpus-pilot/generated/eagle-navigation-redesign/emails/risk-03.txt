@@ -1,0 +1,17 @@
+From: Helena Tran <helenat9@example.com>
+To: Hiroshi Olsen <hiroshi.olsen@example.com>
+Date: 2025-12-04
+Subject: Eagle Navigation Redesign: one risk to watch
+
+Hi Hiroshi,
+
+One thing on Eagle Navigation Redesign worries me. We depend on the prototype review, and only Valentina Obi knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Best,
+Helena Tran
+product analyst, Eagle Navigation Redesign
+Larkfield

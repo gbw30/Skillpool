@@ -1,0 +1,17 @@
+From: Agnes Rosen <agnesr6@example.net>
+To: Theo Okonkwo <tokonkwo26@example.net>
+Date: 2025-06-20
+Subject: Raven Checkout Redesign: budget question
+
+Hi Theo,
+
+The Raven Checkout Redesign budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the accessibility pass: twice the hours we planned.
+
+L. Tran and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the release checklist?
+
+Thanks,
+Agnes Rosen
+web engineer, Raven Checkout Redesign
+Larkfield

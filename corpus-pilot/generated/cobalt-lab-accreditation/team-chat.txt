@@ -1,0 +1,7 @@
+#cobalt-lab-accreditation channel, exported 2024-09-25
+
+[09:02] Mariam Shapiro: quick update: I finished the protocol revision yesterday.
+[09:05] Nikhil Andersson: nice. I am still on the MATLAB part of Cobalt Lab Accreditation.
+[09:08] Mariam Shapiro: Nikhil, can you look at the protocol revision after that?
+[09:11] Nikhil Andersson: yes, will do.
+[09:14] Tomas Nakamura: reminder that the Cobalt Lab Accreditation review is on Thursday. Mariam is presenting.

@@ -1,0 +1,15 @@
+From: Alejandro Toure <atoure36@example.org>
+To: Lorenzo Iyer <lorenzoi4@example.com>
+Date: 2023-10-07
+Subject: Acorn Shelf Life Study: moving the review
+
+Hi Lorenzo,
+
+Can we move the Acorn Shelf Life Study review to the afternoon? Gustavo Edwards is travelling in the morning and should be there.
+
+I would like twenty minutes on the control batch and the rest on the calibration run.
+
+Thanks,
+Alejandro Toure
+bench lead, Acorn Shelf Life Study
+Larkfield

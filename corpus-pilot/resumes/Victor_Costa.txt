@@ -1,0 +1,21 @@
+Victor Costa
+vcosta80@example.net
+
+I'm a Site Reliability Engineer based in Leeds.
+
+Where I've worked
+
+I joined Paperbirch Publishing in 2020 as a Site Reliability Engineer. I built and ran services that handled millions of requests a day, mostly in Redis. I presented quarterly results to the leadership team. I owned the on-call rotation and reduced pages by 40 percent.
+
+I joined Quillon Software in 2018 as a Site Reliability Engineer and stayed until 2020. I trained the wider team on a new process. I wrote the deploy tooling the rest of the team uses, built on Java.
+
+I joined Sundial Energy in 2016 as a Platform Engineer and stayed until 2018. I mentored two junior colleagues through their first year. I moved a legacy system to a new platform and cut deploy time in half, leaning on Kubernetes. I worked with three other departments on a company-wide deadline and hit it.
+
+What I'm good at
+
+I'd call myself an expert in Zendesk. I'm advanced in Java, PostgreSQL and Sustainability Reporting. I'm at an intermediate level in Go. I'm a beginner in Kubernetes, Redis and AWS.
+
+Education
+
+I studied Computer Science at Northfield Polytechnic (BSc, 2013).
+I also hold the ITIL Foundation.

@@ -1,0 +1,17 @@
+From: Yusuf Rao <yrao83@example.net>
+To: Benedikt Murphy <benedikt.murphy@example.org>
+Date: 2023-12-05
+Subject: Nimbus Port Delay Response: closing out
+
+Hello Benedikt,
+
+We are nearly done with Nimbus Port Delay Response. What is left is the slotting plan, which Maria Varga will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Best,
+Yusuf Rao
+buyer, Nimbus Port Delay Response
+Larkfield

@@ -1,0 +1,15 @@
+From: Gustavo Fontaine <gfontaine42@example.org>
+To: Sunita Olsen <sunita.olsen@example.com>
+Date: 2023-04-23
+Subject: Quartz Accessibility Fixes: moving the review
+
+Hi Sunita,
+
+Can we move the Quartz Accessibility Fixes review to the afternoon? Emeka Tiwari is travelling in the morning and should be there.
+
+I would like twenty minutes on the component audit and the rest on the performance budget.
+
+Thanks,
+Gustavo Fontaine
+mobile engineer, Quartz Accessibility Fixes
+Larkfield

@@ -1,0 +1,15 @@
+From: Arjun Takahashi <arjunt3@example.com>
+To: Marco Keller <marco.keller@example.com>
+Date: 2025-04-15
+Subject: Badger Password Reset Rework: a favor
+
+Hi Marco,
+
+Could you spare an hour for Badger Password Reset Rework this week? Rosa Ahmadi is putting together the incident drill and would value your view.
+
+No preparation needed. Rosa Ahmadi will bring a draft.
+
+Thanks,
+Arjun Takahashi
+process owner, Badger Password Reset Rework
+Larkfield

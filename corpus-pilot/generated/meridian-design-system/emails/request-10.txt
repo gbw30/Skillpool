@@ -1,0 +1,15 @@
+From: Nikhil Stewart <nikhils7@example.com>
+To: Tomas Ortiz <tortiz74@example.org>
+Date: 2025-10-10
+Subject: Meridian Design System: a favor
+
+Hi Tomas,
+
+Could you spare an hour for Meridian Design System this week? A. Wojcik is putting together the component audit and would value your view.
+
+No preparation needed. A. Wojcik will bring a draft.
+
+Best,
+Nikhil Stewart
+QA lead, Meridian Design System
+Larkfield

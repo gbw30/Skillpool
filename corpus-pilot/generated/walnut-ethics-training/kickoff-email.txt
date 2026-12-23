@@ -1,0 +1,18 @@
+From: Keisha Obi <keishao8@example.net>
+To: walnut-ethics-training@larkfield.example
+Date: 2023-02-17
+Subject: Walnut Ethics Training kickoff: who is doing what
+
+Hi all,
+
+Walnut Ethics Training starts this month, so here is the team.
+
+I am the lead counsel for Walnut Ethics Training.
+O. Mancini (Corporate Counsel) joins Walnut Ethics Training as compliance lead.
+Vikram Tanaka (Contracts Manager, vtanaka87@example.org) will be the contract reviewer for Walnut Ethics Training.
+Jorge Mendoza (Senior Paralegal, jorgem4@example.net) is our case coordinator on Walnut Ethics Training.
+Reyes, Miguel (Senior Account Executive) will be the sales engineer for Walnut Ethics Training.
+Sergio Bose (Sales Operations Analyst, sergio.bose@example.com) is our operations analyst on Walnut Ethics Training.
+
+Thanks,
+Keisha

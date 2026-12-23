@@ -1,0 +1,16 @@
+From: Sunita Pereira <sunitap5@example.net>
+To: quartz-accessibility-fixes@larkfield.example
+Date: 2023-06-12
+Subject: Quartz Accessibility Fixes kickoff: who is doing what
+
+Hi all,
+
+Quartz Accessibility Fixes starts this month, so here is the team.
+
+I am the frontend lead for Quartz Accessibility Fixes.
+gfontaine42@example.org (Frontend Engineer) is our mobile engineer on Quartz Accessibility Fixes.
+Olsen, Sunita (Full Stack Developer) is our web engineer on Quartz Accessibility Fixes.
+E. Tiwari (Procurement Specialist) will be the inventory planner for Quartz Accessibility Fixes.
+
+Thanks,
+Sunita Pereira

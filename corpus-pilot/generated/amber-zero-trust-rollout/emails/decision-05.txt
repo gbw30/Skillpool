@@ -1,0 +1,21 @@
+From: Arjun Ziegler <aziegler83@example.com>
+To: Zoe Kato <zkato70@example.net>
+Date: 2025-07-15
+Subject: Amber Zero Trust Rollout: what we decided
+
+Hello Zoe,
+
+To confirm what we agreed about Amber Zero Trust Rollout today:
+
+- Mira Ahmadi owns the patch schedule until the end of the project.
+
+- I own the access audit.
+
+- Nothing changes on the AWS side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Arjun Ziegler
+security reviewer, Amber Zero Trust Rollout
+Larkfield

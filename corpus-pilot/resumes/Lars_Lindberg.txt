@@ -1,0 +1,21 @@
+Lars Lindberg
+llindberg13@example.com
+
+I'm a Senior Full Stack Developer based in Toronto.
+
+Where I've worked
+
+I joined Redfern Robotics in 2018 as a Senior Full Stack Developer. I shipped features used by thousands of customers every week, mostly in CSS. I trained the wider team on a new process.
+
+I joined Halcyon Freight in 2015 as a Full Stack Developer and stayed until 2018. I paired with designers to turn mockups into working screens. I handled a key vendor relationship and renegotiated the contract.
+
+I joined Copperleaf Studios in 2011 as a Web Developer and stayed until 2015. I set up the test suite and brought flaky tests under control. I mentored two junior colleagues through their first year. I rebuilt the signup flow and raised completion by a fifth, using JavaScript.
+
+What I'm good at
+
+I'd call myself an expert in TypeScript, CSS, Freight Planning and Troubleshooting. I'm advanced in Figma. I'm at an intermediate level in JavaScript and Swift.
+
+Education
+
+I studied Software Engineering at Sablewood University (BA, 2008).
+I also hold the Scrum Master certification.

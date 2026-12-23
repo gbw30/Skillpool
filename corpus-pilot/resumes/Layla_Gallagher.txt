@@ -1,0 +1,20 @@
+Layla Gallagher
+lgallagher24@example.net
+
+I'm a Senior Platform Engineer based in Denver.
+
+Where I've worked
+
+I joined Driftwood Travel in 2022 as a Senior Platform Engineer. I owned the on-call rotation and reduced pages by 40 percent. I worked with three other departments on a company-wide deadline and hit it. I built and ran services that handled millions of requests a day, mostly in Jenkins.
+
+I joined Mistral Telecom in 2019 as a Junior Platform Engineer and stayed until 2022. I mentored two junior colleagues through their first year. I moved a legacy system to a new platform and cut deploy time in half, leaning on PostgreSQL. I wrote the documentation new joiners still start with.
+
+I joined Halcyon Freight in 2015 as a Junior Platform Engineer and stayed until 2019. I wrote the deploy tooling the rest of the team uses, built on Kubernetes. I took over a stalled project and delivered it within a quarter. I ran the weekly planning meeting and kept it to thirty minutes.
+
+What I'm good at
+
+I'd call myself an expert in Docker and Java. I'm advanced in Go, Kubernetes and AWS. I'm at an intermediate level in Jenkins, Paid Social and Lean Manufacturing. I'm a beginner in PostgreSQL.
+
+Education
+
+I studied Computer Science at Harborview University (BSc, 2011).

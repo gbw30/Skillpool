@@ -1,0 +1,17 @@
+From: Astrid Almeida <astrid.almeida@example.com>
+To: Gareth Ibarra <gibarra20@example.net>
+Date: 2025-03-17
+Subject: Summit Mobile Relaunch: where we are
+
+Hi Gareth,
+
+A short update on Summit Mobile Relaunch. I finished the app store submission yesterday, and Diego Novak is about halfway through the component audit.
+
+The GraphQL side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Regards,
+Astrid Almeida
+frontend lead, Summit Mobile Relaunch
+Larkfield

@@ -1,0 +1,17 @@
+From: Cyrus Sorensen <cyrus.sorensen@example.com>
+To: Anders Ito <anders.ito@example.com>
+Date: 2025-02-02
+Subject: Aspen Backup Audit: stuck on the incident drill
+
+Hi Anders,
+
+I am blocked on the incident drill for Aspen Backup Audit. I need a decision from you before Thursday, or we lose the week.
+
+Kenji Bianchi has the background if you want a second opinion.
+
+The choice is between waiting for the full numbers and going ahead with what we have. I would go ahead.
+
+Best,
+Cyrus Sorensen
+IT lead, Aspen Backup Audit
+Larkfield

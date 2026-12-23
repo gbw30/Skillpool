@@ -1,0 +1,21 @@
+From: Tariq Nguyen <tariq.nguyen@example.org>
+To: Liam Reyes <liam.reyes@example.net>
+Date: 2023-10-26
+Subject: Ion Observability Rollout: what we decided
+
+Hello Liam,
+
+To confirm what we agreed about Ion Observability Rollout today:
+
+- D. Murphy owns the cutover checklist until the end of the project.
+
+- I own the on-call handover.
+
+- Nothing changes on the Java side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Tariq Nguyen
+release manager, Ion Observability Rollout
+Larkfield

@@ -1,0 +1,15 @@
+From: Catalina Eriksen <catalinae3@example.com>
+To: anchor-fraud-signals@larkfield.example
+Date: 2023-02-20
+Subject: Anchor Fraud Signals kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Anchor Fraud Signals. This is who is on it.
+
+I am the data lead for Anchor Fraud Signals.
+Naomi Richter (Data Engineer, naomi.richter@example.org) joins Anchor Fraud Signals as analytics engineer.
+Darius Andersson (Data Analyst) is our model owner on Anchor Fraud Signals.
+
+Thanks,
+Catalina

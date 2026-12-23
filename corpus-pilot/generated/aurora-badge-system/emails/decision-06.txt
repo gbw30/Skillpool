@@ -1,0 +1,21 @@
+From: Alice Carvalho <alice.carvalho@example.org>
+To: Magnus Zamora <magnus.zamora@example.org>
+Date: 2024-12-25
+Subject: Aurora Badge System: what we decided
+
+Hello Magnus,
+
+To confirm what we agreed about Aurora Badge System today:
+
+- Diego Novak owns the access audit until the end of the project.
+
+- I own the incident drill.
+
+- Nothing changes on the AWS side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Alice Carvalho
+compliance contact, Aurora Badge System
+Larkfield

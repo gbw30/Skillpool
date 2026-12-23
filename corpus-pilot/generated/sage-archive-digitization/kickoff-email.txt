@@ -1,0 +1,16 @@
+From: Tomas Demir <tomas.demir@example.net>
+To: sage-archive-digitization@larkfield.example
+Date: 2025-03-27
+Subject: Sage Archive Digitization kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Sage Archive Digitization. This is who is on it.
+
+I am the community contact for Sage Archive Digitization.
+Jakub Hoffman (Public Relations Manager, jakub.hoffman@example.com) is our editor on Sage Archive Digitization.
+Isaac Gupta (Public Relations Manager) will be the press lead for Sage Archive Digitization.
+L. Edwards (Senior Product Manager) is our product lead on Sage Archive Digitization.
+
+Thanks,
+Tomas

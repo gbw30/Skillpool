@@ -1,0 +1,17 @@
+From: Anika Vasquez <anika.vasquez@example.com>
+To: Theo Baker <theo.baker@example.org>
+Date: 2024-11-11
+Subject: Crane Checkout Interviews: one risk to watch
+
+Hi Theo,
+
+One thing on Crane Checkout Interviews worries me. We depend on the roadmap update, and only Olga Dubois knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Best,
+Anika Vasquez
+design lead, Crane Checkout Interviews
+Larkfield

@@ -1,0 +1,16 @@
+From: Alice Diaz <alice.diaz@example.net>
+To: lagoon-apprenticeship-scheme@larkfield.example
+Date: 2023-03-27
+Subject: Lagoon Apprenticeship Scheme kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Lagoon Apprenticeship Scheme. This is who is on it.
+
+I am the course author for Lagoon Apprenticeship Scheme.
+Tamar Delgado (Senior Corporate Trainer) joins Lagoon Apprenticeship Scheme as facilitator.
+C. Contreras (Senior Instructional Designer) is our program lead on Lagoon Apprenticeship Scheme.
+Yamamoto, Vikram (Corporate Trainer) joins Lagoon Apprenticeship Scheme as assessment lead.
+
+Thanks,
+Alice

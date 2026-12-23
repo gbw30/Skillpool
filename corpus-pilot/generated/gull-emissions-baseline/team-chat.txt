@@ -1,0 +1,8 @@
+#gull-emissions-baseline channel, exported 2024-09-01
+
+[09:02] Hiroshi Yusupov: quick update: I finished the grant application yesterday.
+[09:05] Tariq Farouk: thanks. the Water Quality Testing piece for Gull Emissions Baseline is nearly there.
+[09:08] Hiroshi Yusupov: Tariq, can you look at the site survey after that?
+[09:11] Tariq Farouk: yes, will do.
+[09:14] Tariq Farouk: I have run OpenLCA for a whole team before, happy to own it here.
+[09:17] Andre Dang: reminder that the Gull Emissions Baseline review is on Thursday. Hiroshi is presenting.

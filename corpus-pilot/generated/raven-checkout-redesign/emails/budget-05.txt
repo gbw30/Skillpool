@@ -1,0 +1,17 @@
+From: Layla Tran <laylat2@example.org>
+To: Agnes Rosen <agnesr6@example.net>
+Date: 2025-02-04
+Subject: Raven Checkout Redesign: budget question
+
+Hi Agnes,
+
+The Raven Checkout Redesign budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the release checklist: twice the hours we planned.
+
+Ayumi Demir and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the performance budget?
+
+Regards,
+Layla Tran
+frontend lead, Raven Checkout Redesign
+Larkfield

@@ -1,0 +1,15 @@
+From: Nasser Toure <ntoure52@example.org>
+To: Salma Rosen <salmar7@example.org>
+Date: 2023-06-10
+Subject: Juniper Billing Rewrite: a favor
+
+Hi Salma,
+
+Could you spare an hour for Juniper Billing Rewrite this week? Anika Nkosi is putting together the load test plan and would value your view.
+
+No preparation needed. Anika Nkosi will bring a draft.
+
+Regards,
+Nasser Toure
+release manager, Juniper Billing Rewrite
+Larkfield

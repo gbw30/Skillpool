@@ -1,0 +1,19 @@
+From: Adrian Hoang <adrian.hoang@example.org>
+To: fjord-trade-show@larkfield.example
+Date: 2025-02-28
+Subject: Fjord Trade Show kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Fjord Trade Show. This is who is on it.
+
+I am the designer for Fjord Trade Show.
+Rafael Contreras (Senior Brand Designer, rcontreras99@example.com) joins Fjord Trade Show as content owner.
+Magnus Achebe (Senior Brand Designer) is our campaign lead on Fjord Trade Show.
+Yusuf Kowalski (Content Strategist, yusuf.kowalski@example.net) is our marketing analyst on Fjord Trade Show.
+Dang, Daniel (Executive Chef, daniel.dang@example.net) joins Fjord Trade Show as kitchen lead.
+Ahmed Aguilar (Senior Executive Chef) will be the event lead for Fjord Trade Show.
+Ahmed starts on Fjord Trade Show in 2025-02.
+
+Thanks,
+Adrian

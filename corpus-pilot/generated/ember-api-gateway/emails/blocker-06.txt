@@ -1,0 +1,17 @@
+From: Noah Lindberg <noah.lindberg@example.net>
+To: Hassan Torres <hassan.torres@example.net>
+Date: 2025-05-13
+Subject: Ember API Gateway: stuck on the capacity forecast
+
+Hi Hassan,
+
+I am blocked on the capacity forecast for Ember API Gateway. I need a decision from you before Thursday, or we lose the week.
+
+A. Adeyemi has the background if you want a second opinion.
+
+The choice is between waiting for the full numbers and going ahead with what we have. I would go ahead.
+
+Thanks,
+Noah Lindberg
+release manager, Ember API Gateway
+Larkfield

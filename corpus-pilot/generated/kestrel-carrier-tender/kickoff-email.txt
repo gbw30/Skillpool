@@ -1,0 +1,17 @@
+From: Boris Obi <bobi22@example.com>
+To: kestrel-carrier-tender@larkfield.example
+Date: 2023-03-26
+Subject: Kestrel Carrier Tender kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Kestrel Carrier Tender. This is who is on it.
+
+I am the logistics lead for Kestrel Carrier Tender.
+Ziegler, Milan (Senior Procurement Specialist) is our warehouse contact on Kestrel Carrier Tender.
+Maria Tanaka (Procurement Specialist) joins Kestrel Carrier Tender as buyer.
+Sana Fujita (Logistics Coordinator, sana.fujita@example.com) will be the inventory planner for Kestrel Carrier Tender.
+Ahmadi, Sergio (Facilities Manager) joins Kestrel Carrier Tender as site lead.
+
+Thanks,
+Boris

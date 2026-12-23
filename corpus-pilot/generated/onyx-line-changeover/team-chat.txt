@@ -1,0 +1,7 @@
+#onyx-line-changeover channel, exported 2025-10-27
+
+[09:02] Kenji Sato: quick update: I finished the tooling order yesterday.
+[09:04] Darius Dang: nice. I am still on the CNC Machining part of Onyx Line Changeover.
+[09:06] Kenji Sato: Darius, can you look at the changeover checklist after that?
+[09:08] Darius Dang: sure, after lunch.
+[09:10] Otto Garcia: reminder that the Onyx Line Changeover review is on Thursday. Kenji is presenting.

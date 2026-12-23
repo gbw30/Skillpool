@@ -1,0 +1,16 @@
+From: Uma Costa <umac8@example.com>
+To: kestrel-checkout-redesign@larkfield.example
+Date: 2025-06-21
+Subject: Kestrel Checkout Redesign kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Kestrel Checkout Redesign. This is who is on it.
+
+I am the mobile engineer for Kestrel Checkout Redesign.
+Lucia Amari (Web Developer) is our frontend lead on Kestrel Checkout Redesign.
+A. Almeida (Full Stack Developer) joins Kestrel Checkout Redesign as web engineer.
+S. Mazur (Senior Data Engineer, sunita.mazur@example.net) will be the data analyst for Kestrel Checkout Redesign.
+
+Thanks,
+Uma

@@ -1,0 +1,17 @@
+From: Rafael Castillo <rafael.castillo@example.net>
+To: meridian-returns-overhaul@larkfield.example
+Date: 2025-03-13
+Subject: Meridian Returns Overhaul kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Meridian Returns Overhaul. This is who is on it.
+
+I am the logistics lead for Meridian Returns Overhaul.
+Santos, Esther (Senior Warehouse Manager) joins Meridian Returns Overhaul as buyer.
+Petra Campbell (Procurement Specialist) will be the warehouse contact for Meridian Returns Overhaul.
+Iyer, Hiroshi (Event Planner, hiroshi.iyer@example.com) joins Meridian Returns Overhaul as guest services contact.
+Cyrus Ziegler (Catering Manager, cyrusz5@example.com) joins Meridian Returns Overhaul as event lead.
+
+Thanks,
+Rafael

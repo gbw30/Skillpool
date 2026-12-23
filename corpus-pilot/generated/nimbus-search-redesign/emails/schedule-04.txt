@@ -1,0 +1,15 @@
+From: Katarina Nkosi <katarinan5@example.com>
+To: Agnes Wojcik <agnes.wojcik@example.com>
+Date: 2023-01-18
+Subject: Nimbus Search Redesign: moving the review
+
+Hi Agnes,
+
+Can we move the Nimbus Search Redesign review to the afternoon? Chidi Murphy is travelling in the morning and should be there.
+
+I would like twenty minutes on the component audit and the rest on the app store submission.
+
+Best,
+Katarina Nkosi
+tech lead, Nimbus Search Redesign
+Larkfield

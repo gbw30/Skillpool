@@ -1,0 +1,17 @@
+From: Anika Vasquez <anika.vasquez@example.com>
+To: Hiroshi Olsen <hiroshi.olsen@example.com>
+Date: 2024-12-11
+Subject: Crane Checkout Interviews: one risk to watch
+
+Hi Hiroshi,
+
+One thing on Crane Checkout Interviews worries me. We depend on the experiment plan, and only Theo Baker knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Regards,
+Anika Vasquez
+design lead, Crane Checkout Interviews
+Larkfield

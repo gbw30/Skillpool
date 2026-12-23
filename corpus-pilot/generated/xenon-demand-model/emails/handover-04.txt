@@ -1,0 +1,17 @@
+From: Maria Fujita <maria.fujita@example.com>
+To: Jin Rahman <jinr6@example.com>
+Date: 2025-05-03
+Subject: Xenon Demand Model: handing over the model evaluation
+
+Hello Jin,
+
+From Monday, Sofia Morales takes over the model evaluation on Xenon Demand Model from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the data quality checks.
+
+Please copy Sofia Morales on anything new.
+
+Best,
+Maria Fujita
+analytics engineer, Xenon Demand Model
+Larkfield

@@ -1,0 +1,17 @@
+From: Gustavo Marino <gmarino59@example.com>
+To: Tamar Molina <tamarm8@example.org>
+Date: 2023-05-17
+Subject: Delta Churn Model: handing over the data quality checks
+
+Hello Tamar,
+
+From Monday, Gabriela Horvat takes over the data quality checks on Delta Churn Model from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the metric definitions.
+
+Please copy Gabriela Horvat on anything new.
+
+Thanks,
+Gustavo Marino
+data lead, Delta Churn Model
+Larkfield

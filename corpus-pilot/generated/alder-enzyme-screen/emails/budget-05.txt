@@ -1,0 +1,17 @@
+From: Sana Alvarez <sanaa4@example.org>
+To: Benedikt Ivanov <benedikti1@example.org>
+Date: 2024-10-12
+Subject: Alder Enzyme Screen: budget question
+
+Hi Benedikt,
+
+The Alder Enzyme Screen budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the protocol revision: twice the hours we planned.
+
+Katarina Vasquez and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the calibration run?
+
+Regards,
+Sana Alvarez
+method reviewer, Alder Enzyme Screen
+Larkfield

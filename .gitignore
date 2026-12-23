@@ -5,3 +5,7 @@ __pycache__/
 service/.venv/
 corpus/eval/
 service/.cache/
+
+# The 1,000-person corpus is in git, because the hosted demo's "Open source" links read it there.
+# Its evaluation reports and recordings are not.
+corpus-pilot/eval/

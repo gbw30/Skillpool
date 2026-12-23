@@ -1,0 +1,19 @@
+From: Salma Larsen <slarsen99@example.org>
+To: Farah Dogan <farahd3@example.org>
+Date: 2024-08-14
+Subject: Umbra Scrap Reduction: comments on the downtime log
+
+Hi Farah,
+
+I read the downtime log for Umbra Scrap Reduction. We are close. Two things before it goes out:
+
+1. The Welding section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. G. Kovacs should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Thanks,
+Salma Larsen
+process owner, Umbra Scrap Reduction
+Larkfield

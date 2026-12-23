@@ -1,0 +1,21 @@
+From: Dalia Ziegler <dalia.ziegler@example.org>
+To: Deepa Silva <deepa.silva@example.net>
+Date: 2025-04-24
+Subject: Osprey Hiring Sprint: what we decided
+
+Hello Deepa,
+
+To confirm what we agreed about Osprey Hiring Sprint today:
+
+- Anika Mahlangu owns the interview kit until the end of the project.
+
+- I own the offer template.
+
+- Nothing changes on the Recruiting side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Dalia Ziegler
+program owner, Osprey Hiring Sprint
+Larkfield

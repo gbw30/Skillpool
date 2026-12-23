@@ -1,0 +1,19 @@
+From: Catalina Contreras <ccontreras97@example.org>
+To: Amara Phillips <amarap1@example.org>
+Date: 2023-05-03
+Subject: Linden Certification Track: comments on the workshop slides
+
+Hi Amara,
+
+I read the workshop slides for Linden Certification Track. We are close. Two things before it goes out:
+
+1. The Instructional Design section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Dorothy Mwangi should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Best,
+Catalina Contreras
+program lead, Linden Certification Track
+Larkfield

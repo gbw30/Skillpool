@@ -1,0 +1,19 @@
+From: Jin Amari <jamari75@example.com>
+To: Ayumi Guerrero <ayumig3@example.net>
+Date: 2024-09-06
+Subject: Acorn Access Review: comments on the patch schedule
+
+Hi Ayumi,
+
+I read the patch schedule for Acorn Access Review. We are close. Two things before it goes out:
+
+1. The AWS section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Arjun Oconnor should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Jin Amari
+IT lead, Acorn Access Review
+Larkfield

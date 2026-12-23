@@ -1,0 +1,16 @@
+From: Gareth Weber <gweber34@example.com>
+To: heron-wetland-survey@larkfield.example
+Date: 2024-02-04
+Subject: Heron Wetland Survey kickoff: who is doing what
+
+Hi all,
+
+Heron Wetland Survey starts this month, so here is the team.
+
+I am the sustainability lead for Heron Wetland Survey.
+A. Sokolov (Sustainability Analyst) is our reporting owner on Heron Wetland Survey.
+Olga Mazur (Energy Engineer) joins Heron Wetland Survey as field lead.
+Stefan Bauer (Sustainability Analyst, stefan.bauer@example.net) joins Heron Wetland Survey as energy analyst.
+
+Thanks,
+Gareth

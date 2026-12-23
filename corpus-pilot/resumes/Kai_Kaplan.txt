@@ -1,0 +1,22 @@
+Kai Kaplan
+kaik9@example.net
+
+I'm a Data Engineer based in Nairobi.
+
+Where I've worked
+
+I joined Mistral Telecom in 2023 as a Data Engineer. I built the pipelines that feed the company's weekly reporting, mostly in SQL. I presented quarterly results to the leadership team. I cut a nightly job from four hours to forty minutes by rewriting it with dbt.
+
+I joined Tallgrass Bank in 2020 as a Data Analyst and stayed until 2023. I worked with three other departments on a company-wide deadline and hit it. I turned loose questions from other teams into dashboards people trust, using SQL. I handled a key vendor relationship and renegotiated the contract.
+
+What I'm good at
+
+I'd call myself an expert in dbt, SQL and Python. I'm advanced in PyTorch and Microscopy. I'm at an intermediate level in Looker. I'm a beginner in pandas.
+
+Education
+
+I studied Statistics at Ashgrove College (BSc, 2017).
+
+On the side
+
+Tidewatch: a side project I built in my own time.

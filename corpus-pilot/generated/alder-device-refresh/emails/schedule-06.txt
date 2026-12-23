@@ -1,0 +1,15 @@
+From: Gabriela Georgiou <gabriela.georgiou@example.com>
+To: Nikhil Goldberg <nikhilg1@example.com>
+Date: 2023-12-04
+Subject: Alder Device Refresh: moving the review
+
+Hi Nikhil,
+
+Can we move the Alder Device Refresh review to the afternoon? Cyrus Sorensen is travelling in the morning and should be there.
+
+I would like twenty minutes on the vendor review and the rest on the patch schedule.
+
+Regards,
+Gabriela Georgiou
+compliance contact, Alder Device Refresh
+Larkfield

@@ -1,0 +1,15 @@
+From: Alice Kovacs <alice.kovacs@example.net>
+To: Mariam Shapiro <mariams3@example.net>
+Date: 2023-07-17
+Subject: Beacon Reference Library: new date for the control batch
+
+Hi Mariam,
+
+We will be four days late with the control batch for Beacon Reference Library. The supplier sent the wrong file and we only noticed today.
+
+Alejandro Sato is on the phone with them now. Nothing else moves, the calibration run included.
+
+Best,
+Alice Kovacs
+sample coordinator, Beacon Reference Library
+Larkfield

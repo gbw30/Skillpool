@@ -1,0 +1,15 @@
+From: Andre Khan <andrek4@example.com>
+To: helix-returns-overhaul@larkfield.example
+Date: 2025-05-20
+Subject: Helix Returns Overhaul kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Helix Returns Overhaul. This is who is on it.
+
+I am the inventory planner for Helix Returns Overhaul.
+Omar Walker (Demand Planner) joins Helix Returns Overhaul as logistics lead.
+M. Pacheco (Procurement Specialist, marcop6@example.org) joins Helix Returns Overhaul as buyer.
+
+Thanks,
+Andre Khan

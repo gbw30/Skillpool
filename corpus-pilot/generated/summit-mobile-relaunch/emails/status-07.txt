@@ -1,0 +1,17 @@
+From: Gustavo Fontaine <gfontaine42@example.org>
+To: Lena Lopez <llopez67@example.org>
+Date: 2025-08-07
+Subject: Summit Mobile Relaunch: where we are
+
+Hi Lena,
+
+A short update on Summit Mobile Relaunch. I finished the app store submission yesterday, and Gareth Ibarra is about halfway through the component audit.
+
+The Swift side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Thanks,
+Gustavo Fontaine
+QA lead, Summit Mobile Relaunch
+Larkfield

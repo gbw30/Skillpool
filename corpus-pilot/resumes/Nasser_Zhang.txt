@@ -1,0 +1,20 @@
+Nasser Zhang
+nasserz8@example.net
+
+I'm a Mobile Developer based in Tampa.
+
+Where I've worked
+
+I joined Fernhill Insurance in 2019 as a Mobile Developer. I shipped features used by thousands of customers every week, mostly in TypeScript. I mentored two junior colleagues through their first year.
+
+I joined Quillon Software in 2017 as a Mobile Developer and stayed until 2019. I rebuilt the signup flow and raised completion by a fifth, using React. I took over a stalled project and delivered it within a quarter.
+
+I joined Northgate Logistics in 2013 as a Junior Mobile Developer and stayed until 2017. I set up the test suite and brought flaky tests under control. I trained the wider team on a new process.
+
+What I'm good at
+
+I'd call myself an expert in TypeScript, Production Scheduling and Journalism. I'm advanced in Vue, React and CSS. I'm at an intermediate level in Node.js.
+
+Education
+
+I studied Software Engineering at Northfield Polytechnic (BA, 2009).

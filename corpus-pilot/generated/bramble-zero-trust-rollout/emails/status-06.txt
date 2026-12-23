@@ -1,0 +1,17 @@
+From: Anika Gupta <anika.gupta@example.net>
+To: Theo Varga <tvarga38@example.net>
+Date: 2024-01-11
+Subject: Bramble Zero Trust Rollout: where we are
+
+Hi Theo,
+
+A short update on Bramble Zero Trust Rollout. I finished the incident drill yesterday, and Simone Guerrero is about halfway through the access audit.
+
+The Wireshark side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Thanks,
+Anika Gupta
+compliance contact, Bramble Zero Trust Rollout
+Larkfield

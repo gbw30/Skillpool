@@ -1,0 +1,17 @@
+From: Leila Rahman <leila.rahman@example.com>
+To: Lena Farouk <lfarouk73@example.com>
+Date: 2023-10-25
+Subject: Saffron Chat Support Launch: handing over the help article backlog
+
+Hello Lena,
+
+From Monday, Andre Gupta takes over the help article backlog on Saffron Chat Support Launch from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the handoff notes.
+
+Please copy Andre Gupta on anything new.
+
+Thanks,
+Leila Rahman
+support lead, Saffron Chat Support Launch
+Larkfield

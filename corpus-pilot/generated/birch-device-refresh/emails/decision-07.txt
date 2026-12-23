@@ -1,0 +1,21 @@
+From: Mei Yusupov <myusupov55@example.org>
+To: Emeka Olsen <eolsen41@example.org>
+Date: 2023-07-10
+Subject: Birch Device Refresh: what we decided
+
+Hello Emeka,
+
+To confirm what we agreed about Birch Device Refresh today:
+
+- Zanele Baker owns the access audit until the end of the project.
+
+- I own the vendor review.
+
+- Nothing changes on the AWS side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Mei Yusupov
+security lead, Birch Device Refresh
+Larkfield

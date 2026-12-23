@@ -1,0 +1,15 @@
+From: Joanna Kato <jkato93@example.net>
+To: Stefan Osei <stefano3@example.org>
+Date: 2023-07-14
+Subject: Harbor Migration: moving the review
+
+Hi Stefan,
+
+Can we move the Harbor Migration review to the afternoon? S. Mazur is travelling in the morning and should be there.
+
+I would like twenty minutes on the rollback runbook and the rest on the on-call handover.
+
+Thanks,
+Joanna Kato
+site reliability engineer, Harbor Migration
+Larkfield

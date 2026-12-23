@@ -1,0 +1,18 @@
+From: Hassan Shah <hassan.shah@example.net>
+To: marsh-audit-preparation@larkfield.example
+Date: 2025-06-10
+Subject: Marsh Audit Preparation kickoff: who is doing what
+
+Hi all,
+
+Marsh Audit Preparation starts this month, so here is the team.
+
+I am the controller for Marsh Audit Preparation.
+Priya Zhang (Planning Manager) is our budget owner on Marsh Audit Preparation.
+Tomas Mancini (Financial Analyst, tomas.mancini@example.net) will be the finance lead for Marsh Audit Preparation.
+Renata Lambert (Corporate Counsel) joins Marsh Audit Preparation as lead counsel.
+Renata starts on Marsh Audit Preparation in 2025-06.
+Ngozi Andersson (Senior Corporate Counsel) is our compliance lead on Marsh Audit Preparation.
+
+Thanks,
+Hassan

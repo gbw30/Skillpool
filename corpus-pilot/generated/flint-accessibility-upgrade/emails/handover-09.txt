@@ -1,0 +1,17 @@
+From: Georgia Bianchi <georgia.bianchi@example.com>
+To: Kai Mancini <kai.mancini@example.com>
+Date: 2023-04-28
+Subject: Flint Accessibility Upgrade: handing over the lift inspection
+
+Hello Kai,
+
+From Monday, Ravi Bianchi takes over the lift inspection on Flint Accessibility Upgrade from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the permit package.
+
+Please copy Ravi Bianchi on anything new.
+
+Thanks,
+Georgia Bianchi
+design lead, Flint Accessibility Upgrade
+Larkfield

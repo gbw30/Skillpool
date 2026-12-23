@@ -1,0 +1,17 @@
+From: Darius Andersson <darius.andersson@example.net>
+To: Catalina Eriksen <catalinae3@example.com>
+Date: 2023-09-10
+Subject: Anchor Fraud Signals: handing over the metric definitions
+
+Hello Catalina,
+
+From Monday, N. Richter takes over the metric definitions on Anchor Fraud Signals from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the data backfill.
+
+Please copy N. Richter on anything new.
+
+Thanks,
+Darius Andersson
+model owner, Anchor Fraud Signals
+Larkfield

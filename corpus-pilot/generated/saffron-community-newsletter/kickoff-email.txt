@@ -1,0 +1,16 @@
+From: Jakub Hoffman <jakub.hoffman@example.com>
+To: saffron-community-newsletter@larkfield.example
+Date: 2025-02-11
+Subject: Saffron Community Newsletter kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Saffron Community Newsletter. This is who is on it.
+
+I am the press lead for Saffron Community Newsletter.
+Kenji Hughes (Video Producer) will be the editor for Saffron Community Newsletter.
+Benedikt Yusupov (Journalist) is our producer on Saffron Community Newsletter.
+Leila Cisneros (Senior Translator, leila.cisneros@example.net) is our community contact on Saffron Community Newsletter.
+
+Thanks,
+Jakub

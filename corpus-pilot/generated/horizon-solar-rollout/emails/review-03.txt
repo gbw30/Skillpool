@@ -1,0 +1,19 @@
+From: Stefan Bauer <stefan.bauer@example.net>
+To: Adrian Sharma <adrian.sharma@example.com>
+Date: 2025-08-16
+Subject: Horizon Solar Rollout: comments on the disclosure draft
+
+Hi Adrian,
+
+I read the disclosure draft for Horizon Solar Rollout. We are close. Two things before it goes out:
+
+1. The GIS section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. H. Yusupov should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Thanks,
+Stefan Bauer
+sustainability lead, Horizon Solar Rollout
+Larkfield

@@ -1,0 +1,15 @@
+From: Alice Williams <alice.williams@example.com>
+To: Lorenzo Bianchi <lorenzob9@example.org>
+Date: 2025-11-03
+Subject: Basalt Access Review: moving the review
+
+Hi Lorenzo,
+
+Can we move the Basalt Access Review review to the afternoon? Ngozi Tanaka is travelling in the morning and should be there.
+
+I would like twenty minutes on the laptop inventory and the rest on the incident drill.
+
+Best,
+Alice Williams
+security reviewer, Basalt Access Review
+Larkfield

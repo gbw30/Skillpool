@@ -1,0 +1,16 @@
+From: Camille Sato <camille.sato@example.org>
+To: lagoon-territory-plan@larkfield.example
+Date: 2024-04-27
+Subject: Lagoon Territory Plan kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Lagoon Territory Plan. This is who is on it.
+
+I am the operations analyst for Lagoon Territory Plan.
+Alejandro Phillips (Sales Operations Analyst, aphillips97@example.com) is our sales engineer on Lagoon Territory Plan.
+Anika Diaz (Account Executive, adiaz45@example.org) will be the partner manager for Lagoon Territory Plan.
+Mira Phillips (Brand Designer) is our campaign lead on Lagoon Territory Plan.
+
+Thanks,
+Camille

@@ -1,0 +1,23 @@
+Sofia Thapa
+sofiat5@example.net
+
+I'm a Senior Data Engineer based in Nairobi.
+
+Where I've worked
+
+I joined Ironbark Systems in 2018 as a Senior Data Engineer. I cut a nightly job from four hours to forty minutes by rewriting it with Python. I handled a key vendor relationship and renegotiated the contract.
+
+I joined Tallgrass Bank in 2014 as a Data Analyst and stayed until 2018. I trained and shipped a forecasting model that the finance team still uses. I ran the weekly planning meeting and kept it to thirty minutes.
+
+What I'm good at
+
+I'd call myself an expert in Python. I'm advanced in Excel and SQL. I'm at an intermediate level in pandas. I'm a beginner in dbt.
+
+Education
+
+I studied Statistics at Sablewood University (BA, 2012).
+I also hold the Six Sigma Green Belt.
+
+On the side
+
+Quietcast: a side project I built in my own time.

@@ -1,0 +1,7 @@
+#meridian-design-system channel, exported 2025-12-03
+
+[09:02] Nikhil Stewart: quick update: I finished the performance budget yesterday.
+[09:05] Agnes Wojcik: thanks. the Figma piece for Meridian Design System is nearly there.
+[09:08] Nikhil Stewart: Agnes, can you look at the performance budget after that?
+[09:11] Agnes Wojcik: sure, after lunch.
+[09:14] Tomas Ortiz: reminder that the Meridian Design System review is on Thursday. Nikhil is presenting.

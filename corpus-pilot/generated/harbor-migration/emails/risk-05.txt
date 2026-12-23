@@ -1,0 +1,17 @@
+From: Sunita Mazur <sunita.mazur@example.net>
+To: Joanna Kato <jkato93@example.net>
+Date: 2023-01-01
+Subject: Harbor Migration: one risk to watch
+
+Hi Joanna,
+
+One thing on Harbor Migration worries me. We depend on the rollback runbook, and only Stefan Aydin knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Thanks,
+Sunita Mazur
+data analyst, Harbor Migration
+Larkfield

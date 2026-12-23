@@ -1,0 +1,7 @@
+#ember-warehouse-relocation channel, exported 2024-10-03
+
+[09:02] Zoe Zhang: does anyone have the latest copy of the slotting plan?
+[09:06] Pablo Chopra: thanks. the Demand Forecasting piece for Ember Warehouse Relocation is nearly there.
+[09:10] Zoe Zhang: Pablo, can you look at the supplier shortlist after that?
+[09:14] Pablo Chopra: on it.
+[09:18] Jonas Hernandez: reminder that the Ember Warehouse Relocation review is on Thursday. Zoe is presenting.

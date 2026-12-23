@@ -1,0 +1,17 @@
+From: Aisha Chen <aisha.chen@example.com>
+To: Stefan Osei <stefano3@example.org>
+Date: 2023-08-08
+Subject: Harbor Migration: one risk to watch
+
+Hi Stefan,
+
+One thing on Harbor Migration worries me. We depend on the load test plan, and only Joanna Kato knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Regards,
+Aisha Chen
+tech lead, Harbor Migration
+Larkfield

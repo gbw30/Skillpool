@@ -1,0 +1,17 @@
+From: Ursula Gomez <ursula.gomez@example.com>
+To: sequoia-ticket-triage@larkfield.example
+Date: 2023-06-26
+Subject: Sequoia Ticket Triage kickoff: who is doing what
+
+Hi all,
+
+Sequoia Ticket Triage starts this month, so here is the team.
+
+I am the escalation owner for Sequoia Ticket Triage.
+N. Keller (Support Engineer) is our success manager on Sequoia Ticket Triage.
+Olga Moreau (Customer Success Manager, olgam5@example.com) is our support lead on Sequoia Ticket Triage.
+Ruth Walker (Senior Planning Manager) joins Sequoia Ticket Triage as analyst.
+Martha Schmidt (Financial Analyst, marthas6@example.com) is our budget owner on Sequoia Ticket Triage.
+
+Thanks,
+Ursula

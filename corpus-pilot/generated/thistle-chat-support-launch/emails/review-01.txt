@@ -1,0 +1,19 @@
+From: Noah Keller <noahk8@example.com>
+To: Mehmet Bauer <mbauer77@example.net>
+Date: 2024-03-23
+Subject: Thistle Chat Support Launch: comments on the satisfaction survey
+
+Hi Mehmet,
+
+I read the satisfaction survey for Thistle Chat Support Launch. We are close. Two things before it goes out:
+
+1. The Jira section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Edgar Molina should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Thanks,
+Noah Keller
+escalation owner, Thistle Chat Support Launch
+Larkfield

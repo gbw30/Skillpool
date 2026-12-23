@@ -1,0 +1,17 @@
+From: Greta Mancini <gretam8@example.org>
+To: Wanda Contreras <wanda.contreras@example.org>
+Date: 2025-12-03
+Subject: Mesa Payroll Move: handing over the variance report
+
+Hello Wanda,
+
+From Monday, Sergio Almeida takes over the variance report on Mesa Payroll Move from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the vendor reconciliation.
+
+Please copy Sergio Almeida on anything new.
+
+Best,
+Greta Mancini
+compliance lead, Mesa Payroll Move
+Larkfield

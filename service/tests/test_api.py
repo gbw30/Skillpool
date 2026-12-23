@@ -1,4 +1,5 @@
 """HTTP layer: signatures, validation, rate limiting. Storage and the graph are stubbed."""
+import datetime
 import json
 import time
 
@@ -7,8 +8,30 @@ from fastapi.testclient import TestClient
 from neo4j.exceptions import ServiceUnavailable
 
 from skillpool import api, config, graph, signing, storage
+from skillpool.search import answers
 
 SECRET = "test-secret"
+
+
+def fake_counts(stored: dict[str, dict]):
+    """Stands in for the two search-count queries. The real ones are tested in test_integration.py.
+    No answer is ever found stored: every search in this file is a first one."""
+    def run(query, **p):
+        if query in (graph.STORED_ANSWER, graph.STORE_ANSWER, graph.CORPUS_VERSION):
+            return [{"version": 0}] if query == graph.CORPUS_VERSION else []
+        if query == graph.FORGET_SEARCH_COUNTS:
+            for key in [k for k, row in stored.items() if row.get("day", p["day"]) != p["day"] or row.get("week", p["week"]) != p["week"]]:
+                del stored[key]
+            return []
+        assert query == graph.COUNT_SEARCH
+        day = stored.setdefault(p["dayKey"], {"day": p["day"], "n": 0})
+        week = stored.setdefault(p["weekKey"], {"week": p["week"], "n": 0})
+        over = {"dayOver": day["n"] >= p["perDay"], "weekOver": week["n"] >= p["perWeek"]}
+        if not any(over.values()):
+            day["n"] += 1
+            week["n"] += 1
+        return [over]
+    return run
 
 
 @pytest.fixture
@@ -18,8 +41,8 @@ def client(monkeypatch):
     for hits, everyone in api._windows.values():
         hits.clear()
         everyone.clear()
-    counts: dict[str, int] = {}  # the daily count lives in the graph; see the test of searches_today
-    monkeypatch.setattr(api, "searches_today", lambda ip: counts.__setitem__(ip, counts.get(ip, 0) + 1) or counts[ip])
+    monkeypatch.setattr(graph, "run", fake_counts({}))
+    monkeypatch.setattr(api, "_counted_day", "")
     return TestClient(api.app)
 
 
@@ -28,7 +51,7 @@ def call(client, method, path, body=None, secret=SECRET, headers=None):
     ts = str(int(time.time()))
     return client.request(method, path, content=raw, headers={
         "content-type": "application/json", "x-timestamp": ts,
-        "x-signature": signing.sign(secret, ts, method, path, raw), **(headers or {}),
+        "x-signature": signing.sign(secret, ts, method, path, raw), "x-device-id": "a-device", **(headers or {}),
     })
 
 
@@ -71,7 +94,8 @@ def test_ingest_needs_uploaded_files(client, monkeypatch):
 
 
 def test_search_is_rate_limited_per_client(client, monkeypatch):
-    monkeypatch.setattr(api, "search", lambda q, mode: {"confidence": "none", "skills": [], "projects": [], "people": []})
+    monkeypatch.setattr(answers, "search", lambda q, mode: {"confidence": "none", "skills": [], "projects": [], "people": []})
+    monkeypatch.setattr(config, "SEARCH_RATE_PER_WEEK", 100)
     ip = {"x-client-ip": "203.0.113.9"}
     for _ in range(config.SEARCH_RATE_PER_MIN):
         assert call(client, "POST", "/search", {"q": "anyone?"}, headers=ip).status_code == 200
@@ -80,7 +104,7 @@ def test_search_is_rate_limited_per_client(client, monkeypatch):
 
 
 def test_search_streams_results_then_a_plain_statement_when_nothing_matches(client, monkeypatch):
-    monkeypatch.setattr(api, "search", lambda q, mode: {"confidence": "none", "skills": [], "projects": [], "people": []})
+    monkeypatch.setattr(answers, "search", lambda q, mode: {"confidence": "none", "skills": [], "projects": [], "people": []})
     text = call(client, "POST", "/search", {"q": "COBOL?"}).text
     events = [line.split(": ", 1)[1] for line in text.splitlines() if line.startswith("event: ")]
     assert events == ["results", "answer", "done"] and "no one is recommended" in text
@@ -147,7 +171,7 @@ def test_a_document_with_no_stored_file_opens_where_the_corpus_is_published(clie
 
 
 def test_search_is_limited_per_address_per_day(client, monkeypatch):
-    monkeypatch.setattr(api, "search", lambda q, mode: {"confidence": "none", "skills": [], "projects": [], "people": []})
+    monkeypatch.setattr(answers, "search", lambda q, mode: {"confidence": "none", "skills": [], "projects": [], "people": []})
     monkeypatch.setattr(config, "SEARCH_RATE_PER_DAY", 2)
     monkeypatch.setattr(config, "SEARCH_RATE_PER_MIN", 100)
     ip = {"x-client-ip": "203.0.113.20"}
@@ -157,24 +181,47 @@ def test_search_is_limited_per_address_per_day(client, monkeypatch):
     assert call(client, "POST", "/search", {"q": "x"}, headers={"x-client-ip": "203.0.113.21"}).status_code == 200
 
 
-def test_the_daily_count_keeps_no_address_and_forgets_earlier_days(monkeypatch):
-    monkeypatch.setenv("SERVICE_SIGNING_SECRET", SECRET)
-    stored: dict[str, dict] = {"2000-01-01|old": {"day": "2000-01-01", "n": 4}}
+def test_a_visitor_gets_five_searches_a_week(client, monkeypatch):
+    monkeypatch.setattr(answers, "search", lambda q, mode: {"confidence": "none", "skills": [], "projects": [], "people": []})
+    monkeypatch.setattr(config, "SEARCH_RATE_PER_WEEK", 5)
+    one = {"x-client-ip": "203.0.113.40", "x-device-id": "device-one"}
+    assert [call(client, "POST", "/search", {"q": "x"}, headers=one).status_code for _ in range(6)] == [200] * 5 + [429]
+    refused = call(client, "POST", "/search", {"q": "x"}, headers=one)
+    assert refused.json()["code"] == "weekly_limit" and "this week's 5 searches" in refused.json()["message"]
+    assert 0 < int(refused.headers["retry-after"]) <= 7 * 86_400 + 1
+    # Another device behind the same address has its own five.
+    assert call(client, "POST", "/search", {"q": "x"}, headers={**one, "x-device-id": "device-two"}).status_code == 200
 
-    def run(query, **p):
-        if query == graph.FORGET_SEARCH_COUNTS:
-            for key in [k for k, row in stored.items() if row["day"] != p["day"]]:
-                del stored[key]
-            return []
-        row = stored.setdefault(p["key"], {"day": p["day"], "n": 0})
-        row["n"] += 1
-        return [{"n": row["n"]}]
 
-    monkeypatch.setattr(graph, "run", run)
-    monkeypatch.setattr(api, "_counted_day", "")
-    assert [api.searches_today("198.51.100.7") for _ in range(3)] == [1, 2, 3]
-    assert api.searches_today("198.51.100.8") == 1
-    assert len(stored) == 2 and not any("198.51" in key for key in stored)  # yesterday's row is gone
+@pytest.mark.parametrize("device", ["", "a|b", "x" * 81])
+def test_a_search_without_a_device_id_is_refused_and_counts_nothing(client, monkeypatch, device):
+    monkeypatch.setattr(api, "count_search", lambda *_: pytest.fail("counted"))
+    r = call(client, "POST", "/search", {"q": "x"}, headers={"x-device-id": device})
+    assert r.status_code == 403 and r.json()["code"] == "device_required"
+
+
+UTC = datetime.timezone.utc
+
+
+def test_the_week_starts_again_on_monday_utc(client, monkeypatch):
+    monkeypatch.setattr(config, "SEARCH_RATE_PER_WEEK", 1)
+    sunday = datetime.datetime(2027, 1, 3, 23, 59, 59, tzinfo=UTC)  # the ISO week that began on 28 December 2026
+    count = lambda now: api.count_search("198.51.100.7", "device", now)
+    assert count(datetime.datetime(2026, 12, 28, tzinfo=UTC)) == (False, False)
+    assert count(sunday) == (False, True)  # New Year does not start a week
+    assert count(sunday + datetime.timedelta(seconds=1)) == (False, False)
+    assert api._next_monday(sunday) == datetime.datetime(2027, 1, 4, tzinfo=UTC)
+    assert api._next_monday(datetime.datetime(2027, 1, 4, tzinfo=UTC)) == datetime.datetime(2027, 1, 11, tzinfo=UTC)
+
+
+def test_counts_keep_no_address_or_device_and_go_when_their_day_or_week_ends(client, monkeypatch):
+    now = datetime.datetime.now(UTC)
+    week = now.strftime("%G-W%V")
+    stored = {"old day": {"day": "2000-01-01", "n": 4}, "old week": {"week": "2000-W01", "n": 4}, "this week": {"week": week, "n": 4}}
+    monkeypatch.setattr(graph, "run", fake_counts(stored))
+    api.count_search("198.51.100.7", "device-one", now)
+    assert "this week" in stored and not {"old day", "old week"} & set(stored)
+    assert len(stored) == 3 and not any("198.51" in key or "device" in key for key in stored)
 
 
 def test_reads_are_rate_limited_per_address(client, monkeypatch):
@@ -197,7 +244,7 @@ def test_a_database_that_cannot_be_reached_is_named_as_the_cause(client, monkeyp
     def down(*_, **__):
         raise ServiceUnavailable("Failed to DNS resolve address")
 
-    monkeypatch.setattr(api, "searches_today", down)  # the first thing a search asks the graph
+    monkeypatch.setattr(api, "count_search", down)  # the first thing a search asks the graph
     r = call(client, "POST", "/search", {"q": "x"})
     assert r.status_code == 503 and r.json()["code"] == "index_unreachable"
     monkeypatch.setattr(graph, "run", down)

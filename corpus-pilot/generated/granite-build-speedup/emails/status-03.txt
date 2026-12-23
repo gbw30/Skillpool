@@ -1,0 +1,17 @@
+From: Sunita Dang <sdang65@example.net>
+To: Mateo Ozturk <mozturk98@example.com>
+Date: 2025-11-11
+Subject: Granite Build Speedup: where we are
+
+Hi Mateo,
+
+A short update on Granite Build Speedup. I finished the load test plan yesterday, and Tamar Quispe is about halfway through the capacity forecast.
+
+The Python side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Sunita Dang
+site reliability engineer, Granite Build Speedup
+Larkfield

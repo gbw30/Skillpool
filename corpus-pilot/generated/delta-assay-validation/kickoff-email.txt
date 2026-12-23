@@ -1,0 +1,16 @@
+From: Lorenzo Zamora <lzamora39@example.com>
+To: delta-assay-validation@larkfield.example
+Date: 2023-06-17
+Subject: Delta Assay Validation kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Delta Assay Validation. This is who is on it.
+
+I am the method reviewer for Delta Assay Validation.
+Mei Kumar (Laboratory Technician) is our sample coordinator on Delta Assay Validation.
+L. Rao (Laboratory Technician) will be the bench lead for Delta Assay Validation.
+Phillips, Jamal (Machine Learning Engineer, jphillips49@example.net) will be the analytics engineer for Delta Assay Validation.
+
+Thanks,
+Lorenzo

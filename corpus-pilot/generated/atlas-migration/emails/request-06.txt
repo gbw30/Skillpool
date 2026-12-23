@@ -1,0 +1,15 @@
+From: Dmitri Dang <ddang93@example.com>
+To: Helena Dogan <hdogan20@example.org>
+Date: 2025-12-04
+Subject: Atlas Migration: a favor
+
+Hi Helena,
+
+Could you spare an hour for Atlas Migration this week? Ngozi Shah is putting together the rollback runbook and would value your view.
+
+No preparation needed. Ngozi Shah will bring a draft.
+
+Best,
+Dmitri Dang
+people lead, Atlas Migration
+Larkfield

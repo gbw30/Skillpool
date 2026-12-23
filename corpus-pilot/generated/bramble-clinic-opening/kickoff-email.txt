@@ -1,0 +1,17 @@
+From: Katarina Oconnor <koconnor10@example.org>
+To: bramble-clinic-opening@larkfield.example
+Date: 2025-03-19
+Subject: Bramble Clinic Opening kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Bramble Clinic Opening. This is who is on it.
+
+I am the safety lead for Bramble Clinic Opening.
+ztoure77@example.org (Senior Occupational Health Nurse) will be the clinical lead for Bramble Clinic Opening.
+Hiroshi Lee (Physiotherapist) will be the site contact for Bramble Clinic Opening.
+Joanna Contreras (Physiotherapist, joannac4@example.com) is our case coordinator on Bramble Clinic Opening.
+Felix Chen (Senior Accountant, felix.chen@example.org) joins Bramble Clinic Opening as analyst.
+
+Thanks,
+Katarina

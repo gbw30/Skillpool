@@ -1,0 +1,17 @@
+From: Salma Hansen <salma.hansen@example.com>
+To: otter-new-hire-program@larkfield.example
+Date: 2024-06-28
+Subject: Otter New Hire Program kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Otter New Hire Program. This is who is on it.
+
+I am the compensation analyst for Otter New Hire Program.
+Milan Ortiz (Recruiter) joins Otter New Hire Program as recruiter.
+Nielsen, Harriet (Recruiter, hnielsen86@example.net) will be the people lead for Otter New Hire Program.
+W. Watanabe (Instructional Designer) is our facilitator on Otter New Hire Program.
+Zoe Kato (Corporate Trainer) will be the program lead for Otter New Hire Program.
+
+Thanks,
+Salma

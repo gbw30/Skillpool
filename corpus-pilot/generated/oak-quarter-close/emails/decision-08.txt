@@ -1,0 +1,21 @@
+From: Edgar Dubois <edubois62@example.net>
+To: Darius Oduya <doduya25@example.com>
+Date: 2023-01-18
+Subject: Oak Quarter Close: what we decided
+
+Hello Darius,
+
+To confirm what we agreed about Oak Quarter Close today:
+
+- Felix Chen owns the vendor reconciliation until the end of the project.
+
+- I own the close checklist.
+
+- Nothing changes on the SQL side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Edgar Dubois
+budget owner, Oak Quarter Close
+Larkfield

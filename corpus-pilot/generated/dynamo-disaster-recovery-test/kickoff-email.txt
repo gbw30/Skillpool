@@ -1,0 +1,17 @@
+From: Aisha Chen <aisha.chen@example.com>
+To: dynamo-disaster-recovery-test@larkfield.example
+Date: 2023-01-20
+Subject: Dynamo Disaster Recovery Test kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Dynamo Disaster Recovery Test. This is who is on it.
+
+I am the backend engineer for Dynamo Disaster Recovery Test.
+J. Ozturk (Backend Engineer) will be the site reliability engineer for Dynamo Disaster Recovery Test.
+Priya Garcia (Platform Engineer) joins Dynamo Disaster Recovery Test as release manager.
+N. Shah (Senior Site Reliability Engineer) joins Dynamo Disaster Recovery Test as tech lead.
+Lena Rao (Contract Research Scientist, lena.rao@tessellate.example) from Tessellate Labs joins Dynamo Disaster Recovery Test as principal investigator.
+
+Thanks,
+Aisha

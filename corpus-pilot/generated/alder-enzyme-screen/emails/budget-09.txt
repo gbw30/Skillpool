@@ -1,0 +1,17 @@
+From: Martha Valdez <martha.valdez@example.net>
+To: Katarina Vasquez <kvasquez17@example.net>
+Date: 2024-03-04
+Subject: Alder Enzyme Screen: budget question
+
+Hi Katarina,
+
+The Alder Enzyme Screen budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the calibration run: twice the hours we planned.
+
+Benedikt Ivanov and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the control batch?
+
+Regards,
+Martha Valdez
+bench lead, Alder Enzyme Screen
+Larkfield

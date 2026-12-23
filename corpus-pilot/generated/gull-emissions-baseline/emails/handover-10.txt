@@ -1,0 +1,17 @@
+From: Hiroshi Yusupov <hiroshi.yusupov@example.org>
+To: Tariq Farouk <tfarouk54@example.com>
+Date: 2024-01-13
+Subject: Gull Emissions Baseline: handing over the grant application
+
+Hello Tariq,
+
+From Monday, Andre Dang takes over the grant application on Gull Emissions Baseline from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the emissions inventory.
+
+Please copy Andre Dang on anything new.
+
+Thanks,
+Hiroshi Yusupov
+reporting owner, Gull Emissions Baseline
+Larkfield

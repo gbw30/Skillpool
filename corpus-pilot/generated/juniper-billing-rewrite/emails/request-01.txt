@@ -1,0 +1,15 @@
+From: Salma Rosen <salmar7@example.org>
+To: Stefan Osei <stefano3@example.org>
+Date: 2023-12-02
+Subject: Juniper Billing Rewrite: a favor
+
+Hi Stefan,
+
+Could you spare an hour for Juniper Billing Rewrite this week? Anika Nkosi is putting together the rollback runbook and would value your view.
+
+No preparation needed. Anika Nkosi will bring a draft.
+
+Thanks,
+Salma Rosen
+site reliability engineer, Juniper Billing Rewrite
+Larkfield

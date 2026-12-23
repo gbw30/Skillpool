@@ -1,0 +1,17 @@
+From: Karim Oduya <karim.oduya@example.net>
+To: willow-churn-model@larkfield.example
+Date: 2023-04-20
+Subject: Willow Churn Model kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Willow Churn Model. This is who is on it.
+
+I am the model owner for Willow Churn Model.
+Aguilar, Liam (Data Analyst) joins Willow Churn Model as data analyst.
+Anika Nielsen (Data Engineer) is our analytics engineer on Willow Churn Model.
+Darius Martins (Platform Engineer) joins Willow Churn Model as release manager.
+Gustavo Kato (Platform Engineer) will be the tech lead for Willow Churn Model.
+
+Thanks,
+Karim

@@ -1,0 +1,17 @@
+From: Gabriela Horvat <gabrielah3@example.net>
+To: Gustavo Marino <gmarino59@example.com>
+Date: 2023-01-27
+Subject: Delta Churn Model: handing over the metric definitions
+
+Hello Gustavo,
+
+From Monday, Tamar Molina takes over the metric definitions on Delta Churn Model from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the dashboard review.
+
+Please copy Tamar Molina on anything new.
+
+Regards,
+Gabriela Horvat
+data analyst, Delta Churn Model
+Larkfield

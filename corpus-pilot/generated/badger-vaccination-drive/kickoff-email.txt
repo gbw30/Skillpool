@@ -1,0 +1,15 @@
+From: Mariam Rivera <mariam.rivera@example.org>
+To: badger-vaccination-drive@larkfield.example
+Date: 2024-01-08
+Subject: Badger Vaccination Drive kickoff: who is doing what
+
+Hi all,
+
+Badger Vaccination Drive starts this month, so here is the team.
+
+I am the clinical lead for Badger Vaccination Drive.
+A. Navarro (Industrial Hygienist) will be the site contact for Badger Vaccination Drive.
+Zoe Toure (Senior Occupational Health Nurse, ztoure77@example.org) is our safety lead on Badger Vaccination Drive.
+
+Thanks,
+Mariam

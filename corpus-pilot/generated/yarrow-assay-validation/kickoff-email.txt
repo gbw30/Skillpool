@@ -1,0 +1,18 @@
+From: Ibrahim Flores <ibrahim.flores@example.net>
+To: yarrow-assay-validation@larkfield.example
+Date: 2023-03-15
+Subject: Yarrow Assay Validation kickoff: who is doing what
+
+Hi all,
+
+Yarrow Assay Validation starts this month, so here is the team.
+
+I am the method reviewer for Yarrow Assay Validation.
+goran.diaz@example.net (Laboratory Technician) is our principal investigator on Yarrow Assay Validation.
+Martha Valdez (Microbiologist) joins Yarrow Assay Validation as bench lead.
+Yara Mendoza (Laboratory Technician) joins Yarrow Assay Validation as sample coordinator.
+G. Dubois (Facilities Manager) is our trades coordinator on Yarrow Assay Validation.
+Maria Bose (Site Supervisor) joins Yarrow Assay Validation as permit contact.
+
+Thanks,
+Ibrahim

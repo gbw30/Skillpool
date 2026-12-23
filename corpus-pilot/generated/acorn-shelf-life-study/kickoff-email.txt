@@ -1,0 +1,15 @@
+From: Gustavo Edwards <gustavo.edwards@example.com>
+To: acorn-shelf-life-study@larkfield.example
+Date: 2023-01-01
+Subject: Acorn Shelf Life Study kickoff: who is doing what
+
+Hi all,
+
+Acorn Shelf Life Study starts this month, so here is the team.
+
+I am the method reviewer for Acorn Shelf Life Study.
+Toure, Alejandro (Senior Research Scientist) will be the bench lead for Acorn Shelf Life Study.
+Lorenzo Iyer (Senior Analytical Chemist, lorenzoi4@example.com) is our sample coordinator on Acorn Shelf Life Study.
+
+Thanks,
+Gustavo

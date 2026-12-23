@@ -1,0 +1,19 @@
+From: Imani Chen <imanic6@example.net>
+To: kelp-reseller-launch@larkfield.example
+Date: 2024-03-22
+Subject: Kelp Reseller Launch kickoff: who is doing what
+
+Hi all,
+
+Kelp Reseller Launch starts this month, so here is the team.
+
+I am the operations analyst for Kelp Reseller Launch.
+Camille Fernandez (Account Executive, camille.fernandez@example.org) joins Kelp Reseller Launch as deal lead.
+Yusra Torres (Partnerships Manager) will be the sales engineer for Kelp Reseller Launch.
+Yusra starts on Kelp Reseller Launch in 2024-03.
+Diaz, Anika (Account Executive) will be the partner manager for Kelp Reseller Launch.
+Sana Yang (Senior Process Engineer) joins Kelp Reseller Launch as quality lead.
+Otto Mahlangu (Process Engineer, ottom6@example.net) will be the maintenance lead for Kelp Reseller Launch.
+
+Thanks,
+Imani

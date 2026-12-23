@@ -1,0 +1,19 @@
+From: Kofi Cohen <kcohen93@example.com>
+To: Jonas Larsen <jonas.larsen@example.com>
+Date: 2025-09-27
+Subject: Coral Beta Program: comments on the findings deck
+
+Hi Jonas,
+
+I read the findings deck for Coral Beta Program. We are close. Two things before it goes out:
+
+1. The Accessibility section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. B. Olsen should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Best,
+Kofi Cohen
+product analyst, Coral Beta Program
+Larkfield

@@ -1,0 +1,17 @@
+From: Dalia Ziegler <dalia.ziegler@example.org>
+To: Deepa Silva <deepa.silva@example.net>
+Date: 2025-05-27
+Subject: Osprey Hiring Sprint: handing over the survey results
+
+Hello Deepa,
+
+From Monday, Anika Mahlangu takes over the survey results on Osprey Hiring Sprint from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the offer template.
+
+Please copy Anika Mahlangu on anything new.
+
+Best,
+Dalia Ziegler
+program owner, Osprey Hiring Sprint
+Larkfield

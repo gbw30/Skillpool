@@ -1,0 +1,21 @@
+From: Emeka Schneider <emeka.schneider@example.org>
+To: Miguel Greco <miguel.greco@example.com>
+Date: 2023-06-28
+Subject: Quartz Press Retrofit: what we decided
+
+Hello Miguel,
+
+To confirm what we agreed about Quartz Press Retrofit today:
+
+- Georgia Cabrera owns the tooling order until the end of the project.
+
+- I own the changeover checklist.
+
+- Nothing changes on the AutoCAD side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Emeka Schneider
+line lead, Quartz Press Retrofit
+Larkfield

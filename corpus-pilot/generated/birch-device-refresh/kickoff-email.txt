@@ -1,0 +1,17 @@
+From: Benedikt Suzuki <benedikts3@example.org>
+To: birch-device-refresh@larkfield.example
+Date: 2023-05-13
+Subject: Birch Device Refresh kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Birch Device Refresh. This is who is on it.
+
+I am the IT lead for Birch Device Refresh.
+eolsen41@example.org (Senior Security Analyst) is our security reviewer on Birch Device Refresh.
+M. Yusupov (Senior Security Analyst) will be the security lead for Birch Device Refresh.
+Marco Keller (Systems Administrator) is our compliance contact on Birch Device Refresh.
+Z. Baker (Senior Public Relations Manager) is our community contact on Birch Device Refresh.
+
+Thanks,
+Benedikt

@@ -1,0 +1,17 @@
+From: Darius Martins <dariusm4@example.org>
+To: Anika Nielsen <anika.nielsen@example.org>
+Date: 2023-06-03
+Subject: Willow Churn Model: stuck on the dashboard review
+
+Hi Anika,
+
+I am blocked on the dashboard review for Willow Churn Model. I need a decision from you before Thursday, or we lose the week.
+
+Liam Aguilar has the background if you want a second opinion.
+
+The choice is between waiting for the full numbers and going ahead with what we have. I would go ahead.
+
+Regards,
+Darius Martins
+release manager, Willow Churn Model
+Larkfield

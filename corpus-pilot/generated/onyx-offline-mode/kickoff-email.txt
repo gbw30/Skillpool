@@ -1,0 +1,18 @@
+From: Linh Baker <lbaker59@example.org>
+To: onyx-offline-mode@larkfield.example
+Date: 2023-06-21
+Subject: Onyx Offline Mode kickoff: who is doing what
+
+Hi all,
+
+Onyx Offline Mode starts this month, so here is the team.
+
+I am the QA lead for Onyx Offline Mode.
+V. Dogan (Full Stack Developer, victord6@example.com) joins Onyx Offline Mode as mobile engineer.
+Paolo Park (Senior Web Developer) is our frontend lead on Onyx Offline Mode.
+Paolo starts on Onyx Offline Mode in 2023-06.
+H. Flores (Frontend Engineer) is our web engineer on Onyx Offline Mode.
+Aisha Oduya (Senior Accountant) is our budget owner on Onyx Offline Mode.
+
+Thanks,
+Linh

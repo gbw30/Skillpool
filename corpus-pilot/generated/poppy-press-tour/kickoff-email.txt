@@ -1,0 +1,15 @@
+From: Benedikt Zamora <benediktz2@example.com>
+To: poppy-press-tour@larkfield.example
+Date: 2023-05-22
+Subject: Poppy Press Tour kickoff: who is doing what
+
+Hi all,
+
+Poppy Press Tour starts this month, so here is the team.
+
+I am the editor for Poppy Press Tour.
+Ngozi Vega (Video Producer, ngoziv3@example.net) will be the press lead for Poppy Press Tour.
+Grace Aguilar (Senior Journalist) is our producer on Poppy Press Tour.
+
+Thanks,
+Benedikt

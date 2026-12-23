@@ -1,0 +1,17 @@
+From: Rosa Aguilar <rosaa1@example.org>
+To: Bianca Haddad <biancah6@example.org>
+Date: 2025-11-26
+Subject: Cypress Signup Research: budget question
+
+Hi Bianca,
+
+The Cypress Signup Research budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the prototype review: twice the hours we planned.
+
+Lorenzo Bergman and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the roadmap update?
+
+Regards,
+Rosa Aguilar
+design lead, Cypress Signup Research
+Larkfield

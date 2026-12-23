@@ -1,0 +1,17 @@
+From: Layla Singh <lsingh20@example.net>
+To: Astrid Ferrari <aferrari28@example.org>
+Date: 2025-11-04
+Subject: Vertex Reporting Pipeline: where we are
+
+Hi Astrid,
+
+A short update on Vertex Reporting Pipeline. I finished the data quality checks yesterday, and Daniel Lopez is about halfway through the model evaluation.
+
+The Excel side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Regards,
+Layla Singh
+analytics engineer, Vertex Reporting Pipeline
+Larkfield

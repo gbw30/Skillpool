@@ -1,0 +1,21 @@
+From: Mira Ahmadi <miraa5@example.com>
+To: Dmitri Jimenez <djimenez52@example.org>
+Date: 2025-11-21
+Subject: Amber Zero Trust Rollout: what we decided
+
+Hello Dmitri,
+
+To confirm what we agreed about Amber Zero Trust Rollout today:
+
+- Arjun Ziegler owns the patch schedule until the end of the project.
+
+- I own the incident drill.
+
+- Nothing changes on the Penetration Testing side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Mira Ahmadi
+facilitator, Amber Zero Trust Rollout
+Larkfield

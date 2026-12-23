@@ -1,0 +1,19 @@
+From: Magnus Zamora <magnus.zamora@example.org>
+To: Sofia Gupta <sofiag4@example.com>
+Date: 2024-10-28
+Subject: Bramble Zero Trust Rollout: comments on the incident drill
+
+Hi Sofia,
+
+I read the incident drill for Bramble Zero Trust Rollout. We are close. Two things before it goes out:
+
+1. The Okta section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Anika Gupta should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Magnus Zamora
+security reviewer, Bramble Zero Trust Rollout
+Larkfield

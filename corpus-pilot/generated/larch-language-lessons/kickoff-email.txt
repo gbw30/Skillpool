@@ -1,0 +1,17 @@
+From: Esther Campbell <ecampbell75@example.org>
+To: larch-language-lessons@larkfield.example
+Date: 2025-01-02
+Subject: Larch Language Lessons kickoff: who is doing what
+
+Hi all,
+
+Larch Language Lessons starts this month, so here is the team.
+
+I am the assessment lead for Larch Language Lessons.
+P. Andersson (Instructional Designer) is our facilitator on Larch Language Lessons.
+Wojcik, Miguel (Corporate Trainer, miguel.wojcik@example.com) will be the course author for Larch Language Lessons.
+Marco Ozturk (Corporate Trainer) joins Larch Language Lessons as program lead.
+Katarina Fernandez (UX Designer, kfernandez20@example.com) joins Larch Language Lessons as researcher.
+
+Thanks,
+Esther

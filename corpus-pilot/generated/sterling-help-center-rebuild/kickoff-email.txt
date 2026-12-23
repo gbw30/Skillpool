@@ -1,0 +1,16 @@
+From: Lucia Lee <llee40@example.com>
+To: sterling-help-center-rebuild@larkfield.example
+Date: 2025-06-24
+Subject: Sterling Help Center Rebuild kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Sterling Help Center Rebuild. This is who is on it.
+
+I am the support lead for Sterling Help Center Rebuild.
+ipetrov69@example.net (Support Engineer) joins Sterling Help Center Rebuild as documentation owner.
+Keller, Akira (Support Engineer) is our escalation owner on Sterling Help Center Rebuild.
+Nasser Nielsen (Backend Engineer, nasser.nielsen@example.net) is our site reliability engineer on Sterling Help Center Rebuild.
+
+Thanks,
+Lucia

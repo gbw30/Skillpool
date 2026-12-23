@@ -1,0 +1,16 @@
+From: Darius Oduya <doduya25@example.com>
+To: opal-budget-planning@larkfield.example
+Date: 2025-01-17
+Subject: Opal Budget Planning kickoff: who is doing what
+
+Hi all,
+
+Opal Budget Planning starts this month, so here is the team.
+
+I am the budget owner for Opal Budget Planning.
+Ito, Jin (Senior Accountant, jin.ito@example.org) joins Opal Budget Planning as controller.
+S. Yang (Senior Financial Analyst) will be the finance lead for Opal Budget Planning.
+Abena Okafor (Senior Planning Manager, abenao3@example.net) will be the analyst for Opal Budget Planning.
+
+Thanks,
+Darius

@@ -1,0 +1,19 @@
+From: Gareth Ibarra <gibarra20@example.net>
+To: Diego Novak <diego.novak@example.org>
+Date: 2025-01-26
+Subject: Summit Mobile Relaunch: comments on the accessibility pass
+
+Hi Diego,
+
+I read the accessibility pass for Summit Mobile Relaunch. We are close. Two things before it goes out:
+
+1. The Swift section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Lena Lopez should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Gareth Ibarra
+finance lead, Summit Mobile Relaunch
+Larkfield

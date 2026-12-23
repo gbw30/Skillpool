@@ -1,0 +1,16 @@
+From: Nadia Contreras <nadia.contreras@example.org>
+To: spruce-weekend-coverage@larkfield.example
+Date: 2023-03-09
+Subject: Spruce Weekend Coverage kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Spruce Weekend Coverage. This is who is on it.
+
+I am the documentation owner for Spruce Weekend Coverage.
+K. Ramos (Customer Success Manager) is our escalation owner on Spruce Weekend Coverage.
+Pablo Silva (Technical Writer) will be the support lead for Spruce Weekend Coverage.
+Greta Kim (Senior Instructional Designer, gretak1@example.com) is our assessment lead on Spruce Weekend Coverage.
+
+Thanks,
+Nadia

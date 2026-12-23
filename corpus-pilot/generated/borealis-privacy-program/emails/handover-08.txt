@@ -1,0 +1,17 @@
+From: Lars Tran <lars.tran@example.com>
+To: Imani Ibarra <imani.ibarra@example.net>
+Date: 2025-11-17
+Subject: Borealis Privacy Program: handing over the signature tracker
+
+Hello Imani,
+
+From Monday, G. Mbeki takes over the signature tracker on Borealis Privacy Program from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the risk memo.
+
+Please copy G. Mbeki on anything new.
+
+Best,
+Lars Tran
+data analyst, Borealis Privacy Program
+Larkfield

@@ -1,0 +1,16 @@
+From: Wei Takahashi <wei.takahashi@example.net>
+To: arbor-phishing-drill@larkfield.example
+Date: 2024-06-18
+Subject: Arbor Phishing Drill kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Arbor Phishing Drill. This is who is on it.
+
+I am the security lead for Arbor Phishing Drill.
+H. Takahashi (Security Analyst) joins Arbor Phishing Drill as security reviewer.
+Gupta, Sofia (Security Engineer) joins Arbor Phishing Drill as compliance contact.
+Paolo Zamora (Customer Success Manager, paoloz4@example.org) will be the escalation owner for Arbor Phishing Drill.
+
+Thanks,
+Wei

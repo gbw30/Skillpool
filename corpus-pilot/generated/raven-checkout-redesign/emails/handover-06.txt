@@ -1,0 +1,17 @@
+From: Layla Tran <laylat2@example.org>
+To: Theo Okonkwo <tokonkwo26@example.net>
+Date: 2025-11-19
+Subject: Raven Checkout Redesign: handing over the performance budget
+
+Hello Theo,
+
+From Monday, Agnes Rosen takes over the performance budget on Raven Checkout Redesign from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the accessibility pass.
+
+Please copy Agnes Rosen on anything new.
+
+Thanks,
+Layla Tran
+frontend lead, Raven Checkout Redesign
+Larkfield

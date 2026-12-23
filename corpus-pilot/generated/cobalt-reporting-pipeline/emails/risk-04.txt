@@ -1,0 +1,17 @@
+From: Lars Tran <lars.tran@example.com>
+To: Marcus Pereira <marcusp3@example.com>
+Date: 2024-10-03
+Subject: Cobalt Reporting Pipeline: one risk to watch
+
+Hi Marcus,
+
+One thing on Cobalt Reporting Pipeline worries me. We depend on the model evaluation, and only S. Larsen knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Best,
+Lars Tran
+model owner, Cobalt Reporting Pipeline
+Larkfield

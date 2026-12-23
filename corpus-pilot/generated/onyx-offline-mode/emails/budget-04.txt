@@ -1,0 +1,17 @@
+From: Linh Baker <lbaker59@example.org>
+To: Hassan Flores <hassan.flores@example.org>
+Date: 2023-11-16
+Subject: Onyx Offline Mode: budget question
+
+Hi Hassan,
+
+The Onyx Offline Mode budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the accessibility pass: twice the hours we planned.
+
+Paolo Park and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the app store submission?
+
+Best,
+Linh Baker
+QA lead, Onyx Offline Mode
+Larkfield

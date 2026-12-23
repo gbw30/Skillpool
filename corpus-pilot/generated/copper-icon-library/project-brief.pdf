@@ -1,0 +1,63 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (skillpool)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 <<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+>>
+>>
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Contents 5 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 680
+>>
+stream
+BT /F1 10 Tf 12 TL 54 728 Td (Copper Icon Library: project brief) Tj T* T* (Copper Icon Library is a Product and Design project at Larkfield. It ran from 2025-03 to) Tj T* (2025-07.) Tj T* (Copper Icon Library relies on Jira, Accessibility, SQL, Prototyping and Figma.) Tj T* (Copper Icon Library uses Jira for handoffs between teams.) Tj T* (Copper Icon Library uses Accessibility for the final deliverables.) Tj T* (Copper Icon Library uses SQL for the main workflow.) Tj T* (Copper Icon Library uses Prototyping for handoffs between teams.) Tj T* (Copper Icon Library uses Figma for the main workflow.) Tj T* (The team is listed in the kickoff email for this project.) Tj T* ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000166 00000 n 
+0000000374 00000 n 
+trailer
+<<
+/Size 6
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+1105
+%%EOF

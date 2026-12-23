@@ -1,0 +1,18 @@
+Leila Cohen
+leilac7@example.org
+
+I'm an IT Administrator based in Pune.
+
+Where I've worked
+
+I joined Ironbark Systems in 2022 as an IT Administrator. I automated account cleanup and removed hundreds of stale logins, drawing on Incident Response. I worked with three other departments on a company-wide deadline and hit it. I closed out an external audit with no major findings.
+
+I joined Pinebridge Health in 2020 as an IT Administrator and stayed until 2022. I handled a key vendor relationship and renegotiated the contract. I led the response to a phishing incident and wrote the playbook that followed.
+
+What I'm good at
+
+I'd call myself an expert in Incident Response. I'm advanced in Okta and Python. I'm at an intermediate level in Active Directory and Content Strategy. I'm a beginner in Linux and Vulnerability Management.
+
+Education
+
+I studied Information Security at University of Westmarch (BSc, 2017).

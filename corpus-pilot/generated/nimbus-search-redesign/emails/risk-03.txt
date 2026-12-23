@@ -1,0 +1,17 @@
+From: Lena Lambert <lena.lambert@example.com>
+To: Hana Alvarez <hanaa1@example.com>
+Date: 2023-11-02
+Subject: Nimbus Search Redesign: one risk to watch
+
+Hi Hana,
+
+One thing on Nimbus Search Redesign worries me. We depend on the app store submission, and only C. Murphy knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Regards,
+Lena Lambert
+web engineer, Nimbus Search Redesign
+Larkfield

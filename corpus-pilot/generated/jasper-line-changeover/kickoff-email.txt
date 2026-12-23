@@ -1,0 +1,15 @@
+From: Salma Larsen <slarsen99@example.org>
+To: jasper-line-changeover@larkfield.example
+Date: 2025-01-12
+Subject: Jasper Line Changeover kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Jasper Line Changeover. This is who is on it.
+
+I am the quality lead for Jasper Line Changeover.
+Kofi Kumar (Process Engineer) joins Jasper Line Changeover as line lead.
+H. Sharma (Process Engineer) joins Jasper Line Changeover as process owner.
+
+Thanks,
+Salma Larsen

@@ -1,0 +1,17 @@
+From: Rosa Aguilar <rosaa1@example.org>
+To: Lorenzo Bergman <lbergman48@example.com>
+Date: 2025-07-14
+Subject: Cypress Signup Research: handing over the findings deck
+
+Hello Lorenzo,
+
+From Monday, Bianca Haddad takes over the findings deck on Cypress Signup Research from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the prototype review.
+
+Please copy Bianca Haddad on anything new.
+
+Best,
+Rosa Aguilar
+design lead, Cypress Signup Research
+Larkfield

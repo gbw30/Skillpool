@@ -1,0 +1,16 @@
+From: Ayumi Guerrero <ayumig3@example.net>
+To: acorn-access-review@larkfield.example
+Date: 2024-01-01
+Subject: Acorn Access Review kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Acorn Access Review. This is who is on it.
+
+I am the security reviewer for Acorn Access Review.
+Amari, Jin (IT Administrator, jamari75@example.com) joins Acorn Access Review as IT lead.
+Eleni Cisneros (Systems Administrator) joins Acorn Access Review as compliance contact.
+A. Oconnor (Senior Security Engineer) joins Acorn Access Review as security lead.
+
+Thanks,
+Ayumi

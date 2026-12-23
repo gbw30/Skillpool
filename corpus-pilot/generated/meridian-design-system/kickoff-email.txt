@@ -1,0 +1,15 @@
+From: Tomas Ortiz <tortiz74@example.org>
+To: meridian-design-system@larkfield.example
+Date: 2025-02-05
+Subject: Meridian Design System kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Meridian Design System. This is who is on it.
+
+I am the web engineer for Meridian Design System.
+Nikhil Stewart (Full Stack Developer) is our QA lead on Meridian Design System.
+Agnes Wojcik (Frontend Engineer, agnes.wojcik@example.com) will be the frontend lead for Meridian Design System.
+
+Thanks,
+Tomas

@@ -97,7 +97,7 @@ Priority: P0 = needed for the demo to be honest, P1 = planned, P2 = later.
 | ID | Requirement | Pri |
 |---|---|---|
 | R18 | Uploads on a public deployment require an access code and can be switched off entirely. | P0 |
-| R19 | Search on a public deployment is rate limited, with a daily cap on model spend. | P0 |
+| R19 | Search on a public deployment is rate limited, with a cap on model spend per day and in total. | P0 |
 | R22 | The whole site asks for one access code. Without it no page and no API route answers, and a deployment with no code configured lets nobody in. | P0 |
 | R20 | Document text is never treated as instructions and model output is never rendered as HTML. | P0 |
 | R21 | A stats view shows counts of documents, chunks, people, skills, projects, and unconfirmed mentions. | P1 |

@@ -1,0 +1,7 @@
+#zephyr-survey-analysis channel, exported 2023-08-08
+
+[09:02] Kai Baker: does anyone have the latest copy of the model evaluation?
+[09:06] Joanna Nielsen: thanks. the dbt piece for Zephyr Survey Analysis is nearly there.
+[09:10] Kai Baker: Joanna, can you look at the data quality checks after that?
+[09:14] Joanna Nielsen: yes, will do.
+[09:18] Deepa Georgiou: reminder that the Zephyr Survey Analysis review is on Thursday. Kai is presenting.

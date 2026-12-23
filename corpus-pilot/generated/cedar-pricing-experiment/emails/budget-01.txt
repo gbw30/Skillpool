@@ -1,0 +1,17 @@
+From: Emeka Ueda <emekau3@example.org>
+To: Otto Obi <oobi26@example.com>
+Date: 2025-05-27
+Subject: Cedar Pricing Experiment: budget question
+
+Hi Otto,
+
+The Cedar Pricing Experiment budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the roadmap update: twice the hours we planned.
+
+Georgia Silva and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the experiment plan?
+
+Best,
+Emeka Ueda
+product lead, Cedar Pricing Experiment
+Larkfield

@@ -1,0 +1,17 @@
+From: Dmitri Dang <ddang93@example.com>
+To: Noah Lindberg <noah.lindberg@example.net>
+Date: 2025-05-21
+Subject: Atlas Migration: where we are
+
+Hi Noah,
+
+A short update on Atlas Migration. I finished the on-call handover yesterday, and Diego Adeyemi is about halfway through the cutover checklist.
+
+The Docker side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Dmitri Dang
+people lead, Atlas Migration
+Larkfield

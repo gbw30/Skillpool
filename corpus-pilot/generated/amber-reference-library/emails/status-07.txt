@@ -1,0 +1,17 @@
+From: Andre Lee <andrel2@example.org>
+To: Alice Rivera <alicer4@example.net>
+Date: 2025-08-11
+Subject: Amber Reference Library: where we are
+
+Hi Alice,
+
+A short update on Amber Reference Library. I finished the sample log yesterday, and Lena Rao is about halfway through the stability report.
+
+The Scientific Writing side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Regards,
+Andre Lee
+bench lead, Amber Reference Library
+Larkfield

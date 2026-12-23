@@ -1,0 +1,17 @@
+From: Tariq Nguyen <tariq.nguyen@example.org>
+To: Dalia Murphy <dalia.murphy@example.net>
+Date: 2023-04-11
+Subject: Ion Observability Rollout: budget question
+
+Hi Dalia,
+
+The Ion Observability Rollout budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the capacity forecast: twice the hours we planned.
+
+Liam Reyes and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the cutover checklist?
+
+Best,
+Tariq Nguyen
+release manager, Ion Observability Rollout
+Larkfield

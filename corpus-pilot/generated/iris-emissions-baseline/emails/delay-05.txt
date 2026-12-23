@@ -1,0 +1,15 @@
+From: Salma Rosen <salmar7@example.org>
+To: Adrian Sharma <adrian.sharma@example.com>
+Date: 2024-07-18
+Subject: Iris Emissions Baseline: new date for the site survey
+
+Hi Adrian,
+
+We will be four days late with the site survey for Iris Emissions Baseline. The supplier sent the wrong file and we only noticed today.
+
+D. Kumar is on the phone with them now. Nothing else moves, the meter readings included.
+
+Best,
+Salma Rosen
+site reliability engineer, Iris Emissions Baseline
+Larkfield

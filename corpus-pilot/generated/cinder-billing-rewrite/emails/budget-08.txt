@@ -1,0 +1,17 @@
+From: Aisha Ivanov <aivanov44@example.org>
+To: Olga Weber <olgaw3@example.net>
+Date: 2025-01-10
+Subject: Cinder Billing Rewrite: budget question
+
+Hi Olga,
+
+The Cinder Billing Rewrite budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the load test plan: twice the hours we planned.
+
+Nina Osei and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the rollback runbook?
+
+Regards,
+Aisha Ivanov
+sample coordinator, Cinder Billing Rewrite
+Larkfield

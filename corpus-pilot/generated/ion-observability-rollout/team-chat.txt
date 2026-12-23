@@ -1,0 +1,7 @@
+#ion-observability-rollout channel, exported 2023-09-21
+
+[09:02] Liam Reyes: morning. the rollback runbook is done on my side.
+[09:04] Ahmed Mahlangu: thanks. the Python piece for Ion Observability Rollout is nearly there.
+[09:06] Liam Reyes: Ahmed, can you look at the on-call handover after that?
+[09:08] Ahmed Mahlangu: yes, will do.
+[09:10] Dalia Murphy: reminder that the Ion Observability Rollout review is on Thursday. Liam is presenting.

@@ -1,0 +1,15 @@
+From: Cyrus Sorensen <cyrus.sorensen@example.com>
+To: Nikhil Goldberg <nikhilg1@example.com>
+Date: 2023-11-02
+Subject: Alder Device Refresh: moving the review
+
+Hi Nikhil,
+
+Can we move the Alder Device Refresh review to the afternoon? J. Shah is travelling in the morning and should be there.
+
+I would like twenty minutes on the patch schedule and the rest on the vendor review.
+
+Regards,
+Cyrus Sorensen
+security lead, Alder Device Refresh
+Larkfield

@@ -1,0 +1,15 @@
+From: Astrid Ferrari <aferrari28@example.org>
+To: vertex-reporting-pipeline@larkfield.example
+Date: 2025-02-02
+Subject: Vertex Reporting Pipeline kickoff: who is doing what
+
+Hi all,
+
+Vertex Reporting Pipeline starts this month, so here is the team.
+
+I am the data analyst for Vertex Reporting Pipeline.
+Daniel Lopez (Analytics Engineer, daniell3@example.com) is our data lead on Vertex Reporting Pipeline.
+L. Singh (Senior Data Engineer, lsingh20@example.net) joins Vertex Reporting Pipeline as analytics engineer.
+
+Thanks,
+Astrid

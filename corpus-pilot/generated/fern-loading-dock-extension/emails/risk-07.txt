@@ -1,0 +1,17 @@
+From: Mateo Khan <mateo.khan@example.net>
+To: Darius Ueda <darius.ueda@example.com>
+Date: 2025-09-10
+Subject: Fern Loading Dock Extension: one risk to watch
+
+Hi Darius,
+
+One thing on Fern Loading Dock Extension worries me. We depend on the permit package, and only Carlos Kumar knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Thanks,
+Mateo Khan
+site lead, Fern Loading Dock Extension
+Larkfield

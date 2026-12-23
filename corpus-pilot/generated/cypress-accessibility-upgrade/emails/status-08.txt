@@ -1,0 +1,17 @@
+From: Diego Adeyemi <diegoa3@example.net>
+To: Mira Hernandez <mirah3@example.net>
+Date: 2023-05-19
+Subject: Cypress Accessibility Upgrade: where we are
+
+Hi Mira,
+
+A short update on Cypress Accessibility Upgrade. I finished the floor plan yesterday, and Ravi Morales is about halfway through the permit package.
+
+The Cost Estimating side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Regards,
+Diego Adeyemi
+tech lead, Cypress Accessibility Upgrade
+Larkfield

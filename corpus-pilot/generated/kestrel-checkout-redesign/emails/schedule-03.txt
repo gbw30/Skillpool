@@ -1,0 +1,15 @@
+From: Sunita Mazur <sunita.mazur@example.net>
+To: Lucia Amari <lamari31@example.org>
+Date: 2025-07-25
+Subject: Kestrel Checkout Redesign: moving the review
+
+Hi Lucia,
+
+Can we move the Kestrel Checkout Redesign review to the afternoon? Uma Costa is travelling in the morning and should be there.
+
+I would like twenty minutes on the release checklist and the rest on the component audit.
+
+Regards,
+Sunita Mazur
+data analyst, Kestrel Checkout Redesign
+Larkfield

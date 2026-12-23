@@ -10,7 +10,7 @@ import { ASKED_KEY, openSource, type Evidence, type PersonResult, type SearchRes
 const EXAMPLES = [
   "Who has hands-on experience with Kafka?",
   "Who is an expert in Redis and also knows Python?",
-  "I need a senior Android developer who has shipped to production.",
+  "Who could lead a warehouse relocation?",
 ];
 
 type Phase = "idle" | "searching" | "writing" | "done" | "error";

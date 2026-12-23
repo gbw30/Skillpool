@@ -1,0 +1,7 @@
+#aspen-backup-audit channel, exported 2025-12-02
+
+[09:02] Anders Ito: quick update: I finished the laptop inventory yesterday.
+[09:05] Kenji Bianchi: thanks. the Vulnerability Management piece for Aspen Backup Audit is nearly there.
+[09:08] Anders Ito: Kenji, can you look at the laptop inventory after that?
+[09:11] Kenji Bianchi: can it wait until tomorrow? I am out this afternoon.
+[09:14] Fatima Larsen: reminder that the Aspen Backup Audit review is on Thursday. Anders is presenting.

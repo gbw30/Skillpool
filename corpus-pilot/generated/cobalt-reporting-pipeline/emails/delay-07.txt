@@ -1,0 +1,15 @@
+From: Wei Nielsen <wei.nielsen@example.net>
+To: Salma Larsen <slarsen99@example.org>
+Date: 2024-08-02
+Subject: Cobalt Reporting Pipeline: new date for the dashboard review
+
+Hi Salma,
+
+We will be four days late with the dashboard review for Cobalt Reporting Pipeline. The supplier sent the wrong file and we only noticed today.
+
+Sofia Morales is on the phone with them now. Nothing else moves, the data quality checks included.
+
+Regards,
+Wei Nielsen
+data analyst, Cobalt Reporting Pipeline
+Larkfield

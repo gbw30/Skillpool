@@ -1,0 +1,16 @@
+From: Carlos Santos <carlos.santos@example.org>
+To: magnolia-quarter-close@larkfield.example
+Date: 2023-05-03
+Subject: Magnolia Quarter Close kickoff: who is doing what
+
+Hi all,
+
+Magnolia Quarter Close starts this month, so here is the team.
+
+I am the analyst for Magnolia Quarter Close.
+G. Carvalho (Senior Accountant, gcarvalho29@example.com) will be the controller for Magnolia Quarter Close.
+Ruth Dang (Controller, ruth.dang@example.org) is our budget owner on Magnolia Quarter Close.
+L. Reyes (Backend Engineer) joins Magnolia Quarter Close as tech lead.
+
+Thanks,
+Carlos

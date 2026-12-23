@@ -1,0 +1,18 @@
+From: Maria Das <mdas83@example.com>
+To: elm-brand-refresh@larkfield.example
+Date: 2023-04-06
+Subject: Elm Brand Refresh kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Elm Brand Refresh. This is who is on it.
+
+I am the marketing analyst for Elm Brand Refresh.
+Victor Gomez (Senior Marketing Analyst, victorg4@example.com) is our designer on Elm Brand Refresh.
+Ueda, Hana (Brand Designer) is our content owner on Elm Brand Refresh.
+O. Torres (Growth Marketer, oscar.torres@example.net) is our campaign lead on Elm Brand Refresh.
+Malik Cohen (Recruiter, malikc6@example.org) will be the program owner for Elm Brand Refresh.
+Milan Ortiz (Recruiter, milan.ortiz@example.net) will be the compensation analyst for Elm Brand Refresh.
+
+Thanks,
+Maria

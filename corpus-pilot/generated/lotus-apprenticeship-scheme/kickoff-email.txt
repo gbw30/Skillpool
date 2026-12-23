@@ -1,0 +1,18 @@
+From: Grace Tanaka <gtanaka48@example.com>
+To: lotus-apprenticeship-scheme@larkfield.example
+Date: 2024-02-17
+Subject: Lotus Apprenticeship Scheme kickoff: who is doing what
+
+Hi all,
+
+Lotus Apprenticeship Scheme starts this month, so here is the team.
+
+I am the facilitator for Lotus Apprenticeship Scheme.
+Erin Ibarra (Curriculum Developer) will be the course author for Lotus Apprenticeship Scheme.
+Tamar Delgado (Senior Corporate Trainer, tdelgado75@example.com) joins Lotus Apprenticeship Scheme as assessment lead.
+Simone Osei (Corporate Trainer, simoneo9@example.com) is our program lead on Lotus Apprenticeship Scheme.
+Nina Osei (Senior Site Reliability Engineer) joins Lotus Apprenticeship Scheme as backend engineer.
+Nina starts on Lotus Apprenticeship Scheme in 2024-02.
+
+Thanks,
+Grace

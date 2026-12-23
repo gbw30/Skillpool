@@ -1,0 +1,17 @@
+From: Daniel Lopez <daniell3@example.com>
+To: Astrid Ferrari <aferrari28@example.org>
+Date: 2025-06-12
+Subject: Vertex Reporting Pipeline: where we are
+
+Hi Astrid,
+
+A short update on Vertex Reporting Pipeline. I finished the data quality checks yesterday, and L. Singh is about halfway through the metric definitions.
+
+The Tableau side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Regards,
+Daniel Lopez
+data lead, Vertex Reporting Pipeline
+Larkfield

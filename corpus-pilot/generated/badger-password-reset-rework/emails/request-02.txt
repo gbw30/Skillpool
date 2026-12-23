@@ -1,0 +1,15 @@
+From: Simone Guerrero <simone.guerrero@example.net>
+To: Arjun Castillo <arjun.castillo@example.com>
+Date: 2025-12-24
+Subject: Badger Password Reset Rework: a favor
+
+Hi Arjun,
+
+Could you spare an hour for Badger Password Reset Rework this week? R. Ahmadi is putting together the patch schedule and would value your view.
+
+No preparation needed. R. Ahmadi will bring a draft.
+
+Best,
+Simone Guerrero
+IT lead, Badger Password Reset Rework
+Larkfield

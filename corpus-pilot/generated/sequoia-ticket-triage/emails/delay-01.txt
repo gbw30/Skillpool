@@ -1,0 +1,15 @@
+From: Ursula Gomez <ursula.gomez@example.com>
+To: Martha Schmidt <marthas6@example.com>
+Date: 2023-11-25
+Subject: Sequoia Ticket Triage: new date for the help article backlog
+
+Hi Martha,
+
+We will be four days late with the help article backlog for Sequoia Ticket Triage. The supplier sent the wrong file and we only noticed today.
+
+Ruth Walker is on the phone with them now. Nothing else moves, the satisfaction survey included.
+
+Best,
+Ursula Gomez
+escalation owner, Sequoia Ticket Triage
+Larkfield

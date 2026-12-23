@@ -1,0 +1,7 @@
+#onyx-offline-mode channel, exported 2023-10-07
+
+[09:02] Linh Baker: quick update: I finished the release checklist yesterday.
+[09:04] Victor Dogan: thanks. the Figma piece for Onyx Offline Mode is nearly there.
+[09:06] Linh Baker: Victor, can you look at the accessibility pass after that?
+[09:08] Victor Dogan: can it wait until tomorrow? I am out this afternoon.
+[09:10] Hassan Flores: reminder that the Onyx Offline Mode review is on Thursday. Linh is presenting.

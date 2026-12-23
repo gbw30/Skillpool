@@ -1,0 +1,19 @@
+From: Harriet Lopez <hlopez33@example.net>
+To: cypress-accessibility-upgrade@larkfield.example
+Date: 2023-05-15
+Subject: Cypress Accessibility Upgrade kickoff: who is doing what
+
+Hi all,
+
+Cypress Accessibility Upgrade starts this month, so here is the team.
+
+I am the design lead for Cypress Accessibility Upgrade.
+ljimenez45@example.com (Site Supervisor) joins Cypress Accessibility Upgrade as site lead.
+Ravi Morales (Senior Electrician, ravi.morales@example.org) will be the permit contact for Cypress Accessibility Upgrade.
+Ravi starts on Cypress Accessibility Upgrade in 2023-05.
+Diego Adeyemi (Platform Engineer) is our tech lead on Cypress Accessibility Upgrade.
+Mira Hernandez (Site Reliability Engineer) will be the release manager for Cypress Accessibility Upgrade.
+Mira starts on Cypress Accessibility Upgrade in 2023-05.
+
+Thanks,
+Harriet

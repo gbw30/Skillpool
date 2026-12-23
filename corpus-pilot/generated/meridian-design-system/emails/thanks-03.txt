@@ -1,0 +1,17 @@
+From: Agnes Wojcik <agnes.wojcik@example.com>
+To: Nikhil Stewart <nikhils7@example.com>
+Date: 2025-05-18
+Subject: Meridian Design System: thank you
+
+Dear Nikhil,
+
+Thank you for the component audit last week. It got Meridian Design System over the hardest part.
+
+Tomas Ortiz told me how late you stayed. Please take Friday afternoon off.
+
+I have said the same to your manager.
+
+Thanks,
+Agnes Wojcik
+frontend lead, Meridian Design System
+Larkfield

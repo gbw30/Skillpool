@@ -1,0 +1,19 @@
+From: Priya Zhang <priya.zhang@example.org>
+To: maple-budget-planning@larkfield.example
+Date: 2024-02-03
+Subject: Maple Budget Planning kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Maple Budget Planning. This is who is on it.
+
+I am the analyst for Maple Budget Planning.
+Mancini, Tomas (Financial Analyst) will be the finance lead for Maple Budget Planning.
+D. Ortiz (Planning Manager, dortiz11@example.net) will be the controller for Maple Budget Planning.
+Hassan Georgiou (Senior Controller) joins Maple Budget Planning as budget owner.
+Gareth Dubois (Facilities Manager, garethd8@example.com) is our permit contact on Maple Budget Planning.
+Gareth starts on Maple Budget Planning in 2024-02.
+Sergio Andersson (Facilities Manager) is our trades coordinator on Maple Budget Planning.
+
+Thanks,
+Priya

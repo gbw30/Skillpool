@@ -1,0 +1,24 @@
+Dorothy Thapa
+dorothy.thapa@example.com
+
+I'm a Site Reliability Engineer based in Denver.
+
+Where I've worked
+
+I joined Paperbirch Publishing in 2019 as a Site Reliability Engineer. I moved a legacy system to a new platform and cut deploy time in half, leaning on Jenkins. I trained the wider team on a new process.
+
+I joined Saltmarsh Media in 2016 as a DevOps Engineer and stayed until 2019. I built and ran services that handled millions of requests a day, mostly in Kubernetes. I worked with three other departments on a company-wide deadline and hit it. I wrote the deploy tooling the rest of the team uses, built on Docker.
+
+I joined Mistral Telecom in 2012 as a Site Reliability Engineer and stayed until 2016. I took over a stalled project and delivered it within a quarter. I owned the on-call rotation and reduced pages by 40 percent.
+
+What I'm good at
+
+I'd call myself an expert in Redis. I'm at an intermediate level in Kubernetes, Jenkins and Docker. I'm a beginner in Linux.
+
+Education
+
+I studied Computer Science at Lakeshore Institute of Technology (BSc, 2010).
+
+On the side
+
+Capstone Project: a side project I built in my own time.

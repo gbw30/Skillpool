@@ -1,0 +1,17 @@
+From: Ibrahim Bauer <ibrahimb5@example.com>
+To: Olga Schmidt <olgas1@example.net>
+Date: 2025-01-17
+Subject: Clover Navigation Redesign: where we are
+
+Hi Olga,
+
+A short update on Clover Navigation Redesign. I finished the interview guide yesterday, and Kamala Singh is about halfway through the roadmap update.
+
+The Jira side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Ibrahim Bauer
+buyer, Clover Navigation Redesign
+Larkfield

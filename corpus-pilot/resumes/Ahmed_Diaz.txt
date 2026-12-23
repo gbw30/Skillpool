@@ -1,0 +1,21 @@
+Ahmed Diaz
+ahmed.diaz@example.net
+
+I'm an Analytics Engineer based in Osaka.
+
+Where I've worked
+
+I joined Northgate Logistics in 2022 as an Analytics Engineer. I built the pipelines that feed the company's weekly reporting, mostly in SQL. I handled a key vendor relationship and renegotiated the contract.
+
+I joined Mistral Telecom in 2018 as an Analytics Engineer and stayed until 2022. I cut a nightly job from four hours to forty minutes by rewriting it with Tableau. I wrote the documentation new joiners still start with.
+
+I joined Paperbirch Publishing in 2015 as an Analytics Engineer and stayed until 2018. I trained and shipped a forecasting model that the finance team still uses. I took over a stalled project and delivered it within a quarter. I turned loose questions from other teams into dashboards people trust, using SQL.
+
+What I'm good at
+
+I'd call myself an expert in PyTorch. I'm advanced in SQL and Looker. I'm at an intermediate level in Python, Tableau and Penetration Testing. I'm a beginner in pandas and dbt.
+
+Education
+
+I studied Statistics at Cedar Valley College (BA, 2013).
+I also hold the Six Sigma Green Belt.

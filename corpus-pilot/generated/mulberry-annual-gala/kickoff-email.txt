@@ -1,0 +1,16 @@
+From: Alice Ozturk <aliceo9@example.org>
+To: mulberry-annual-gala@larkfield.example
+Date: 2023-01-25
+Subject: Mulberry Annual Gala kickoff: who is doing what
+
+Hi all,
+
+Mulberry Annual Gala starts this month, so here is the team.
+
+I am the food safety owner for Mulberry Annual Gala.
+Hiroshi Iyer (Event Planner) joins Mulberry Annual Gala as event lead.
+A. Farouk (Catering Manager) joins Mulberry Annual Gala as kitchen lead.
+Rahman, Abena (Account Executive) joins Mulberry Annual Gala as sales engineer.
+
+Thanks,
+Alice

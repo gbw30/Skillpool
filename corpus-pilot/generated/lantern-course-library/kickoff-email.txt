@@ -1,0 +1,16 @@
+From: Grace Tanaka <gtanaka48@example.com>
+To: lantern-course-library@larkfield.example
+Date: 2024-02-21
+Subject: Lantern Course Library kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Lantern Course Library. This is who is on it.
+
+I am the facilitator for Lantern Course Library.
+Obi, Dorothy (Corporate Trainer, dobi64@example.net) is our assessment lead on Lantern Course Library.
+Naomi Oconnor (Corporate Trainer, naomio4@example.com) is our program lead on Lantern Course Library.
+Rafael Thapa (Senior Curriculum Developer, rafael.thapa@example.com) is our course author on Lantern Course Library.
+
+Thanks,
+Grace

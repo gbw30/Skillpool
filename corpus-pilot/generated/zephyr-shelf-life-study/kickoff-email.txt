@@ -1,0 +1,19 @@
+From: Lorenzo Kato <lkato61@example.com>
+To: zephyr-shelf-life-study@larkfield.example
+Date: 2024-02-03
+Subject: Zephyr Shelf Life Study kickoff: who is doing what
+
+Hi all,
+
+Zephyr Shelf Life Study starts this month, so here is the team.
+
+I am the principal investigator for Zephyr Shelf Life Study.
+Martha Jensen (Research Scientist, mjensen23@example.com) joins Zephyr Shelf Life Study as bench lead.
+Martha starts on Zephyr Shelf Life Study in 2024-02.
+Goran Diaz (Laboratory Technician, goran.diaz@example.net) joins Zephyr Shelf Life Study as method reviewer.
+bdemir43@example.org (Senior Analytical Chemist) will be the sample coordinator for Zephyr Shelf Life Study.
+Goran Wang (Procurement Specialist) joins Zephyr Shelf Life Study as logistics lead.
+M. Tanaka (Procurement Specialist) is our inventory planner on Zephyr Shelf Life Study.
+
+Thanks,
+Lorenzo

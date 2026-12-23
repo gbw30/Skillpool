@@ -1,0 +1,19 @@
+From: Jamal Phillips <jphillips49@example.net>
+To: Lena Rao <lrao61@example.net>
+Date: 2023-10-12
+Subject: Delta Assay Validation: comments on the stability report
+
+Hi Lena,
+
+I read the stability report for Delta Assay Validation. We are close. Two things before it goes out:
+
+1. The Experimental Design section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. M. Kumar should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Jamal Phillips
+analytics engineer, Delta Assay Validation
+Larkfield

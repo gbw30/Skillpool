@@ -1,0 +1,20 @@
+Linh Baker
+lbaker59@example.org
+
+I'm a Mobile Developer based in Tampa.
+
+Where I've worked
+
+I joined Sundial Energy in 2022 as a Mobile Developer. I rebuilt the signup flow and raised completion by a fifth, using Swift. I handled a key vendor relationship and renegotiated the contract. I paired with designers to turn mockups into working screens.
+
+I joined Quillon Software in 2018 as a Junior Mobile Developer and stayed until 2022. I presented quarterly results to the leadership team. I set up the test suite and brought flaky tests under control. I worked with three other departments on a company-wide deadline and hit it.
+
+I joined Corvid Analytics in 2014 as a Mobile Developer and stayed until 2018. I shipped features used by thousands of customers every week, mostly in Swift. I wrote the documentation new joiners still start with.
+
+What I'm good at
+
+I'd call myself an expert in CSS and GraphQL. I'm advanced in Vue and Figma. I'm at an intermediate level in TypeScript and Swift. I'm a beginner in Patient Care.
+
+Education
+
+I studied Software Engineering at Lakeshore Institute of Technology (BSc, 2010).

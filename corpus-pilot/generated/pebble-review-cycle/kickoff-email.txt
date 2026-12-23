@@ -1,0 +1,17 @@
+From: Helena Dogan <hdogan20@example.org>
+To: pebble-review-cycle@larkfield.example
+Date: 2025-06-20
+Subject: Pebble Review Cycle kickoff: who is doing what
+
+Hi all,
+
+Pebble Review Cycle starts this month, so here is the team.
+
+I am the recruiter for Pebble Review Cycle.
+Dmitri Dang (Recruiter) joins Pebble Review Cycle as compensation analyst.
+Jensen, Akira (Learning Specialist, akiraj7@example.net) will be the program owner for Pebble Review Cycle.
+Ahmed Guerrero (UX Designer, ahmed.guerrero@example.org) is our researcher on Pebble Review Cycle.
+Ahmed starts on Pebble Review Cycle in 2025-06.
+
+Thanks,
+Helena

@@ -1,0 +1,19 @@
+From: Pablo Chopra <pablo.chopra@example.org>
+To: Elena Nakamura <enakamura27@example.org>
+Date: 2023-05-12
+Subject: Ion Port Delay Response: comments on the slotting plan
+
+Hi Elena,
+
+I read the slotting plan for Ion Port Delay Response. We are close. Two things before it goes out:
+
+1. The Excel section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Goran Wang should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Best,
+Pablo Chopra
+inventory planner, Ion Port Delay Response
+Larkfield

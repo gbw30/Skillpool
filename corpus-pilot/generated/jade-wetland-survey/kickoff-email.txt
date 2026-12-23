@@ -1,0 +1,16 @@
+From: Jonas Pereira <jpereira21@example.net>
+To: jade-wetland-survey@larkfield.example
+Date: 2023-05-26
+Subject: Jade Wetland Survey kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Jade Wetland Survey. This is who is on it.
+
+I am the sustainability lead for Jade Wetland Survey.
+Fatima Rahman (Senior Environmental Scientist) will be the energy analyst for Jade Wetland Survey.
+G. Weber (Environmental Scientist, gweber34@example.com) joins Jade Wetland Survey as reporting owner.
+Helena Wang (Environmental Scientist, helenaw9@example.com) is our field lead on Jade Wetland Survey.
+
+Thanks,
+Jonas

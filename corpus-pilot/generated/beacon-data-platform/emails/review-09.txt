@@ -1,0 +1,19 @@
+From: Dorothy Thapa <dorothy.thapa@example.com>
+To: Jamal Phillips <jphillips49@example.net>
+Date: 2023-02-09
+Subject: Beacon Data Platform: comments on the dashboard review
+
+Hi Jamal,
+
+I read the dashboard review for Beacon Data Platform. We are close. Two things before it goes out:
+
+1. The Excel section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Olga Cabrera should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Dorothy Thapa
+site reliability engineer, Beacon Data Platform
+Larkfield

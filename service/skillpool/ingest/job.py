@@ -153,6 +153,7 @@ def run_job(job_id: str, items: list[Item]) -> None:
                     log.info("placed waiting mentions job=%s count=%d", job_id, placed)
             except Exception:
                 log.exception("reconcile failed job=%s", job_id)
+            graph.run(graph.DOCUMENTS_CHANGED)  # answers stored so far were written without this batch
     finally:
         PENDING.pop(job_id, None)
         log.info("job done job=%s spend_today_usd=%.4f", job_id, llm.spent_today())

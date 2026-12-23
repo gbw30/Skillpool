@@ -1,0 +1,18 @@
+From: Hiroshi Olsen <hiroshi.olsen@example.com>
+To: crane-checkout-interviews@larkfield.example
+Date: 2024-02-10
+Subject: Crane Checkout Interviews kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Crane Checkout Interviews. This is who is on it.
+
+I am the product analyst for Crane Checkout Interviews.
+Theo Baker (UX Designer) joins Crane Checkout Interviews as researcher.
+Anika Vasquez (Senior Product Manager, anika.vasquez@example.com) is our design lead on Crane Checkout Interviews.
+Yusuf Wang (Product Manager, ywang53@example.org) is our product lead on Crane Checkout Interviews.
+Olga Dubois (Executive Chef, olgad1@example.net) will be the guest services contact for Crane Checkout Interviews.
+Olga starts on Crane Checkout Interviews in 2024-02.
+
+Thanks,
+Hiroshi

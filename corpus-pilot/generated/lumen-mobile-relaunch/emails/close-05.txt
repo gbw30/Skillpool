@@ -1,0 +1,17 @@
+From: Elena Olsen <eolsen40@example.org>
+To: Samir Silva <samirs9@example.net>
+Date: 2023-03-01
+Subject: Lumen Mobile Relaunch: closing out
+
+Hello Samir,
+
+We are nearly done with Lumen Mobile Relaunch. What is left is the accessibility pass, which Bruno Haddad will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Regards,
+Elena Olsen
+QA lead, Lumen Mobile Relaunch
+Larkfield

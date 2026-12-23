@@ -1,0 +1,17 @@
+From: Daniel Lopez <daniell3@example.com>
+To: Ingrid Contreras <ingridc6@example.com>
+Date: 2023-04-15
+Subject: Yarrow Metrics Catalog: where we are
+
+Hi Ingrid,
+
+A short update on Yarrow Metrics Catalog. I finished the dashboard review yesterday, and G. Yamamoto is about halfway through the model evaluation.
+
+The BigQuery side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Daniel Lopez
+model owner, Yarrow Metrics Catalog
+Larkfield

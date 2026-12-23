@@ -1,0 +1,7 @@
+#granite-build-speedup channel, exported 2025-07-22
+
+[09:02] Sunita Thapa: heads up, I am going to be late with the rollback runbook.
+[09:06] Sunita Dang: thanks. the Docker piece for Granite Build Speedup is nearly there.
+[09:10] Sunita Thapa: Sunita Dang, can you look at the load test plan after that?
+[09:14] Sunita Dang: yes, will do.
+[09:18] Victor Dubois: reminder that the Granite Build Speedup review is on Thursday. Sunita Thapa is presenting.

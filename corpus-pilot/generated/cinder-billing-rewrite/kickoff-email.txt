@@ -1,0 +1,17 @@
+From: Nina Navarro <nina.navarro@example.org>
+To: cinder-billing-rewrite@larkfield.example
+Date: 2025-01-26
+Subject: Cinder Billing Rewrite kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Cinder Billing Rewrite. This is who is on it.
+
+I am the site reliability engineer for Cinder Billing Rewrite.
+Olga Weber (DevOps Engineer) is our tech lead on Cinder Billing Rewrite.
+Nina Osei (Senior Site Reliability Engineer, ninao4@example.org) will be the backend engineer for Cinder Billing Rewrite.
+Aisha Ivanov (Analytical Chemist) will be the sample coordinator for Cinder Billing Rewrite.
+Nina Reyes (Contract Executive Chef, nina.reyes@okafor.example) from Okafor Systems is our food safety owner on Cinder Billing Rewrite.
+
+Thanks,
+Nina Navarro

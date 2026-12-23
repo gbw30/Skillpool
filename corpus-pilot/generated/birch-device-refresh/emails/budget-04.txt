@@ -1,0 +1,17 @@
+From: Zanele Baker <zbaker17@example.com>
+To: Emeka Olsen <eolsen41@example.org>
+Date: 2023-12-20
+Subject: Birch Device Refresh: budget question
+
+Hi Emeka,
+
+The Birch Device Refresh budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the patch schedule: twice the hours we planned.
+
+Benedikt Suzuki and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the laptop inventory?
+
+Regards,
+Zanele Baker
+community contact, Birch Device Refresh
+Larkfield

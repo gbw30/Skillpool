@@ -1,0 +1,15 @@
+From: Joanna Kato <jkato93@example.net>
+To: Aisha Chen <aisha.chen@example.com>
+Date: 2023-07-12
+Subject: Harbor Migration: moving the review
+
+Hi Aisha,
+
+Can we move the Harbor Migration review to the afternoon? Tomas Banerjee is travelling in the morning and should be there.
+
+I would like twenty minutes on the capacity forecast and the rest on the load test plan.
+
+Thanks,
+Joanna Kato
+site reliability engineer, Harbor Migration
+Larkfield

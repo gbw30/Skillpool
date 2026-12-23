@@ -1,0 +1,17 @@
+From: Nasser Zhang <nasserz8@example.net>
+To: Bruno Ferrari <bferrari68@example.org>
+Date: 2024-02-22
+Subject: Tundra Design System: one risk to watch
+
+Hi Bruno,
+
+One thing on Tundra Design System worries me. We depend on the release checklist, and only Lucia Phillips knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Thanks,
+Nasser Zhang
+mobile engineer, Tundra Design System
+Larkfield

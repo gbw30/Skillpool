@@ -1,0 +1,17 @@
+From: Anika Nkosi <ankosi64@example.org>
+To: Salma Rosen <salmar7@example.org>
+Date: 2023-01-01
+Subject: Juniper Billing Rewrite: where we are
+
+Hi Salma,
+
+A short update on Juniper Billing Rewrite. I finished the rollback runbook yesterday, and Darius Martins is about halfway through the capacity forecast.
+
+The Redis side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Regards,
+Anika Nkosi
+compensation analyst, Juniper Billing Rewrite
+Larkfield

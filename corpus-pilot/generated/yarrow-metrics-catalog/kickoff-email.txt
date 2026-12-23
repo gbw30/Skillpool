@@ -1,0 +1,20 @@
+From: Gabriela Yamamoto <gyamamoto83@example.org>
+To: yarrow-metrics-catalog@larkfield.example
+Date: 2023-01-03
+Subject: Yarrow Metrics Catalog kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Yarrow Metrics Catalog. This is who is on it.
+
+I am the data lead for Yarrow Metrics Catalog.
+Astrid Ferrari (Data Engineer) is our data analyst on Yarrow Metrics Catalog.
+Astrid starts on Yarrow Metrics Catalog in 2023-01.
+Lopez, Daniel (Analytics Engineer) is our model owner on Yarrow Metrics Catalog.
+Ingrid Contreras (Senior Education Coordinator) joins Yarrow Metrics Catalog as assessment lead.
+Ingrid starts on Yarrow Metrics Catalog in 2023-01.
+Uma Amari (Corporate Trainer) will be the facilitator for Yarrow Metrics Catalog.
+Uma starts on Yarrow Metrics Catalog in 2023-01.
+
+Thanks,
+Gabriela

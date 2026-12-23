@@ -1,0 +1,17 @@
+From: Lorenzo Zamora <lzamora39@example.com>
+To: Mei Kumar <mei.kumar@example.net>
+Date: 2023-10-06
+Subject: Delta Assay Validation: where we are
+
+Hi Mei,
+
+A short update on Delta Assay Validation. I finished the calibration run yesterday, and Lena Rao is about halfway through the control batch.
+
+The Mass Spectrometry side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Lorenzo Zamora
+method reviewer, Delta Assay Validation
+Larkfield

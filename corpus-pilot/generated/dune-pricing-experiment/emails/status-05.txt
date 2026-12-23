@@ -1,0 +1,17 @@
+From: Otto Lopez <otto.lopez@example.org>
+To: Liam Edwards <liam.edwards@example.net>
+Date: 2025-06-01
+Subject: Dune Pricing Experiment: where we are
+
+Hi Liam,
+
+A short update on Dune Pricing Experiment. I finished the interview guide yesterday, and D. Barros is about halfway through the roadmap update.
+
+The Figma side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Otto Lopez
+principal investigator, Dune Pricing Experiment
+Larkfield

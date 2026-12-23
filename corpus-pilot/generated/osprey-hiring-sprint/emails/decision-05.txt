@@ -1,0 +1,21 @@
+From: Anika Mahlangu <anika.mahlangu@example.com>
+To: Deepa Silva <deepa.silva@example.net>
+Date: 2025-01-20
+Subject: Osprey Hiring Sprint: what we decided
+
+Hello Deepa,
+
+To confirm what we agreed about Osprey Hiring Sprint today:
+
+- Layla Cisneros owns the survey results until the end of the project.
+
+- I own the interview kit.
+
+- Nothing changes on the Excel side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Anika Mahlangu
+people lead, Osprey Hiring Sprint
+Larkfield

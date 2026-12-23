@@ -1,0 +1,17 @@
+From: Daniel Walker <dwalker91@example.org>
+To: prairie-town-hall-broadcast@larkfield.example
+Date: 2025-01-21
+Subject: Prairie Town Hall Broadcast kickoff: who is doing what
+
+Hi all,
+
+Prairie Town Hall Broadcast starts this month, so here is the team.
+
+I am the community contact for Prairie Town Hall Broadcast.
+Vega, Ngozi (Video Producer) joins Prairie Town Hall Broadcast as press lead.
+Grace Aguilar (Senior Journalist) joins Prairie Town Hall Broadcast as producer.
+Miguel Tran (Senior Public Relations Manager) is our editor on Prairie Town Hall Broadcast.
+Anika Nielsen (Data Engineer) joins Prairie Town Hall Broadcast as analytics engineer.
+
+Thanks,
+Daniel

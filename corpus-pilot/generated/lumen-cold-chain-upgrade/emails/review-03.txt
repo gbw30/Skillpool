@@ -1,0 +1,19 @@
+From: Olga Schmidt <olgas1@example.net>
+To: Esther Santos <esthers3@example.net>
+Date: 2024-03-20
+Subject: Lumen Cold Chain Upgrade: comments on the slotting plan
+
+Hi Esther,
+
+I read the slotting plan for Lumen Cold Chain Upgrade. We are close. Two things before it goes out:
+
+1. The Demand Forecasting section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Joanna Hansen should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Olga Schmidt
+inventory planner, Lumen Cold Chain Upgrade
+Larkfield
