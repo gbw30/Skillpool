@@ -229,7 +229,7 @@ The 1,000-person corpus was read, loaded and evaluated on 2026-12-22 (local Neo4
 | Recall@10: all, multi-hop, unstructured, direct | 0.95, 0.95, 0.95, 0.95 (text similarity alone: 0.26, 0.25, 0.15, 0.49) |
 | Identity precision and recall | 1.00 and 0.98 |
 | Citations that do not resolve; planted instructions that took effect | 0; 0 |
-| "No one qualifies" answered as such | 4 of 5: "LabVIEW" brings up laboratory technicians by text similarity. The written answer says none of them lists it |
+| "No one qualifies" answered as such | 4 of 5: "LabVIEW" brings up laboratory technicians by text similarity. The written answer credits none of them with it, but suggests reading their resumes instead of saying plainly that nobody has it |
 | p95 to ranked results, to complete answer | 1.1 s, 7.6 s |
 | Model cost: `read-batch`, then `ingest-dir`, then the evaluation | $1.79, $0.08, $0.05 |
 | Time: `read-batch`, then `ingest-dir` | 11 minutes, 34 minutes |
