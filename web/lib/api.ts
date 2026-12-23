@@ -31,6 +31,8 @@ export type PersonProfile = {
 
 /** The landing page's graph: organisation projects, the people on them, and the skills they used. */
 export type GraphData = {
+  /** What the index holds. The lists below are the part the graph draws. */
+  totals?: { people: number; projects: number; skills: number };
   people: { id: string; name: string }[];
   projects: { id: string; name: string }[];
   skills: { id: string; name: string }[];

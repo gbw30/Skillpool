@@ -13,7 +13,7 @@ the design in [docs/SPEC.md](docs/SPEC.md).
 Built and tested without live model calls:
 
 - Service (`service/`): ingestion, quote verification, identity resolution, hybrid search,
-  cited answers, signed API. 110 tests, including the whole pipeline against a real Neo4j
+  cited answers, signed API. 112 tests, including the whole pipeline against a real Neo4j
   (5.26 and 2026.10) with the model calls replaced by fakes.
 - Web app (`web/`): landing, search, person, and upload screens plus the signed proxy. Builds
   and lints clean. All four screens were checked in headless Chromium, at desktop and phone
@@ -92,7 +92,8 @@ while waiting picks the same batch up again.
 The generator can also write the same company at another size, with ten more fields of work (law,
 manufacturing, laboratory, health, construction, energy, teaching, hospitality and others), a
 project for every five people and two project emails for every person. It goes to a folder of its
-own, which git ignores, and never touches the hosted demo's corpus:
+own. `corpus-pilot/`, the 1,000-person one, is in git because the hosted demo serves it and its
+"Open source" links open the files on GitHub; the command below writes the same files again:
 
 ```bash
 uv run --project service python corpus/generate.py --people 1000 --out corpus-pilot
@@ -168,8 +169,8 @@ uv run --env-file .env skillpool reembed
 
 It recomputes every vector from the stored text and makes no Claude calls, so for the corpus it
 costs about a cent on OpenAI and nothing on Voyage. Restart the service afterwards. The search
-thresholds (`VECTOR_FLOOR` and the skill-match floor) are similarity scores, which differ
-between models: re-run `skillpool eval` after switching.
+thresholds (`VECTOR_FLOOR`, `TEXT_ONLY_FLOOR` and the skill-match floor) are similarity scores,
+which differ between models: re-run `skillpool eval` after switching.
 
 ### Browser uploads
 
@@ -194,7 +195,7 @@ site is built, so rebuild or redeploy after changing it.
 "Open source" on a quoted passage opens the file it came from. An uploaded file is served from
 the bucket by a link that expires. A document loaded with `ingest-dir` is not in the bucket:
 set `SOURCE_BASE_URL` in `service/.env` to where that folder is published, and the link goes
-there. For the corpus in this repository:
+there. For the corpus in this repository (`corpus-pilot` for the 1,000-person one):
 
 ```
 SOURCE_BASE_URL=https://github.com/gbw30/Skillpool/blob/main/corpus

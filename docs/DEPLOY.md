@@ -62,6 +62,26 @@ did, on 2026-11-16), run from `service/`. It changes no data:
 uv run --env-file .env --env-file <aura file> skillpool init-db
 ```
 
+### Replacing the corpus from a local database
+
+Loading documents straight into AuraDB is slow (about half a second a document over the network).
+A corpus already loaded into a local Neo4j 5 moves in minutes as a dump. It replaces everything in
+AuraDB, the spend record included, so copy the `Spend` nodes into the local database first
+(`MERGE (s:Spend {day: ...})`, adding to `usd`), and delete its `Answer` and `SearchCount` nodes.
+
+```bash
+docker stop <container>
+docker run --rm -v <its data volume>:/data -v "$PWD/dump":/dumps neo4j:5-community \
+  neo4j-admin database dump neo4j --to-path=/dumps
+docker start <container>
+# AURA_URI, AURA_USER and AURA_PASS are the three values of the credentials file.
+docker run --rm -v "$PWD/dump":/dumps -e AURA_URI -e AURA_USER -e AURA_PASS --entrypoint bash neo4j:5-community -c \
+  'neo4j-admin database upload neo4j --from-path=/dumps --to-uri="$AURA_URI" --to-user="$AURA_USER" --to-password="$AURA_PASS" --overwrite-destination=true'
+```
+
+Then run `init-db` as above, and set `SOURCE_BASE_URL` on the service to the folder the corpus was
+loaded from: the paths are the same in every corpus, so the old value opens the wrong files.
+
 ## 4. Deploy the service on Render (owner)
 
 Render's free web services need no payment card. They stop after 15 minutes with no requests
@@ -87,7 +107,7 @@ and take about a minute to start again; step 6 keeps the service and the databas
    | `NEO4J_USERNAME` | from the same file |
    | `NEO4J_PASSWORD` | from the same file |
    | `SERVICE_SIGNING_SECRET` | the value from step 2 |
-   | `SOURCE_BASE_URL` | `https://github.com/gbw30/Skillpool/blob/main/corpus` |
+   | `SOURCE_BASE_URL` | `https://github.com/gbw30/Skillpool/blob/main/corpus-pilot` (the folder the database was loaded from; `.../corpus` for the small corpus) |
    | `DAILY_MODEL_BUDGET_USD` | `10` |
    | `TOTAL_MODEL_BUDGET_USD` | `30` (over all days, ingestion and search together) |
    | `SEARCH_RATE_PER_MIN` | `5` (searches per internet address per minute) |
@@ -156,7 +176,7 @@ every demo.
 ## 7. Check the live site
 
 1. Open the Vercel address. You get the access page. Enter the access code.
-2. The home page says **Indexed** with 143 people, and the brain lights a path under the
+2. The home page says **Indexed** with 1,024 people, and the brain lights a path under the
    question.
 3. Search "Who has hands-on experience with Kafka?". People appear with quoted passages, and
    the short answer is written out.

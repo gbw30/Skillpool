@@ -17,7 +17,7 @@ from skillpool.ingest.parse import ParseError, parse, parse_safely
 from skillpool.ingest.resolve import Context, Name, better_name, decide, name_match, parse_name, score
 from skillpool.ingest.verify import Locator, verify
 from skillpool.search.fuse import rrf
-from skillpool.search import answers, synthesize
+from skillpool.search import answers, retrieve, synthesize
 from skillpool.search.retrieve import _by_evidence, _ranked, _skill_strength
 from skillpool.search.synthesize import NO_SUMMARY, check_sentence, validated
 from skillpool.text import skill_id, slug, snippet
@@ -712,3 +712,30 @@ def test_a_repeated_question_is_answered_without_the_model(monkeypatch):
     list(answers.respond("Who knows Go?", "hybrid"))
     list(answers.respond("Who knows Go?", "hybrid"))
     assert len(asked) == 8
+
+
+def test_text_alone_has_to_be_a_closer_match(monkeypatch):
+    floors = []
+
+    def run(query, **params):
+        if query == graph.VECTOR_PEOPLE:
+            floors.append(params["floor"])
+        return []
+
+    monkeypatch.setattr(graph, "run", run)
+    for found in ([], [{"id": "kafka", "name": "Kafka"}]):  # nothing asked for is in the graph, then a skill is
+        monkeypatch.setattr(retrieve, "understand", lambda question, mode, found=found: ([0.0], found, []))
+        assert retrieve.search("Who has LabVIEW experience?", "hybrid")["confidence"] == "none"
+    retrieve.search("Who has LabVIEW experience?", "vector")  # the evaluation's baseline keeps the plain floor
+    assert floors == [config.TEXT_ONLY_FLOOR, config.VECTOR_FLOOR, config.VECTOR_FLOOR]
+    assert config.TEXT_ONLY_FLOOR > config.VECTOR_FLOOR
+
+
+def test_a_stored_answer_does_not_outlive_a_change_to_how_people_are_found(monkeypatch):
+    monkeypatch.setenv("SERVICE_SIGNING_SECRET", "secret")
+    before = answers._key("Who knows Docker?", "hybrid")
+    monkeypatch.setattr(config, "TEXT_ONLY_FLOOR", config.TEXT_ONLY_FLOOR + 0.01)
+    floor_changed = answers._key("Who knows Docker?", "hybrid")
+    monkeypatch.setattr(answers, "_RULES", answers._RULES + 1)
+    assert len({before, floor_changed, answers._key("Who knows Docker?", "hybrid")}) == 3
+

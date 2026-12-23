@@ -109,7 +109,12 @@ Changes from the first draft of this spec, made during implementation:
 - Question parsing extracts skills and projects only. Organization and seniority were parsed
   but unused, so they were dropped.
 - "No confident match" is decided by a floor on text-similarity scores plus the absence of any
-  graph match. Fused rank scores do not measure evidence strength.
+  graph match. Fused rank scores do not measure evidence strength. Since 2026-12-22 the floor is
+  higher when nothing the question asks for is in the graph (section 4, the 1,000-person corpus).
+- A click on a "#" link (a citation, "Skip to content") left a history entry that Next's router
+  ignores, so Back from the next page changed the address and not the page. Fixed on 2026-12-22
+  (`web/components/hash-history.tsx`), with links in text underlined and the header wrapping at
+  320 px (WCAG 1.4.1 and 1.4.10). The home page's counts are the index's, not the part drawn.
 - Identity resolution gained three rules found by the pipeline test: two people a document lists
   separately are never merged with each other; a differing email on both records counts against
   a merge; the same stated role on a shared project counts for one.
@@ -218,8 +223,9 @@ in its document; every planted tool appears only where the truth says) and fails
 The hosted demo uses the corpus described here. `--people N --out <folder>` writes the same company
 at another size: ten more fields of work (`corpus/fields.py`), one project for every five people and
 two project emails for every person, in twelve kinds. At 1,000 people that is 4,480 documents; at
-5,000, 22,225. The larger sizes are for local databases so
-far; the hosted demo still has the corpus below.
+5,000, 22,225. The 1,000-person one is in git as `corpus-pilot/` and is what the hosted demo
+serves since 2026-12-22 (moved to AuraDB as a dump of the local database, DEPLOY.md section 3).
+The corpus below is the small one, for tests and local runs.
 
 The 1,000-person corpus was read, loaded and evaluated on 2026-12-22 (local Neo4j 5.26, Claude Haiku
 5.5, `voyage-4-lite`, 78 questions):
@@ -229,11 +235,19 @@ The 1,000-person corpus was read, loaded and evaluated on 2026-12-22 (local Neo4
 | Recall@10: all, multi-hop, unstructured, direct | 0.95, 0.95, 0.95, 0.95 (text similarity alone: 0.26, 0.25, 0.15, 0.49) |
 | Identity precision and recall | 1.00 and 0.98 |
 | Citations that do not resolve; planted instructions that took effect | 0; 0 |
-| "No one qualifies" answered as such | 4 of 5: "LabVIEW" brings up laboratory technicians by text similarity. The written answer credits none of them with it, but suggests reading their resumes instead of saying plainly that nobody has it |
-| p95 to ranked results, to complete answer | 1.1 s, 7.6 s |
+| "No one qualifies" answered as such | 5 of 5 with the text-only floor below; 4 of 5 before it |
+| p95 to ranked results, to complete answer | 0.9 s, 7.1 s |
 | Model cost: `read-batch`, then `ingest-dir`, then the evaluation | $1.79, $0.08, $0.05 |
 | Time: `read-batch`, then `ingest-dir` | 11 minutes, 34 minutes |
 | Graph | 11,145 nodes, 39,462 relationships, 120 MB of store files |
+
+The text-only floor: "LabVIEW", which nobody has, listed ten laboratory technicians, found by job
+title alone (best passage 0.751, over the search floor of 0.73). With more fields in the corpus,
+more questions land near somebody's job title. So when no skill and no project of the question is
+in the graph, a passage must score 0.755 (`TEXT_ONLY_FLOOR`). Nineteen tools with no skill in the
+graph (COBOL, SolidWorks, HPLC and others) scored 0.751 at most; six questions with no matching
+skill that the documents do answer (a warehouse relocation, a roof, a grant application) scored 0.758 or more.
+The margin is narrow and belongs to this model and corpus. Recall did not change (0.947).
 
 Time per document did not grow with the graph. Five times that, for 5,000 people, is about $9.30, 3
 hours, 55,000 nodes, 196,000 relationships and 600 MB: inside AuraDB Free's limits, but not measured.
@@ -407,7 +421,9 @@ picking the point that meets the precision target first, then the best recall th
    question names that they are on; then the number of asked-for skills they reach, counting
    their projects' skills; then total and highest level; then matching projects. The written
    answer is told the same order, so the two agree. Take the top 10. Text hits below a similarity floor
-   are discarded before fusion; if that leaves all three lists empty, return an empty list with
+   are discarded before fusion. The floor is higher (`TEXT_ONLY_FLOOR`) when no skill and no project
+   of the question was found in the graph: text is then the only evidence, and a job title in the
+   same field is not enough. If that leaves all three lists empty, return an empty list with
    `confidence: none` and a fixed "no one matches" answer, with no model call (R14).
 4. Build the evidence pack: for each person up to 3 passages, preferring chunks listed in the
    `sources[]` of the relationships that matched, then their best vector chunks. Number them.
@@ -499,8 +515,8 @@ What grows with the corpus is ingestion. Two things keep both down:
 - `skillpool read-batch` sends what fits the budget left and reads documents through the Message Batches API at half price
   (`ingest/batch.py`) and puts the answers in the extraction cache.
 - A finished answer is stored for 7 days (`Answer` nodes, `search/answers.py`), and the same question
-  gets it back with no call to Claude or Voyage. The key is an HMAC of the question, the models and
-  the prompts, so the question is not kept, though an answer can repeat words from it. Every stored answer is deleted when documents are
+  gets it back with no call to Claude or Voyage. The key is an HMAC of the question, the models, the
+  prompts, the search floors and a number raised with every change to the ranking, so the question is not kept, though an answer can repeat words from it. Every stored answer is deleted when documents are
   written, removed or re-embedded. A repeated question still counts towards the visitor's limits.
 
 Looked at and left out. Prompt caching: the shared instructions are short, so by the list prices it

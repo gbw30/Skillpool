@@ -32,6 +32,8 @@ type View = { data: GraphData; graph: Graph; source: "indexed" | "empty" | "fail
 /** One real path through the graph, shown in the hero: a skill, a project that used it, someone on that project. */
 type Example = { skill: string; project: string; person: { id: string; name: string }; path: number[] };
 
+const count = (n: number) => n.toLocaleString("en-US");
+
 // Shown when nothing is indexed: tools from different parts of a business, as examples of what can be asked.
 const FALLBACK_SKILLS = ["Salesforce", "Kafka", "SAP", "Figma", "Tableau", "Workday", "HubSpot", "AutoCAD"];
 const SPRING = { type: "spring", duration: 0.6, bounce: 0.2 } as const;
@@ -196,6 +198,8 @@ export function Landing({ uploads }: { uploads: boolean }) {
   }, []);
 
   const indexed = view?.source === "indexed";
+  // A large index is drawn in part (the service caps the links it sends), so the counts come from the index.
+  const totals = view && (view.data.totals ?? { people: view.data.people.length, projects: view.data.projects.length, skills: view.data.skills.length });
   // With nothing indexed the hero still plays, on the sample graph, and says it is a sample.
   const shown = useMemo(() => (view ? examples(view) : []), [view]);
   const example = shown.length ? shown[turn % shown.length] : null;
@@ -262,9 +266,9 @@ export function Landing({ uploads }: { uploads: boolean }) {
               </span>
               {view && (
                 <>
-                  <span className="flex items-center gap-1.5"><Glyph kind="person" /> {view.data.people.length} people</span>
-                  <span className="flex items-center gap-1.5"><Glyph kind="project" /> {view.data.projects.length} projects</span>
-                  <span className="flex items-center gap-1.5"><Glyph kind="skill" /> {view.data.skills.length} skills</span>
+                  <span className="flex items-center gap-1.5"><Glyph kind="person" /> {count(totals!.people)} people</span>
+                  <span className="flex items-center gap-1.5"><Glyph kind="project" /> {count(totals!.projects)} projects</span>
+                  <span className="flex items-center gap-1.5"><Glyph kind="skill" /> {count(totals!.skills)} skills</span>
                 </>
               )}
             </motion.p>
@@ -335,9 +339,9 @@ export function Landing({ uploads }: { uploads: boolean }) {
             <h2 id="graph-title" className="label !font-sans !text-accent">The graph behind the answers</h2>
             {view && (
               <dl className="mt-5 flex gap-10">
-                {([["person", "people", view.data.people.length], ["project", "projects", view.data.projects.length], ["skill", "skills", view.data.skills.length]] as const).map(([kind, name, count]) => (
+                {([["person", "people", totals!.people], ["project", "projects", totals!.projects], ["skill", "skills", totals!.skills]] as const).map(([kind, name, n]) => (
                   <div key={kind}>
-                    <dd className="font-serif text-5xl font-light leading-none tabular-nums">{count}</dd>
+                    <dd className="font-serif text-5xl font-light leading-none tabular-nums">{count(n)}</dd>
                     <dt className="label mt-2 flex items-center gap-1.5"><Glyph kind={kind} /> {name}</dt>
                   </div>
                 ))}

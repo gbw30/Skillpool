@@ -54,7 +54,8 @@
   h1 { font-family: var(--font-serif); font-size: clamp(2.25rem, 5vw, 4rem); line-height: 1; letter-spacing: -0.015em; font-weight: 300; text-wrap: balance; }
   h2 { font-family: var(--font-serif); font-size: 1.625rem; line-height: 1.1; font-weight: 400; }
   em { color: var(--color-accent); }
-  a { color: var(--color-accent); text-underline-offset: 3px; }
+  /* Underlined: colour alone does not set a link apart from the text around it (WCAG 1.4.1). */
+  a { color: var(--color-accent); text-decoration: underline; text-underline-offset: 3px; }
   :focus-visible { outline: 2px solid var(--color-accent); outline-offset: 2px; }
   ::selection { background: color-mix(in oklab, var(--color-accent) 30%, transparent); }
 }

@@ -430,6 +430,10 @@ SIZE = "RETURN COUNT { () } AS nodes, COUNT { ()-->() } AS relationships"
 # Organisation projects, the people on them, and the skills those projects used. Bounded,
 # because the landing page draws every row it is given.
 
+# The graph view draws a part of a large index; these are what the index holds.
+OVERVIEW_TOTALS = """
+RETURN COUNT { (:Person) } AS people, COUNT { (:Project {scope: 'org'}) } AS projects, COUNT { (:Skill) } AS skills
+"""
 OVERVIEW_WORKED_ON = """
 MATCH (p:Person)-[:WORKED_ON]->(pr:Project {scope: 'org'})
 RETURN p.id AS person, p.name AS personName, pr.id AS project, pr.name AS projectName
@@ -563,6 +567,7 @@ def overview(limit: int) -> dict:
 
     return {
         "people": named(people), "projects": named(projects), "skills": named(skills),
+        "totals": run(OVERVIEW_TOTALS)[0],
         "workedOn": [[r["person"], r["project"]] for r in worked],
         "used": [[r["project"], r["skill"]] for r in used],
         "has": [[r["person"], r["skill"]] for r in has],

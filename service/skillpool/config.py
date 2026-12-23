@@ -22,19 +22,22 @@ CLAUDE_MODEL = os.environ.get("SKILLPOOL_MODEL", "claude-haiku-5-5")
 # differently, so they belong to the model:
 # - search floor: a passage scoring below it is not evidence for a question.
 # - skill floor: how close an unknown skill name must be to a known one to count as the same skill.
+# - text-only floor: the search floor when no skill or project of the question is in the graph.
 EMBEDDERS = {
     # Untuned: no evaluation has been run on these vectors.
-    "openai": ("text-embedding-3-small", 1536, 0.02, 0.65, 0.85),
+    "openai": ("text-embedding-3-small", 1536, 0.02, 0.65, 0.85, 0.65),
     # The first 200M tokens are free per account; the spend counter still counts the list price.
     # Floors measured on the corpus, 2026-11-14. Search: questions nobody can answer peaked at 0.72,
     # resume questions started at 0.755. Skills: real variants ("Postgres", "K8s") scored 0.98 or
     # more, different skills ("COBOL" against "Java") 0.93 or less.
-    "voyage": ("voyage-4-lite", 1024, 0.02, 0.73, 0.96),
+    # Text alone, measured on the 1,000-person corpus, 2026-12-22: 19 tools nobody has scored 0.751
+    # at most (a job title in the same field), 6 questions the documents do answer 0.758 or more.
+    "voyage": ("voyage-4-lite", 1024, 0.02, 0.73, 0.96, 0.755),
 }
 EMBED_PROVIDER = os.environ.get("EMBED_PROVIDER", "voyage")
 if EMBED_PROVIDER not in EMBEDDERS:
     raise RuntimeError(f"EMBED_PROVIDER must be one of {sorted(EMBEDDERS)}, not {EMBED_PROVIDER!r}")
-EMBED_MODEL, EMBED_DIM, PRICE_EMBED, _SEARCH_FLOOR, _SKILL_FLOOR = EMBEDDERS[EMBED_PROVIDER]
+EMBED_MODEL, EMBED_DIM, PRICE_EMBED, _SEARCH_FLOOR, _SKILL_FLOOR, _TEXT_ONLY_FLOOR = EMBEDDERS[EMBED_PROVIDER]
 
 # USD per million tokens, for the spend counter. Update when prices change.
 PRICE_IN, PRICE_OUT = 0.10, 0.50
@@ -88,6 +91,7 @@ MERGE_MARGIN = _float("MERGE_MARGIN", 0.15)
 # Search. The floors come from the embedding model's row above.
 VECTOR_FLOOR = _float("VECTOR_FLOOR", _SEARCH_FLOOR)
 SKILL_VECTOR_FLOOR = _float("SKILL_VECTOR_FLOOR", _SKILL_FLOOR)
+TEXT_ONLY_FLOOR = _float("TEXT_ONLY_FLOOR", _TEXT_ONLY_FLOOR)
 VECTOR_K = 50
 RRF_K = 60
 TOP_PEOPLE = 10

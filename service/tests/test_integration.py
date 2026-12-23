@@ -295,6 +295,9 @@ def test_graph_overview_links_people_to_projects_and_their_skills(corpus, calls)
     # Only links between people and skills that are both in the view.
     assert all(p in name["people"] and s in name["skills"] for p, s in view["has"])
     assert graph.overview(1)["workedOn"] == view["workedOn"][:1]
+    # The counts are of the whole index, whatever part of it the view draws.
+    assert view["totals"]["projects"] == 1 and view["totals"]["people"] >= len(name["people"])
+    assert graph.overview(1)["totals"] == view["totals"]
 
 
 def test_multi_hop_search_finds_a_person_whose_resume_lacks_the_skill(corpus, calls):

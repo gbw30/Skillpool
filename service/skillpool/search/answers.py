@@ -16,12 +16,17 @@ from .retrieve import search
 
 log = logging.getLogger("skillpool.search")
 
+# Raise it with any change to how people are found or ranked: for a week a stored answer would
+# otherwise still show the old ranking.
+_RULES = 2
+
 
 def _key(question: str, mode: str) -> str:
     """A keyed hash, so the stored answers do not hold the questions. It also covers everything
     that shapes an answer besides the documents, so a deploy that changes one asks the model again."""
     same = " ".join(question.casefold().split()).rstrip("?!. ")
-    made_by = (config.CLAUDE_MODEL, config.EMBED_MODEL, query._SYSTEM, synthesize._SYSTEM, mode, same)
+    rules = f"{_RULES} {config.VECTOR_FLOOR} {config.TEXT_ONLY_FLOOR} {config.SKILL_VECTOR_FLOOR}"
+    made_by = (config.CLAUDE_MODEL, config.EMBED_MODEL, query._SYSTEM, synthesize._SYSTEM, rules, mode, same)
     secret = config.require("SERVICE_SIGNING_SECRET").encode()
     return hmac.new(secret, "\0".join(made_by).encode(), hashlib.sha256).hexdigest()
 
