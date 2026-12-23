@@ -1,0 +1,17 @@
+From: Astrid Almeida <astrid.almeida@example.com>
+To: Lucia Amari <lamari31@example.org>
+Date: 2025-01-04
+Subject: Kestrel Checkout Redesign: one risk to watch
+
+Hi Lucia,
+
+One thing on Kestrel Checkout Redesign worries me. We depend on the release checklist, and only Uma Costa knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Best,
+Astrid Almeida
+web engineer, Kestrel Checkout Redesign
+Larkfield

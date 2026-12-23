@@ -1,0 +1,17 @@
+From: Magnus Zamora <magnus.zamora@example.org>
+To: Alice Carvalho <alice.carvalho@example.org>
+Date: 2024-06-22
+Subject: Aurora Badge System: budget question
+
+Hi Alice,
+
+The Aurora Badge System budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the vendor review: twice the hours we planned.
+
+D. Novak and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the laptop inventory?
+
+Thanks,
+Magnus Zamora
+security lead, Aurora Badge System
+Larkfield

@@ -1,0 +1,7 @@
+#dynamo-ethics-training channel, exported 2024-09-08
+
+[09:02] Cyrus Park: quick update: I finished the signature tracker yesterday.
+[09:06] Beatriz Campbell: thanks. the Data Privacy piece for Dynamo Ethics Training is nearly there.
+[09:10] Cyrus Park: Beatriz, can you look at the clause library after that?
+[09:14] Beatriz Campbell: on it.
+[09:18] Ravi Nielsen: reminder that the Dynamo Ethics Training review is on Thursday. Cyrus is presenting.

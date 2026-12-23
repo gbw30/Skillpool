@@ -1,0 +1,8 @@
+#zephyr-shelf-life-study channel, exported 2024-10-04
+
+[09:02] Beatriz Demir: heads up, I am going to be late with the stability report.
+[09:04] Lorenzo Kato: nice. I am still on the Experimental Design part of Zephyr Shelf Life Study.
+[09:06] Beatriz Demir: Lorenzo, can you look at the sample log after that?
+[09:08] Lorenzo Kato: can it wait until tomorrow? I am out this afternoon.
+[09:10] Lorenzo Kato: I used ChemDraw for two years at my last job, so I can take that part.
+[09:12] Goran Diaz: reminder that the Zephyr Shelf Life Study review is on Thursday. Beatriz is presenting.

@@ -1,0 +1,17 @@
+From: Felix Chen <felix.chen@example.org>
+To: oak-quarter-close@larkfield.example
+Date: 2023-02-25
+Subject: Oak Quarter Close kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Oak Quarter Close. This is who is on it.
+
+I am the analyst for Oak Quarter Close.
+Darius Oduya (Senior Accountant) is our finance lead on Oak Quarter Close.
+Darius starts on Oak Quarter Close in 2023-02.
+L. Lopez (Senior Accountant) joins Oak Quarter Close as controller.
+Edgar Dubois (Senior Planning Manager) joins Oak Quarter Close as budget owner.
+
+Thanks,
+Felix

@@ -1,0 +1,7 @@
+#cypress-accessibility-upgrade channel, exported 2023-09-07
+
+[09:02] Harriet Lopez: quick update: I finished the lift inspection yesterday.
+[09:04] Ravi Morales: thanks. the Permit Applications piece for Cypress Accessibility Upgrade is nearly there.
+[09:06] Harriet Lopez: Ravi, can you look at the floor plan after that?
+[09:08] Ravi Morales: yes, will do.
+[09:10] Lena Jimenez: reminder that the Cypress Accessibility Upgrade review is on Thursday. Harriet is presenting.

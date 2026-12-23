@@ -6,5 +6,6 @@ service/.venv/
 corpus/eval/
 service/.cache/
 
-# A larger generated corpus: made again from the seed with corpus/generate.py --people
-corpus-pilot/
+# The 1,000-person corpus is in git, because the hosted demo's "Open source" links read it there.
+# Its evaluation reports and recordings are not.
+corpus-pilot/eval/

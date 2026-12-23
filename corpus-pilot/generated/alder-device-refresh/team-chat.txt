@@ -1,0 +1,8 @@
+#alder-device-refresh channel, exported 2023-10-05
+
+[09:02] Cyrus Sorensen: morning. the patch schedule is done on my side.
+[09:05] Nikhil Goldberg: nice. I am still on the Active Directory part of Alder Device Refresh.
+[09:08] Cyrus Sorensen: Nikhil, can you look at the vendor review after that?
+[09:11] Nikhil Goldberg: on it.
+[09:14] Nikhil Goldberg: I have run CrowdStrike for a whole team before, happy to own it here.
+[09:17] Jonas Shah: reminder that the Alder Device Refresh review is on Thursday. Cyrus is presenting.

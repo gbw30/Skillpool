@@ -1,0 +1,21 @@
+From: Rafael Khoury <rafael.khoury@example.net>
+To: Julia Dang <juliad5@example.org>
+Date: 2025-12-17
+Subject: Tundra Line Changeover: what we decided
+
+Hello Julia,
+
+To confirm what we agreed about Tundra Line Changeover today:
+
+- Ruth Fischer owns the changeover checklist until the end of the project.
+
+- I own the tooling order.
+
+- Nothing changes on the CNC Machining side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Rafael Khoury
+budget owner, Tundra Line Changeover
+Larkfield

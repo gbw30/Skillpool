@@ -1,0 +1,17 @@
+From: Akira Goldberg <akira.goldberg@example.net>
+To: Sergio Almeida <salmeida57@example.org>
+Date: 2025-06-24
+Subject: Mesa Payroll Move: handing over the vendor reconciliation
+
+Hello Sergio,
+
+From Monday, Wanda Contreras takes over the vendor reconciliation on Mesa Payroll Move from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the variance report.
+
+Please copy Wanda Contreras on anything new.
+
+Regards,
+Akira Goldberg
+budget owner, Mesa Payroll Move
+Larkfield

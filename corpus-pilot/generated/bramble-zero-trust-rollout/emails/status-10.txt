@@ -1,0 +1,17 @@
+From: Magnus Zamora <magnus.zamora@example.org>
+To: Theo Varga <tvarga38@example.net>
+Date: 2024-10-20
+Subject: Bramble Zero Trust Rollout: where we are
+
+Hi Theo,
+
+A short update on Bramble Zero Trust Rollout. I finished the patch schedule yesterday, and S. Guerrero is about halfway through the access audit.
+
+The Penetration Testing side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Magnus Zamora
+security reviewer, Bramble Zero Trust Rollout
+Larkfield

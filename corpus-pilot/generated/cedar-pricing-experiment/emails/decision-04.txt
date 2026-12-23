@@ -1,0 +1,21 @@
+From: Emeka Ueda <emekau3@example.org>
+To: Otto Obi <oobi26@example.com>
+Date: 2025-04-18
+Subject: Cedar Pricing Experiment: what we decided
+
+Hello Otto,
+
+To confirm what we agreed about Cedar Pricing Experiment today:
+
+- Wanda Tanaka owns the prototype review until the end of the project.
+
+- I own the findings deck.
+
+- Nothing changes on the Accessibility side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Emeka Ueda
+product lead, Cedar Pricing Experiment
+Larkfield

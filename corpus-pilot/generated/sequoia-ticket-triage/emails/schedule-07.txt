@@ -1,0 +1,15 @@
+From: Martha Schmidt <marthas6@example.com>
+To: Ruth Walker <ruth.walker@example.com>
+Date: 2023-02-20
+Subject: Sequoia Ticket Triage: moving the review
+
+Hi Ruth,
+
+Can we move the Sequoia Ticket Triage review to the afternoon? Olga Moreau is travelling in the morning and should be there.
+
+I would like twenty minutes on the escalation path and the rest on the handoff notes.
+
+Regards,
+Martha Schmidt
+budget owner, Sequoia Ticket Triage
+Larkfield

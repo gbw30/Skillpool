@@ -1,0 +1,17 @@
+From: Hana Ueda <hueda17@example.org>
+To: Milan Ortiz <milan.ortiz@example.net>
+Date: 2023-12-02
+Subject: Elm Brand Refresh: handing over the launch email
+
+Hello Milan,
+
+From Monday, Malik Cohen takes over the launch email on Elm Brand Refresh from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the results report.
+
+Please copy Malik Cohen on anything new.
+
+Thanks,
+Hana Ueda
+content owner, Elm Brand Refresh
+Larkfield

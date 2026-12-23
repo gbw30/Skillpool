@@ -1,0 +1,21 @@
+From: Gabriela Horvat <gabrielah3@example.net>
+To: Gustavo Marino <gmarino59@example.com>
+Date: 2023-01-26
+Subject: Delta Churn Model: what we decided
+
+Hello Gustavo,
+
+To confirm what we agreed about Delta Churn Model today:
+
+- Tamar Molina owns the dashboard review until the end of the project.
+
+- I own the data quality checks.
+
+- Nothing changes on the dbt side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Gabriela Horvat
+data analyst, Delta Churn Model
+Larkfield

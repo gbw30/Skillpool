@@ -1,0 +1,19 @@
+From: Ruth Fischer <ruth.fischer@example.com>
+To: Olga Edwards <olgae4@example.org>
+Date: 2023-07-23
+Subject: Raven Night Shift Launch: comments on the downtime log
+
+Hi Olga,
+
+I read the downtime log for Raven Night Shift Launch. We are close. Two things before it goes out:
+
+1. The Six Sigma section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Greta Greco should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Ruth Fischer
+line lead, Raven Night Shift Launch
+Larkfield

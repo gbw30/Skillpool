@@ -1,0 +1,17 @@
+From: Arjun Takahashi <arjunt3@example.com>
+To: xenon-packaging-trial@larkfield.example
+Date: 2025-06-21
+Subject: Xenon Packaging Trial kickoff: who is doing what
+
+Hi all,
+
+Xenon Packaging Trial starts this month, so here is the team.
+
+I am the maintenance lead for Xenon Packaging Trial.
+Ivanov, Benedikt (Senior Quality Inspector, benedikti1@example.org) will be the process owner for Xenon Packaging Trial.
+N. Ziegler (Production Supervisor) joins Xenon Packaging Trial as line lead.
+Renata Fontaine (Catering Manager, renataf5@example.com) joins Xenon Packaging Trial as food safety owner.
+Farah Torres (Senior Food Safety Specialist, farah.torres@example.org) is our guest services contact on Xenon Packaging Trial.
+
+Thanks,
+Arjun

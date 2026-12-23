@@ -1,0 +1,17 @@
+From: Eleni Cisneros <ecisneros40@example.com>
+To: Diego Novak <diego.novak@example.org>
+Date: 2024-03-10
+Subject: Aurora Badge System: budget question
+
+Hi Diego,
+
+The Aurora Badge System budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the vendor review: twice the hours we planned.
+
+Alice Carvalho and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the incident drill?
+
+Regards,
+Eleni Cisneros
+IT lead, Aurora Badge System
+Larkfield

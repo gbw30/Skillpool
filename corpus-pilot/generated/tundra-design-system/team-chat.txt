@@ -1,0 +1,7 @@
+#tundra-design-system channel, exported 2024-07-23
+
+[09:02] Nasser Zhang: heads up, I am going to be late with the app store submission.
+[09:04] Deepa Amari: thanks. the Swift piece for Tundra Design System is nearly there.
+[09:06] Nasser Zhang: Deepa, can you look at the performance budget after that?
+[09:08] Deepa Amari: yes, will do.
+[09:10] Lucia Phillips: reminder that the Tundra Design System review is on Thursday. Nasser is presenting.

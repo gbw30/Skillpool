@@ -1,0 +1,17 @@
+From: Hana Alvarez <hanaa1@example.com>
+To: nimbus-search-redesign@larkfield.example
+Date: 2023-01-02
+Subject: Nimbus Search Redesign kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Nimbus Search Redesign. This is who is on it.
+
+I am the frontend lead for Nimbus Search Redesign.
+Chidi Murphy (Web Developer) joins Nimbus Search Redesign as QA lead.
+Lambert, Lena (Mobile Developer) joins Nimbus Search Redesign as web engineer.
+Agnes Wojcik (Frontend Engineer) will be the mobile engineer for Nimbus Search Redesign.
+Katarina Nkosi (Senior Site Reliability Engineer) is our tech lead on Nimbus Search Redesign.
+
+Thanks,
+Hana

@@ -1,0 +1,15 @@
+From: Dmitri Dang <ddang93@example.com>
+To: Diego Adeyemi <diegoa3@example.net>
+Date: 2025-02-12
+Subject: Atlas Migration: a favor
+
+Hi Diego,
+
+Could you spare an hour for Atlas Migration this week? Ngozi Shah is putting together the on-call handover and would value your view.
+
+No preparation needed. Ngozi Shah will bring a draft.
+
+Regards,
+Dmitri Dang
+people lead, Atlas Migration
+Larkfield

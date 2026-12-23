@@ -1,0 +1,19 @@
+From: Deepa Schneider <deepas9@example.com>
+To: Pablo Silva <pablo.silva@example.com>
+Date: 2024-01-09
+Subject: Sage Phone Line Upgrade: comments on the help article backlog
+
+Hi Pablo,
+
+I read the help article backlog for Sage Phone Line Upgrade. We are close. Two things before it goes out:
+
+1. The Zendesk section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Petra Fischer should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Deepa Schneider
+support lead, Sage Phone Line Upgrade
+Larkfield

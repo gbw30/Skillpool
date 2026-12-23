@@ -1,0 +1,17 @@
+From: Karim Gupta <kgupta15@example.net>
+To: Paolo Zamora <paoloz4@example.org>
+Date: 2023-01-16
+Subject: Tamarack Escalation Playbook: closing out
+
+Hello Paolo,
+
+We are nearly done with Tamarack Escalation Playbook. What is left is the handoff notes, which A. Lindberg will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Thanks,
+Karim Gupta
+documentation owner, Tamarack Escalation Playbook
+Larkfield

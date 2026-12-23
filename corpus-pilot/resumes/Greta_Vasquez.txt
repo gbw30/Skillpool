@@ -1,0 +1,20 @@
+Greta Vasquez
+greta.vasquez@example.org
+
+I'm a Data Analyst based in Recife.
+
+Where I've worked
+
+I joined Larkspur Foods in 2023 as a Data Analyst. I cut a nightly job from four hours to forty minutes by rewriting it with SQL. I took over a stalled project and delivered it within a quarter.
+
+I joined Quillon Software in 2021 as a Data Analyst and stayed until 2023. I built the pipelines that feed the company's weekly reporting, mostly in SQL. I mentored two junior colleagues through their first year. I trained and shipped a forecasting model that the finance team still uses.
+
+I joined Pinebridge Health in 2017 as a Machine Learning Engineer and stayed until 2021. I wrote the documentation new joiners still start with. I turned loose questions from other teams into dashboards people trust, using BigQuery.
+
+What I'm good at
+
+I'd call myself an expert in SQL. I'm advanced in BigQuery and Python. I'm at an intermediate level in dbt. I'm a beginner in Tableau and Looker.
+
+Education
+
+I studied Statistics at Northfield Polytechnic (BSc, 2014).

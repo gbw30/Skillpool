@@ -1,0 +1,8 @@
+#vertex-reporting-pipeline channel, exported 2025-11-26
+
+[09:02] Layla Singh: heads up, I am going to be late with the model evaluation.
+[09:05] Astrid Ferrari: nice. I am still on the Looker part of Vertex Reporting Pipeline.
+[09:08] Layla Singh: Astrid, can you look at the dashboard review after that?
+[09:11] Astrid Ferrari: on it.
+[09:14] Layla Singh: I used Databricks for two years at my last job, so I can take that part.
+[09:17] Daniel Lopez: reminder that the Vertex Reporting Pipeline review is on Thursday. Layla is presenting.

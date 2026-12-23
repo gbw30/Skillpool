@@ -1,0 +1,7 @@
+#ember-api-gateway channel, exported 2025-10-14
+
+[09:02] Hassan Torres: does anyone have the latest copy of the load test plan?
+[09:06] Noah Lindberg: thanks. the Docker piece for Ember API Gateway is nearly there.
+[09:10] Hassan Torres: Noah, can you look at the capacity forecast after that?
+[09:14] Noah Lindberg: can it wait until tomorrow? I am out this afternoon.
+[09:18] Anders Adeyemi: reminder that the Ember API Gateway review is on Thursday. Hassan is presenting.

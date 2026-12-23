@@ -1,0 +1,17 @@
+From: Dmitri Dang <ddang93@example.com>
+To: Noah Lindberg <noah.lindberg@example.net>
+Date: 2025-04-09
+Subject: Atlas Migration: where we are
+
+Hi Noah,
+
+A short update on Atlas Migration. I finished the rollback runbook yesterday, and N. Shah is about halfway through the capacity forecast.
+
+The Go side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Regards,
+Dmitri Dang
+people lead, Atlas Migration
+Larkfield

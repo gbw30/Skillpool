@@ -1,0 +1,17 @@
+From: Olga Edwards <olgae4@example.org>
+To: raven-night-shift-launch@larkfield.example
+Date: 2023-02-10
+Subject: Raven Night Shift Launch kickoff: who is doing what
+
+Hi all,
+
+Raven Night Shift Launch starts this month, so here is the team.
+
+I am the process owner for Raven Night Shift Launch.
+Camille Torres (Senior Process Engineer) joins Raven Night Shift Launch as quality lead.
+Ruth Fischer (Senior Maintenance Technician, ruth.fischer@example.com) is our line lead on Raven Night Shift Launch.
+Greta Greco (Senior Maintenance Technician) will be the maintenance lead for Raven Night Shift Launch.
+G. Castillo (Senior Video Producer) will be the community contact for Raven Night Shift Launch.
+
+Thanks,
+Olga

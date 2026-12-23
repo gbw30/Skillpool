@@ -1,0 +1,17 @@
+From: Mira Hernandez <mirah3@example.net>
+To: Harriet Lopez <hlopez33@example.net>
+Date: 2023-06-21
+Subject: Cypress Accessibility Upgrade: where we are
+
+Hi Harriet,
+
+A short update on Cypress Accessibility Upgrade. I finished the floor plan yesterday, and Lena Jimenez is about halfway through the punch list.
+
+The Blueprint Reading side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Regards,
+Mira Hernandez
+release manager, Cypress Accessibility Upgrade
+Larkfield

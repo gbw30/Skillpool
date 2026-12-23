@@ -1,0 +1,15 @@
+From: Ngozi Bianchi <nbianchi83@example.org>
+To: Ahmed Shah <ahmeds7@example.org>
+Date: 2023-02-12
+Subject: Wren Contract Overhaul: a favor
+
+Hi Ahmed,
+
+Could you spare an hour for Wren Contract Overhaul this week? Ivan Toure is putting together the risk memo and would value your view.
+
+No preparation needed. Ivan Toure will bring a draft.
+
+Regards,
+Ngozi Bianchi
+contract reviewer, Wren Contract Overhaul
+Larkfield

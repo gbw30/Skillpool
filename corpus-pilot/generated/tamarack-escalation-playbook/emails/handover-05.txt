@@ -1,0 +1,17 @@
+From: Adrian Lindberg <adrian.lindberg@example.net>
+To: Paolo Zamora <paoloz4@example.org>
+Date: 2023-05-17
+Subject: Tamarack Escalation Playbook: handing over the help article backlog
+
+Hello Paolo,
+
+From Monday, Quentin Jensen takes over the help article backlog on Tamarack Escalation Playbook from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the satisfaction survey.
+
+Please copy Quentin Jensen on anything new.
+
+Regards,
+Adrian Lindberg
+success manager, Tamarack Escalation Playbook
+Larkfield

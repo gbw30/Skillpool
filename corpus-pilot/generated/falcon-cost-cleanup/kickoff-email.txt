@@ -1,0 +1,17 @@
+From: Amara Baker <amara.baker@example.com>
+To: falcon-cost-cleanup@larkfield.example
+Date: 2024-05-17
+Subject: Falcon Cost Cleanup kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Falcon Cost Cleanup. This is who is on it.
+
+I am the release manager for Falcon Cost Cleanup.
+Lucia Silva (Platform Engineer) is our backend engineer on Falcon Cost Cleanup.
+Hassan Torres (Backend Engineer) joins Falcon Cost Cleanup as tech lead.
+Hassan starts on Falcon Cost Cleanup in 2024-05.
+Ursula Kumar (Contract Corporate Counsel, ursula.kumar@halvorsen.example) from Halvorsen Consulting will be the contract reviewer for Falcon Cost Cleanup.
+
+Thanks,
+Amara

@@ -1,0 +1,21 @@
+From: Beatriz Demir <bdemir43@example.org>
+To: Lorenzo Kato <lkato61@example.com>
+Date: 2024-04-13
+Subject: Zephyr Shelf Life Study: what we decided
+
+Hello Lorenzo,
+
+To confirm what we agreed about Zephyr Shelf Life Study today:
+
+- G. Wang owns the stability report until the end of the project.
+
+- I own the sample log.
+
+- Nothing changes on the Experimental Design side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Beatriz Demir
+sample coordinator, Zephyr Shelf Life Study
+Larkfield

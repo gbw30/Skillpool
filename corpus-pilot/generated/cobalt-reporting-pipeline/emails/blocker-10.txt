@@ -1,0 +1,17 @@
+From: Wei Nielsen <wei.nielsen@example.net>
+To: Marcus Pereira <marcusp3@example.com>
+Date: 2024-05-19
+Subject: Cobalt Reporting Pipeline: stuck on the data backfill
+
+Hi Marcus,
+
+I am blocked on the data backfill for Cobalt Reporting Pipeline. I need a decision from you before Thursday, or we lose the week.
+
+Salma Larsen has the background if you want a second opinion.
+
+The choice is between waiting for the full numbers and going ahead with what we have. I would go ahead.
+
+Best,
+Wei Nielsen
+data analyst, Cobalt Reporting Pipeline
+Larkfield

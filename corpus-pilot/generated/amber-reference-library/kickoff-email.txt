@@ -1,0 +1,16 @@
+From: Lena Rao <lrao61@example.net>
+To: amber-reference-library@larkfield.example
+Date: 2025-03-19
+Subject: Amber Reference Library kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Amber Reference Library. This is who is on it.
+
+I am the principal investigator for Amber Reference Library.
+andrel2@example.org (Microbiologist) joins Amber Reference Library as bench lead.
+A. Rivera (Senior Research Scientist, alicer4@example.net) is our sample coordinator on Amber Reference Library.
+Brennan, Sana (Frontend Engineer, sbrennan59@example.com) will be the web engineer for Amber Reference Library.
+
+Thanks,
+Lena

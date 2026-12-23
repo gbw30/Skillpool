@@ -1,0 +1,17 @@
+From: Aisha Oduya <aoduya36@example.org>
+To: Paolo Park <ppark60@example.com>
+Date: 2023-11-23
+Subject: Onyx Offline Mode: handing over the performance budget
+
+Hello Paolo,
+
+From Monday, Linh Baker takes over the performance budget on Onyx Offline Mode from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the accessibility pass.
+
+Please copy Linh Baker on anything new.
+
+Thanks,
+Aisha Oduya
+budget owner, Onyx Offline Mode
+Larkfield

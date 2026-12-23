@@ -1,0 +1,21 @@
+From: Bruno Haddad <bruno.haddad@example.com>
+To: Elena Olsen <eolsen40@example.org>
+Date: 2023-10-15
+Subject: Lumen Mobile Relaunch: what we decided
+
+Hello Elena,
+
+To confirm what we agreed about Lumen Mobile Relaunch today:
+
+- Lena Lambert owns the performance budget until the end of the project.
+
+- I own the release checklist.
+
+- Nothing changes on the React side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Bruno Haddad
+frontend lead, Lumen Mobile Relaunch
+Larkfield

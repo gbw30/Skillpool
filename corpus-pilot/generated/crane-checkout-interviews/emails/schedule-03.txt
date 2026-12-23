@@ -1,0 +1,15 @@
+From: Theo Baker <theo.baker@example.org>
+To: Anika Vasquez <anika.vasquez@example.com>
+Date: 2024-03-15
+Subject: Crane Checkout Interviews: moving the review
+
+Hi Anika,
+
+Can we move the Crane Checkout Interviews review to the afternoon? Hiroshi Olsen is travelling in the morning and should be there.
+
+I would like twenty minutes on the prototype review and the rest on the findings deck.
+
+Thanks,
+Theo Baker
+researcher, Crane Checkout Interviews
+Larkfield

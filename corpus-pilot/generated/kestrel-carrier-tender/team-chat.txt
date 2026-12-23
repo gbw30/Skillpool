@@ -1,0 +1,7 @@
+#kestrel-carrier-tender channel, exported 2023-07-23
+
+[09:02] Milan Ziegler: does anyone have the latest copy of the slotting plan?
+[09:05] Sana Fujita: thanks. the Inventory Management piece for Kestrel Carrier Tender is nearly there.
+[09:08] Milan Ziegler: Sana, can you look at the carrier scorecard after that?
+[09:11] Sana Fujita: yes, will do.
+[09:14] Boris Obi: reminder that the Kestrel Carrier Tender review is on Thursday. Milan is presenting.

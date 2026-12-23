@@ -1,0 +1,17 @@
+From: Tamar Molina <tamarm8@example.org>
+To: Gustavo Marino <gmarino59@example.com>
+Date: 2023-06-11
+Subject: Delta Churn Model: budget question
+
+Hi Gustavo,
+
+The Delta Churn Model budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the data backfill: twice the hours we planned.
+
+Gabriela Horvat and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the metric definitions?
+
+Best,
+Tamar Molina
+analytics engineer, Delta Churn Model
+Larkfield

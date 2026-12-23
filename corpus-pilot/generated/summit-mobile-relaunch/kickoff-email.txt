@@ -1,0 +1,18 @@
+From: Diego Novak <diego.novak@example.org>
+To: summit-mobile-relaunch@larkfield.example
+Date: 2025-01-24
+Subject: Summit Mobile Relaunch kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Summit Mobile Relaunch. This is who is on it.
+
+I am the web engineer for Summit Mobile Relaunch.
+Gustavo Fontaine (Frontend Engineer, gfontaine42@example.org) joins Summit Mobile Relaunch as QA lead.
+A. Almeida (Full Stack Developer, astrid.almeida@example.com) joins Summit Mobile Relaunch as frontend lead.
+G. Ibarra (Controller) joins Summit Mobile Relaunch as finance lead.
+Lena Lopez (Senior Accountant, llopez67@example.org) will be the budget owner for Summit Mobile Relaunch.
+Lena starts on Summit Mobile Relaunch in 2025-01.
+
+Thanks,
+Diego

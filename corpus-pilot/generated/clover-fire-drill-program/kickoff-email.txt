@@ -1,0 +1,16 @@
+From: Ingrid Nair <ingridn7@example.org>
+To: clover-fire-drill-program@larkfield.example
+Date: 2023-04-18
+Subject: Clover Fire Drill Program kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Clover Fire Drill Program. This is who is on it.
+
+I am the safety lead for Clover Fire Drill Program.
+Arjun Popescu (Safety Officer) joins Clover Fire Drill Program as clinical lead.
+Felix Andersson (Senior Industrial Hygienist, fandersson76@example.net) joins Clover Fire Drill Program as site contact.
+Felix starts on Clover Fire Drill Program in 2023-04.
+
+Thanks,
+Ingrid

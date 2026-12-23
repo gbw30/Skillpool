@@ -1,0 +1,16 @@
+From: Hiroshi Yusupov <hiroshi.yusupov@example.org>
+To: horizon-solar-rollout@larkfield.example
+Date: 2025-02-25
+Subject: Horizon Solar Rollout kickoff: who is doing what
+
+Hi all,
+
+Horizon Solar Rollout starts this month, so here is the team.
+
+I am the energy analyst for Horizon Solar Rollout.
+Stefan Bauer (Sustainability Analyst) is our sustainability lead on Horizon Solar Rollout.
+Adrian Sharma (Senior Carbon Accounting Specialist, adrian.sharma@example.com) will be the field lead for Horizon Solar Rollout.
+Hiroshi Fischer (Carbon Accounting Specialist) joins Horizon Solar Rollout as reporting owner.
+
+Thanks,
+Hiroshi Yusupov

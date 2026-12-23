@@ -1,0 +1,15 @@
+From: Ngozi Tanaka <ngozit6@example.net>
+To: basalt-access-review@larkfield.example
+Date: 2025-04-26
+Subject: Basalt Access Review kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Basalt Access Review. This is who is on it.
+
+I am the security lead for Basalt Access Review.
+Williams, Alice (Senior Security Analyst) is our security reviewer on Basalt Access Review.
+Bianchi, Lorenzo (Security Engineer) joins Basalt Access Review as compliance contact.
+
+Thanks,
+Ngozi

@@ -1,0 +1,16 @@
+From: Tamar Molina <tamarm8@example.org>
+To: delta-churn-model@larkfield.example
+Date: 2023-03-03
+Subject: Delta Churn Model kickoff: who is doing what
+
+Hi all,
+
+Delta Churn Model starts this month, so here is the team.
+
+I am the analytics engineer for Delta Churn Model.
+G. Marino (Data Engineer) joins Delta Churn Model as data lead.
+Gabriela Horvat (Machine Learning Engineer) is our data analyst on Delta Churn Model.
+akiran7@example.com (Translator) joins Delta Churn Model as community contact.
+
+Thanks,
+Tamar

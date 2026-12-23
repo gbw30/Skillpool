@@ -1,0 +1,17 @@
+From: Amara Baker <amara.baker@example.com>
+To: Lucia Silva <lsilva95@example.net>
+Date: 2024-09-19
+Subject: Falcon Cost Cleanup: budget question
+
+Hi Lucia,
+
+The Falcon Cost Cleanup budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the rollback runbook: twice the hours we planned.
+
+H. Torres and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the cutover checklist?
+
+Best,
+Amara Baker
+release manager, Falcon Cost Cleanup
+Larkfield

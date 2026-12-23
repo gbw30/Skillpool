@@ -1,0 +1,22 @@
+Darius Andersson
+darius.andersson@example.net
+
+I'm a Data Analyst based in Denver.
+
+Where I've worked
+
+I joined Emberline Retail in 2020 as a Data Analyst. I trained and shipped a forecasting model that the finance team still uses. I mentored two junior colleagues through their first year.
+
+I joined Halcyon Freight in 2016 as a Data Analyst and stayed until 2020. I cut a nightly job from four hours to forty minutes by rewriting it with Excel. I handled a key vendor relationship and renegotiated the contract. I turned loose questions from other teams into dashboards people trust, using Python.
+
+What I'm good at
+
+I'm advanced in Python, Excel and dbt. I'm at an intermediate level in PyTorch and Looker.
+
+Education
+
+I studied Statistics at University of Westmarch (BSc, 2013).
+
+On the side
+
+Mapstack: a side project I built in my own time.

@@ -1,0 +1,15 @@
+From: Victor Romano <victorr7@example.org>
+To: indigo-line-changeover@larkfield.example
+Date: 2025-01-17
+Subject: Indigo Line Changeover kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Indigo Line Changeover. This is who is on it.
+
+I am the process owner for Indigo Line Changeover.
+Yusra Edwards (Production Supervisor) joins Indigo Line Changeover as quality lead.
+H. Sharma (Process Engineer) joins Indigo Line Changeover as line lead.
+
+Thanks,
+Victor Romano

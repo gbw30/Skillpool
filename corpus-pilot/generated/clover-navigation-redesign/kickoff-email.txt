@@ -1,0 +1,18 @@
+From: Layla Cisneros <lcisneros58@example.com>
+To: clover-navigation-redesign@larkfield.example
+Date: 2025-01-13
+Subject: Clover Navigation Redesign kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Clover Navigation Redesign. This is who is on it.
+
+I am the product lead for Clover Navigation Redesign.
+B. Haddad (UX Researcher, biancah6@example.org) is our product analyst on Clover Navigation Redesign.
+Papadakis, Isaac (Senior Product Manager) joins Clover Navigation Redesign as design lead.
+K. Singh (Product Manager, kamala.singh@example.com) joins Clover Navigation Redesign as researcher.
+I. Bauer (Warehouse Manager) will be the buyer for Clover Navigation Redesign.
+Olga Schmidt (Demand Planner) is our logistics lead on Clover Navigation Redesign.
+
+Thanks,
+Layla

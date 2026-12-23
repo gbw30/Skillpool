@@ -1,0 +1,17 @@
+From: Karim Gupta <kgupta15@example.net>
+To: Priya Navarro <priyan5@example.net>
+Date: 2023-07-01
+Subject: Tamarack Escalation Playbook: handing over the help article backlog
+
+Hello Priya,
+
+From Monday, Paolo Zamora takes over the help article backlog on Tamarack Escalation Playbook from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the handoff notes.
+
+Please copy Paolo Zamora on anything new.
+
+Regards,
+Karim Gupta
+documentation owner, Tamarack Escalation Playbook
+Larkfield

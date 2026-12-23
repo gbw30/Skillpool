@@ -1,0 +1,19 @@
+Gabriela Horvat
+gabrielah3@example.net
+
+I'm a Machine Learning Engineer based in Austin.
+
+Where I've worked
+
+I joined Mistral Telecom in 2022 as a Machine Learning Engineer. I turned loose questions from other teams into dashboards people trust, using Looker. I took over a stalled project and delivered it within a quarter.
+
+I joined Obsidian Games in 2018 as a Junior Machine Learning Engineer and stayed until 2022. I trained and shipped a forecasting model that the finance team still uses. I worked with three other departments on a company-wide deadline and hit it. I cut a nightly job from four hours to forty minutes by rewriting it with Tableau.
+
+What I'm good at
+
+I'd call myself an expert in Looker. I'm advanced in Tableau. I'm at an intermediate level in BigQuery and PyTorch. I'm a beginner in SQL.
+
+Education
+
+I studied Statistics at University of Westmarch (BSc, 2016).
+I also hold the Six Sigma Green Belt.

@@ -1,0 +1,15 @@
+From: Nadia Silva <nadias2@example.com>
+To: Helena Tran <helenat9@example.com>
+Date: 2025-05-01
+Subject: Eagle Navigation Redesign: moving the review
+
+Hi Helena,
+
+Can we move the Eagle Navigation Redesign review to the afternoon? Hiroshi Olsen is travelling in the morning and should be there.
+
+I would like twenty minutes on the experiment plan and the rest on the prototype review.
+
+Regards,
+Nadia Silva
+product lead, Eagle Navigation Redesign
+Larkfield

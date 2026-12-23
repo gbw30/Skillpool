@@ -1,0 +1,7 @@
+#orchid-expense-cleanup channel, exported 2024-10-04
+
+[09:02] Nikhil Goldberg: heads up, I am going to be late with the vendor reconciliation.
+[09:04] Irina Mazur: nice. I am still on the Financial Modeling part of Orchid Expense Cleanup.
+[09:06] Nikhil Goldberg: Irina, can you look at the budget template after that?
+[09:08] Irina Mazur: sure, after lunch.
+[09:10] Anton Park: reminder that the Orchid Expense Cleanup review is on Thursday. Nikhil is presenting.

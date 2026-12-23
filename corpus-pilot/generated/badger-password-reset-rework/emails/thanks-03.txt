@@ -1,0 +1,17 @@
+From: Arjun Castillo <arjun.castillo@example.com>
+To: Marco Keller <marco.keller@example.com>
+Date: 2025-03-08
+Subject: Badger Password Reset Rework: thank you
+
+Dear Marco,
+
+Thank you for the patch schedule last week. It got Badger Password Reset Rework over the hardest part.
+
+Simone Guerrero told me how late you stayed. Please take Friday afternoon off.
+
+I have said the same to your manager.
+
+Regards,
+Arjun Castillo
+quality lead, Badger Password Reset Rework
+Larkfield

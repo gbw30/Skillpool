@@ -1,0 +1,7 @@
+#xenon-packaging-trial channel, exported 2025-09-01
+
+[09:02] Nikhil Ziegler: heads up, I am going to be late with the changeover checklist.
+[09:06] Benedikt Ivanov: thanks. the Preventive Maintenance piece for Xenon Packaging Trial is nearly there.
+[09:10] Nikhil Ziegler: Benedikt, can you look at the first article inspection after that?
+[09:14] Benedikt Ivanov: on it.
+[09:18] Renata Fontaine: reminder that the Xenon Packaging Trial review is on Thursday. Nikhil is presenting.

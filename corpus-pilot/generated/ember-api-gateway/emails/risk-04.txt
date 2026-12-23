@@ -1,0 +1,17 @@
+From: Noah Lindberg <noah.lindberg@example.net>
+To: Hassan Torres <hassan.torres@example.net>
+Date: 2025-09-02
+Subject: Ember API Gateway: one risk to watch
+
+Hi Hassan,
+
+One thing on Ember API Gateway worries me. We depend on the rollback runbook, and only Anders Adeyemi knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Best,
+Noah Lindberg
+release manager, Ember API Gateway
+Larkfield

@@ -1,0 +1,7 @@
+#wren-contract-overhaul channel, exported 2023-07-07
+
+[09:02] Liam Adeyemi: quick update: I finished the policy draft yesterday.
+[09:06] Ngozi Bianchi: nice. I am still on the Policy Writing part of Wren Contract Overhaul.
+[09:10] Liam Adeyemi: Ngozi, can you look at the clause library after that?
+[09:14] Ngozi Bianchi: yes, will do.
+[09:18] Ivan Toure: reminder that the Wren Contract Overhaul review is on Thursday. Liam is presenting.

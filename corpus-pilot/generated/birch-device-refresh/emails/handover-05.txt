@@ -1,0 +1,17 @@
+From: Zanele Baker <zbaker17@example.com>
+To: Mei Yusupov <myusupov55@example.org>
+Date: 2023-12-14
+Subject: Birch Device Refresh: handing over the vendor review
+
+Hello Mei,
+
+From Monday, Marco Keller takes over the vendor review on Birch Device Refresh from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the laptop inventory.
+
+Please copy Marco Keller on anything new.
+
+Best,
+Zanele Baker
+community contact, Birch Device Refresh
+Larkfield

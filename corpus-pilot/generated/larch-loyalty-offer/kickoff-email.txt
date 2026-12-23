@@ -1,0 +1,18 @@
+From: Camille Fernandez <camille.fernandez@example.org>
+To: larch-loyalty-offer@larkfield.example
+Date: 2023-04-02
+Subject: Larch Loyalty Offer kickoff: who is doing what
+
+Hi all,
+
+Larch Loyalty Offer starts this month, so here is the team.
+
+I am the operations analyst for Larch Loyalty Offer.
+Rosa Shah (Senior Account Executive) is our sales engineer on Larch Loyalty Offer.
+Rosa starts on Larch Loyalty Offer in 2023-04.
+esther.ito@example.com (Senior Account Executive) will be the partner manager for Larch Loyalty Offer.
+Demir, Renata (Senior Sales Engineer) is our deal lead on Larch Loyalty Offer.
+Simone Martins (Support Engineer, smartins95@example.net) will be the escalation owner for Larch Loyalty Offer.
+
+Thanks,
+Camille

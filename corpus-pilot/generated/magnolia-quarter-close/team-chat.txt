@@ -1,0 +1,7 @@
+#magnolia-quarter-close channel, exported 2023-11-22
+
+[09:02] Ruth Dang: quick update: I finished the vendor reconciliation yesterday.
+[09:05] Gareth Carvalho: thanks. the Accounts Payable piece for Magnolia Quarter Close is nearly there.
+[09:08] Ruth Dang: Gareth, can you look at the board numbers after that?
+[09:11] Gareth Carvalho: on it.
+[09:14] Liam Reyes: reminder that the Magnolia Quarter Close review is on Thursday. Ruth is presenting.

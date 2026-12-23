@@ -1,0 +1,18 @@
+From: Anika Zhang <azhang18@example.org>
+To: hazel-website-relaunch@larkfield.example
+Date: 2024-01-14
+Subject: Hazel Website Relaunch kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Hazel Website Relaunch. This is who is on it.
+
+I am the campaign lead for Hazel Website Relaunch.
+Mira Kovacs (Content Strategist) is our marketing analyst on Hazel Website Relaunch.
+Lars Marino (Content Strategist, larsm8@example.org) joins Hazel Website Relaunch as content owner.
+Anders Zamora (Content Strategist) is our designer on Hazel Website Relaunch.
+Pablo Ivanov (Technical Writer, pabloi9@example.com) is our documentation owner on Hazel Website Relaunch.
+Pablo starts on Hazel Website Relaunch in 2024-01.
+
+Thanks,
+Anika

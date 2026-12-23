@@ -1,0 +1,7 @@
+#dynamo-disaster-recovery-test channel, exported 2023-08-26
+
+[09:02] Ngozi Shah: quick update: I finished the load test plan yesterday.
+[09:06] Jasmine Ozturk: thanks. the Linux piece for Dynamo Disaster Recovery Test is nearly there.
+[09:10] Ngozi Shah: Jasmine, can you look at the on-call handover after that?
+[09:14] Jasmine Ozturk: yes, will do.
+[09:18] Aisha Chen: reminder that the Dynamo Disaster Recovery Test review is on Thursday. Ngozi is presenting.

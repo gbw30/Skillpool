@@ -1,0 +1,19 @@
+From: Simone Guerrero <simone.guerrero@example.net>
+To: Marco Keller <marco.keller@example.com>
+Date: 2025-10-09
+Subject: Badger Password Reset Rework: comments on the patch schedule
+
+Hi Marco,
+
+I read the patch schedule for Badger Password Reset Rework. We are close. Two things before it goes out:
+
+1. The Linux section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. L. Singh should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Simone Guerrero
+IT lead, Badger Password Reset Rework
+Larkfield

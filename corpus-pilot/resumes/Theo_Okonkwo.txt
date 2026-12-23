@@ -1,0 +1,18 @@
+Theo Okonkwo
+tokonkwo26@example.net
+
+I'm a Senior Security Engineer based in Leeds.
+
+Where I've worked
+
+I joined Stonebridge Capital in 2023 as a Senior Security Engineer. I closed out an external audit with no major findings. I presented quarterly results to the leadership team.
+
+I joined Ironbark Systems in 2020 as an IT Administrator and stayed until 2023. I automated account cleanup and removed hundreds of stale logins, drawing on Penetration Testing. I wrote the documentation new joiners still start with.
+
+What I'm good at
+
+I'd call myself an expert in Active Directory. I'm advanced in Vulnerability Management. I'm at an intermediate level in Okta and Linux. I'm a beginner in Penetration Testing.
+
+Education
+
+I studied Information Security at Cedar Valley College (MSc, 2017).

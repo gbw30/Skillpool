@@ -1,0 +1,22 @@
+Tamar Molina
+tamarm8@example.org
+
+I'm a Machine Learning Engineer based in Austin.
+
+Where I've worked
+
+I joined Mistral Telecom in 2022 as a Machine Learning Engineer. I built the pipelines that feed the company's weekly reporting, mostly in BigQuery. I handled a key vendor relationship and renegotiated the contract. I turned loose questions from other teams into dashboards people trust, using Looker.
+
+I joined Tallgrass Bank in 2020 as a Machine Learning Engineer and stayed until 2022. I took over a stalled project and delivered it within a quarter. I trained and shipped a forecasting model that the finance team still uses. I wrote the documentation new joiners still start with.
+
+What I'm good at
+
+I'm advanced in BigQuery. I'm at an intermediate level in Looker and Tableau. I'm a beginner in dbt, PyTorch, pandas and Excel.
+
+Education
+
+I studied Statistics at Harborview University (BSc, 2016).
+
+On the side
+
+Mapstack: a side project I built in my own time.

@@ -1,0 +1,22 @@
+Tomas Nakamura
+tomasn6@example.com
+
+I'm a Research Scientist based in Austin.
+
+Where I've worked
+
+I joined Northgate Logistics in 2023 as a Research Scientist. I shortened sample turnaround from nine days to four, relying on MATLAB. I worked with three other departments on a company-wide deadline and hit it. I published four papers, two as first author, on results from Statistical Analysis.
+
+I joined Larkspur Foods in 2020 as a Laboratory Technician and stayed until 2023. I handled a key vendor relationship and renegotiated the contract. I supervised two graduate interns through their first projects.
+
+What I'm good at
+
+I'd call myself an expert in Cell Culture and Statistical Analysis. I'm at an intermediate level in MATLAB, Microscopy, Experimental Design, Redis and Procurement. I'm a beginner in Chromatography.
+
+Education
+
+I studied Biochemistry at Riverton State University (BA, 2018).
+
+On the side
+
+Capstone Project: a side project I built in my own time.

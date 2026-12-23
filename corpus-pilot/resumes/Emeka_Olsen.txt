@@ -1,0 +1,25 @@
+Emeka Olsen
+eolsen41@example.org
+
+I'm a Senior Security Analyst based in Pune.
+
+Where I've worked
+
+I joined Quillon Software in 2019 as a Senior Security Analyst. I looked after Penetration Testing for a company of two thousand people. I presented quarterly results to the leadership team.
+
+I joined Larkspur Foods in 2015 as a Security Analyst and stayed until 2019. I closed out an external audit with no major findings. I handled a key vendor relationship and renegotiated the contract. I automated account cleanup and removed hundreds of stale logins, drawing on Wireshark.
+
+I joined Tallgrass Bank in 2012 as a Systems Administrator and stayed until 2015. I took over a stalled project and delivered it within a quarter. I led the response to a phishing incident and wrote the playbook that followed.
+
+What I'm good at
+
+I'd call myself an expert in AWS. I'm advanced in Linux, Wireshark and Customs Clearance. I'm at an intermediate level in Active Directory, Penetration Testing and Okta. I'm a beginner in Vulnerability Management.
+
+Education
+
+I studied Information Security at Northfield Polytechnic (BSc, 2008).
+I also hold the CISSP.
+
+On the side
+
+Portfolio Site: a side project I built in my own time.

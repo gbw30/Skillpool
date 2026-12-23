@@ -1,0 +1,21 @@
+From: Nikhil Andersson <nikhila6@example.net>
+To: Tomas Nakamura <tomasn6@example.com>
+Date: 2024-06-04
+Subject: Cobalt Lab Accreditation: what we decided
+
+Hello Tomas,
+
+To confirm what we agreed about Cobalt Lab Accreditation today:
+
+- Mariam Shapiro owns the sample log until the end of the project.
+
+- I own the protocol revision.
+
+- Nothing changes on the Microscopy side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Nikhil Andersson
+method reviewer, Cobalt Lab Accreditation
+Larkfield

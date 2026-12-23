@@ -1,0 +1,16 @@
+From: Rosa Valdez <rosa.valdez@example.org>
+To: jade-renewal-drive@larkfield.example
+Date: 2025-06-08
+Subject: Jade Renewal Drive kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Jade Renewal Drive. This is who is on it.
+
+I am the partner manager for Jade Renewal Drive.
+Camille Sorensen (Partnerships Manager, csorensen84@example.com) joins Jade Renewal Drive as operations analyst.
+Jonas Lopez (Sales Engineer, jlopez55@example.com) will be the sales engineer for Jade Renewal Drive.
+Beatriz Bergman (Senior Quality Inspector, bbergman63@example.net) joins Jade Renewal Drive as quality lead.
+
+Thanks,
+Rosa

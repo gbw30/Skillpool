@@ -1,0 +1,7 @@
+#nimbus-port-delay-response channel, exported 2023-07-25
+
+[09:02] Benedikt Murphy: quick update: I finished the stock count yesterday.
+[09:04] Yusuf Rao: thanks. the Warehouse Operations piece for Nimbus Port Delay Response is nearly there.
+[09:06] Benedikt Murphy: Yusuf, can you look at the stock count after that?
+[09:08] Yusuf Rao: yes, will do.
+[09:10] Maria Varga: reminder that the Nimbus Port Delay Response review is on Thursday. Benedikt is presenting.

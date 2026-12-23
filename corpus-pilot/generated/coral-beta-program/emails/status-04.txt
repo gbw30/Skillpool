@@ -1,0 +1,17 @@
+From: Kofi Cohen <kcohen93@example.com>
+To: Jonas Larsen <jonas.larsen@example.com>
+Date: 2025-03-16
+Subject: Coral Beta Program: where we are
+
+Hi Jonas,
+
+A short update on Coral Beta Program. I finished the roadmap update yesterday, and Boris Olsen is about halfway through the prototype review.
+
+The Jira side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Regards,
+Kofi Cohen
+product analyst, Coral Beta Program
+Larkfield

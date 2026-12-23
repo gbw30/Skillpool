@@ -1,0 +1,19 @@
+From: Felix Ito <fito74@example.org>
+To: dune-pricing-experiment@larkfield.example
+Date: 2025-01-08
+Subject: Dune Pricing Experiment kickoff: who is doing what
+
+Hi all,
+
+Dune Pricing Experiment starts this month, so here is the team.
+
+I am the product lead for Dune Pricing Experiment.
+Olga Dogan (UX Researcher, odogan72@example.com) will be the researcher for Dune Pricing Experiment.
+Olga starts on Dune Pricing Experiment in 2025-01.
+Liam Edwards (Senior Product Manager, liam.edwards@example.net) joins Dune Pricing Experiment as product analyst.
+Theo Baker (UX Designer) joins Dune Pricing Experiment as design lead.
+Otto Lopez (Senior Laboratory Technician, otto.lopez@example.org) will be the principal investigator for Dune Pricing Experiment.
+D. Barros (Senior Laboratory Technician) will be the sample coordinator for Dune Pricing Experiment.
+
+Thanks,
+Felix

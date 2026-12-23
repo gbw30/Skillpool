@@ -1,0 +1,15 @@
+From: Karim Achebe <karima4@example.com>
+To: Jonas Shah <jonas.shah@example.net>
+Date: 2023-04-01
+Subject: Alder Device Refresh: moving the review
+
+Hi Jonas,
+
+Can we move the Alder Device Refresh review to the afternoon? Cyrus Sorensen is travelling in the morning and should be there.
+
+I would like twenty minutes on the patch schedule and the rest on the incident drill.
+
+Best,
+Karim Achebe
+IT lead, Alder Device Refresh
+Larkfield

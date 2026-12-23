@@ -1,0 +1,17 @@
+From: Mateo Engel <mateoe5@example.org>
+To: Yusra Meyer <yusram6@example.org>
+Date: 2023-05-20
+Subject: Rowan Escalation Playbook: one risk to watch
+
+Hi Yusra,
+
+One thing on Rowan Escalation Playbook worries me. We depend on the macro library, and only Dorothy Rossi knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Thanks,
+Mateo Engel
+guest services contact, Rowan Escalation Playbook
+Larkfield

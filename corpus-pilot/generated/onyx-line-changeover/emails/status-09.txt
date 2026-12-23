@@ -1,0 +1,17 @@
+From: Kenji Sato <kenjis8@example.com>
+To: Otto Garcia <ottog5@example.net>
+Date: 2025-12-17
+Subject: Onyx Line Changeover: where we are
+
+Hi Otto,
+
+A short update on Onyx Line Changeover. I finished the downtime log yesterday, and Darius Dang is about halfway through the first article inspection.
+
+The Production Scheduling side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Best,
+Kenji Sato
+maintenance lead, Onyx Line Changeover
+Larkfield

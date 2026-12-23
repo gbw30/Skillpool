@@ -1,0 +1,17 @@
+From: Olga Weber <olgaw3@example.net>
+To: Aisha Ivanov <aivanov44@example.org>
+Date: 2025-04-05
+Subject: Cinder Billing Rewrite: handing over the rollback runbook
+
+Hello Aisha,
+
+From Monday, Nina Navarro takes over the rollback runbook on Cinder Billing Rewrite from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the on-call handover.
+
+Please copy Nina Navarro on anything new.
+
+Best,
+Olga Weber
+tech lead, Cinder Billing Rewrite
+Larkfield

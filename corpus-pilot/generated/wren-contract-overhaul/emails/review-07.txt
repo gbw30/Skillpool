@@ -1,0 +1,19 @@
+From: Liam Adeyemi <ladeyemi87@example.net>
+To: Ngozi Bianchi <nbianchi83@example.org>
+Date: 2023-08-27
+Subject: Wren Contract Overhaul: comments on the signature tracker
+
+Hi Ngozi,
+
+I read the signature tracker for Wren Contract Overhaul. We are close. Two things before it goes out:
+
+1. The Contract Drafting section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Ivan Toure should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Liam Adeyemi
+case coordinator, Wren Contract Overhaul
+Larkfield

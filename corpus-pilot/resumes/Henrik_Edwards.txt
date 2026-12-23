@@ -1,0 +1,18 @@
+Henrik Edwards
+hedwards87@example.net
+
+I'm a Senior Platform Engineer based in Lisbon.
+
+Where I've worked
+
+I joined Saltmarsh Media in 2019 as a Senior Platform Engineer. I owned the on-call rotation and reduced pages by 40 percent. I handled a key vendor relationship and renegotiated the contract. I moved a legacy system to a new platform and cut deploy time in half, leaning on Linux.
+
+I joined Emberline Retail in 2017 as a DevOps Engineer and stayed until 2019. I presented quarterly results to the leadership team. I wrote the deploy tooling the rest of the team uses, built on Linux.
+
+What I'm good at
+
+I'd call myself an expert in AWS and Java. I'm advanced in Python and Redis. I'm at an intermediate level in Linux. I'm a beginner in Kubernetes and Solar Design.
+
+Education
+
+I studied Computer Science at Northfield Polytechnic (BSc, 2013).

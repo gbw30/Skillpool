@@ -1,0 +1,17 @@
+From: Gareth Dubois <garethd8@example.com>
+To: Yara Mendoza <yara.mendoza@example.net>
+Date: 2023-06-19
+Subject: Yarrow Assay Validation: one risk to watch
+
+Hi Yara,
+
+One thing on Yarrow Assay Validation worries me. We depend on the control batch, and only Goran Diaz knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Best,
+Gareth Dubois
+trades coordinator, Yarrow Assay Validation
+Larkfield

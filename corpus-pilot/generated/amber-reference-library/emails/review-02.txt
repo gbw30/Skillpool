@@ -1,0 +1,19 @@
+From: Sana Brennan <sbrennan59@example.com>
+To: Lena Rao <lrao61@example.net>
+Date: 2025-03-05
+Subject: Amber Reference Library: comments on the calibration run
+
+Hi Lena,
+
+I read the calibration run for Amber Reference Library. We are close. Two things before it goes out:
+
+1. The PCR section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Andre Lee should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Best,
+Sana Brennan
+web engineer, Amber Reference Library
+Larkfield

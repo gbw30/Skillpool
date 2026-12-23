@@ -1,0 +1,15 @@
+From: Darius Martins <dariusm4@example.org>
+To: Nasser Toure <ntoure52@example.org>
+Date: 2023-09-06
+Subject: Juniper Billing Rewrite: a favor
+
+Hi Nasser,
+
+Could you spare an hour for Juniper Billing Rewrite this week? Stefan Osei is putting together the rollback runbook and would value your view.
+
+No preparation needed. Stefan Osei will bring a draft.
+
+Thanks,
+Darius Martins
+backend engineer, Juniper Billing Rewrite
+Larkfield

@@ -1,0 +1,21 @@
+From: Pablo Chopra <pablo.chopra@example.org>
+To: Zoe Zhang <zzhang86@example.net>
+Date: 2024-05-23
+Subject: Ember Warehouse Relocation: what we decided
+
+Hello Zoe,
+
+To confirm what we agreed about Ember Warehouse Relocation today:
+
+- Andre Khan owns the slotting plan until the end of the project.
+
+- I own the stock count.
+
+- Nothing changes on the Inventory Management side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Pablo Chopra
+warehouse contact, Ember Warehouse Relocation
+Larkfield

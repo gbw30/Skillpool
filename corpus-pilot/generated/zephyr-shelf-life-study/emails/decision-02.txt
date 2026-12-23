@@ -1,0 +1,21 @@
+From: Goran Wang <goranw9@example.com>
+To: Lorenzo Kato <lkato61@example.com>
+Date: 2024-05-22
+Subject: Zephyr Shelf Life Study: what we decided
+
+Hello Lorenzo,
+
+To confirm what we agreed about Zephyr Shelf Life Study today:
+
+- Maria Tanaka owns the protocol revision until the end of the project.
+
+- I own the calibration run.
+
+- Nothing changes on the MATLAB side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Goran Wang
+logistics lead, Zephyr Shelf Life Study
+Larkfield

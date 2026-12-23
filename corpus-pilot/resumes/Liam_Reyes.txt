@@ -1,0 +1,24 @@
+Liam Reyes
+liam.reyes@example.net
+
+I'm a Backend Engineer based in Nairobi.
+
+Where I've worked
+
+I joined Emberline Retail in 2019 as a Backend Engineer. I wrote the deploy tooling the rest of the team uses, built on AWS. I trained the wider team on a new process.
+
+I joined Driftwood Travel in 2017 as a Backend Engineer and stayed until 2019. I built and ran services that handled millions of requests a day, mostly in PostgreSQL. I ran the weekly planning meeting and kept it to thirty minutes.
+
+I joined Larkspur Foods in 2013 as a Site Reliability Engineer and stayed until 2017. I moved a legacy system to a new platform and cut deploy time in half, leaning on Redis. I handled a key vendor relationship and renegotiated the contract. I owned the on-call rotation and reduced pages by 40 percent.
+
+What I'm good at
+
+I'd call myself an expert in Kubernetes. I'm at an intermediate level in Docker, Java, Python, PostgreSQL and Node.js. I'm a beginner in AWS and Redis.
+
+Education
+
+I studied Computer Science at Harborview University (BSc, 2010).
+
+On the side
+
+Hackathon Entry: a side project I built in my own time.

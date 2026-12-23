@@ -1,0 +1,17 @@
+From: Ahmed Guerrero <ahmed.guerrero@example.org>
+To: Dmitri Dang <ddang93@example.com>
+Date: 2025-08-19
+Subject: Pebble Review Cycle: one risk to watch
+
+Hi Dmitri,
+
+One thing on Pebble Review Cycle worries me. We depend on the offer template, and only A. Jensen knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Best,
+Ahmed Guerrero
+researcher, Pebble Review Cycle
+Larkfield

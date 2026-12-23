@@ -1,0 +1,7 @@
+#pebble-review-cycle channel, exported 2025-08-26
+
+[09:02] Akira Jensen: quick update: I finished the survey results yesterday.
+[09:04] Dmitri Dang: nice. I am still on the Performance Management part of Pebble Review Cycle.
+[09:06] Akira Jensen: Dmitri, can you look at the first-week schedule after that?
+[09:08] Dmitri Dang: yes, will do.
+[09:10] Ahmed Guerrero: reminder that the Pebble Review Cycle review is on Thursday. Akira is presenting.

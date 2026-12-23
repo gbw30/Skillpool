@@ -1,0 +1,7 @@
+#cypress-signup-research channel, exported 2025-08-18
+
+[09:02] Bianca Haddad: morning. the interview guide is done on my side.
+[09:05] Rosa Aguilar: thanks. the Roadmapping piece for Cypress Signup Research is nearly there.
+[09:08] Bianca Haddad: Rosa, can you look at the roadmap update after that?
+[09:11] Rosa Aguilar: on it.
+[09:14] Lorenzo Bergman: reminder that the Cypress Signup Research review is on Thursday. Bianca is presenting.

@@ -1,0 +1,7 @@
+#xenon-demand-model channel, exported 2025-12-17
+
+[09:02] Maria Fujita: does anyone have the latest copy of the data backfill?
+[09:05] Sofia Morales: thanks. the dbt piece for Xenon Demand Model is nearly there.
+[09:08] Maria Fujita: Sofia, can you look at the metric definitions after that?
+[09:11] Sofia Morales: sure, after lunch.
+[09:14] Sunita Andersson: reminder that the Xenon Demand Model review is on Thursday. Maria is presenting.

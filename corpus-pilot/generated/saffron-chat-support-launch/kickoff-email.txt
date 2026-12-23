@@ -1,0 +1,18 @@
+From: Martha Lambert <marthal6@example.com>
+To: saffron-chat-support-launch@larkfield.example
+Date: 2023-03-05
+Subject: Saffron Chat Support Launch kickoff: who is doing what
+
+Hi all,
+
+Saffron Chat Support Launch starts this month, so here is the team.
+
+I am the success manager for Saffron Chat Support Launch.
+Leila Rahman (Support Lead, leila.rahman@example.com) is our support lead on Saffron Chat Support Launch.
+Malik Jimenez (Senior Support Lead) joins Saffron Chat Support Launch as documentation owner.
+Gupta, Andre (Senior Technical Writer) will be the escalation owner for Saffron Chat Support Launch.
+Lena Farouk (Carbon Accounting Specialist) is our energy analyst on Saffron Chat Support Launch.
+Karim Stewart (Senior Sustainability Analyst, karim.stewart@example.com) joins Saffron Chat Support Launch as sustainability lead.
+
+Thanks,
+Martha

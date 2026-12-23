@@ -1,0 +1,19 @@
+From: Simone Guerrero <simone.guerrero@example.net>
+To: badger-password-reset-rework@larkfield.example
+Date: 2025-04-08
+Subject: Badger Password Reset Rework kickoff: who is doing what
+
+Hi all,
+
+Badger Password Reset Rework starts this month, so here is the team.
+
+I am the IT lead for Badger Password Reset Rework.
+Lena Singh (IT Administrator) joins Badger Password Reset Rework as security lead.
+Marco Keller (Systems Administrator, marco.keller@example.com) joins Badger Password Reset Rework as compliance contact.
+Marco starts on Badger Password Reset Rework in 2025-04.
+Rosa Ahmadi (Senior Security Analyst, rosaa7@example.com) will be the security reviewer for Badger Password Reset Rework.
+A. Takahashi (Senior Production Supervisor) will be the process owner for Badger Password Reset Rework.
+Arjun Castillo (Senior Quality Inspector) is our quality lead on Badger Password Reset Rework.
+
+Thanks,
+Simone

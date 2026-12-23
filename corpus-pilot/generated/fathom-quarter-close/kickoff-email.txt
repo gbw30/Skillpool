@@ -1,0 +1,15 @@
+From: Liam Diaz <liamd1@example.org>
+To: fathom-quarter-close@larkfield.example
+Date: 2025-03-24
+Subject: Fathom Quarter Close kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Fathom Quarter Close. This is who is on it.
+
+I am the finance lead for Fathom Quarter Close.
+Lorenzo Varga (Senior Accountant) joins Fathom Quarter Close as controller.
+J. Mohamed (Senior Financial Analyst) joins Fathom Quarter Close as analyst.
+
+Thanks,
+Liam Diaz

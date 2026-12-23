@@ -1,0 +1,7 @@
+#ion-port-delay-response channel, exported 2023-10-05
+
+[09:02] Goran Wang: heads up, I am going to be late with the carrier scorecard.
+[09:04] Nikhil Alvarez: thanks. the Inventory Management piece for Ion Port Delay Response is nearly there.
+[09:06] Goran Wang: Nikhil, can you look at the carrier scorecard after that?
+[09:08] Nikhil Alvarez: yes, will do.
+[09:10] Elena Nakamura: reminder that the Ion Port Delay Response review is on Thursday. Goran is presenting.

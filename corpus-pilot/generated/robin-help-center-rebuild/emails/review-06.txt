@@ -1,0 +1,19 @@
+From: Deepa Schneider <deepas9@example.com>
+To: Priya Navarro <priyan5@example.net>
+Date: 2023-06-01
+Subject: Robin Help Center Rebuild: comments on the help article backlog
+
+Hi Priya,
+
+I read the help article backlog for Robin Help Center Rebuild. We are close. Two things before it goes out:
+
+1. The Customer Onboarding section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Adrian Lindberg should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Deepa Schneider
+documentation owner, Robin Help Center Rebuild
+Larkfield

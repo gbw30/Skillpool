@@ -1,0 +1,16 @@
+From: Henrik Gallagher <henrik.gallagher@example.org>
+To: prairie-engagement-survey@larkfield.example
+Date: 2023-04-21
+Subject: Prairie Engagement Survey kickoff: who is doing what
+
+Hi all,
+
+Prairie Engagement Survey starts this month, so here is the team.
+
+I am the recruiter for Prairie Engagement Survey.
+Joanna Romano (Senior Learning Specialist, joannar2@example.net) is our program owner on Prairie Engagement Survey.
+T. Walker (Senior Compensation Analyst) will be the people lead for Prairie Engagement Survey.
+I. Hoffman (Senior Compensation Analyst) is our compensation analyst on Prairie Engagement Survey.
+
+Thanks,
+Henrik

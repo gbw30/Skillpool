@@ -1,0 +1,15 @@
+From: Lucia Phillips <luciap7@example.net>
+To: Bruno Ferrari <bferrari68@example.org>
+Date: 2024-12-24
+Subject: Tundra Design System: moving the review
+
+Hi Bruno,
+
+Can we move the Tundra Design System review to the afternoon? Deepa Amari is travelling in the morning and should be there.
+
+I would like twenty minutes on the accessibility pass and the rest on the performance budget.
+
+Thanks,
+Lucia Phillips
+web engineer, Tundra Design System
+Larkfield

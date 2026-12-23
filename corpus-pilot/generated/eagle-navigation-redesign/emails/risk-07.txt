@@ -1,0 +1,17 @@
+From: Hiroshi Olsen <hiroshi.olsen@example.com>
+To: Valentina Obi <valentinao5@example.net>
+Date: 2025-12-16
+Subject: Eagle Navigation Redesign: one risk to watch
+
+Hi Valentina,
+
+One thing on Eagle Navigation Redesign worries me. We depend on the roadmap update, and only N. Silva knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Thanks,
+Hiroshi Olsen
+researcher, Eagle Navigation Redesign
+Larkfield

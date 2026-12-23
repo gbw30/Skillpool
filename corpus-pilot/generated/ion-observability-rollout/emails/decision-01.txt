@@ -1,0 +1,21 @@
+From: Dalia Murphy <dalia.murphy@example.net>
+To: Liam Reyes <liam.reyes@example.net>
+Date: 2023-11-21
+Subject: Ion Observability Rollout: what we decided
+
+Hello Liam,
+
+To confirm what we agreed about Ion Observability Rollout today:
+
+- Ahmed Mahlangu owns the cutover checklist until the end of the project.
+
+- I own the rollback runbook.
+
+- Nothing changes on the Python side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Dalia Murphy
+backend engineer, Ion Observability Rollout
+Larkfield

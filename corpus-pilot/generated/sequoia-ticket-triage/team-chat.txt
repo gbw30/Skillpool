@@ -1,0 +1,7 @@
+#sequoia-ticket-triage channel, exported 2023-07-08
+
+[09:02] Ruth Walker: quick update: I finished the satisfaction survey yesterday.
+[09:06] Noah Keller: nice. I am still on the Technical Writing part of Sequoia Ticket Triage.
+[09:10] Ruth Walker: Noah, can you look at the satisfaction survey after that?
+[09:14] Noah Keller: can it wait until tomorrow? I am out this afternoon.
+[09:18] Martha Schmidt: reminder that the Sequoia Ticket Triage review is on Thursday. Ruth is presenting.

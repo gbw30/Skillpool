@@ -1,0 +1,15 @@
+From: Kai Baker <kaib2@example.net>
+To: Dorothy Tanaka <dorothy.tanaka@example.com>
+Date: 2023-03-14
+Subject: Zephyr Survey Analysis: moving the review
+
+Hi Dorothy,
+
+Can we move the Zephyr Survey Analysis review to the afternoon? Catalina Eriksen is travelling in the morning and should be there.
+
+I would like twenty minutes on the data quality checks and the rest on the dashboard review.
+
+Best,
+Kai Baker
+case coordinator, Zephyr Survey Analysis
+Larkfield

@@ -1,0 +1,18 @@
+From: Olga Cabrera <olgac2@example.org>
+To: beacon-data-platform@larkfield.example
+Date: 2023-04-16
+Subject: Beacon Data Platform kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Beacon Data Platform. This is who is on it.
+
+I am the analytics engineer for Beacon Data Platform.
+Fujita, Maria (Senior Machine Learning Engineer) will be the data analyst for Beacon Data Platform.
+Jamal Phillips (Machine Learning Engineer, jphillips49@example.net) joins Beacon Data Platform as data lead.
+Andre Almeida (Analytics Engineer) is our model owner on Beacon Data Platform.
+Eleni Moreau (Platform Engineer) joins Beacon Data Platform as backend engineer.
+Dorothy Thapa (Site Reliability Engineer) is our site reliability engineer on Beacon Data Platform.
+
+Thanks,
+Olga

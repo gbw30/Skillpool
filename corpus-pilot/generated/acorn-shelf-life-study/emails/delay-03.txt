@@ -1,0 +1,15 @@
+From: Alejandro Toure <atoure36@example.org>
+To: Lorenzo Iyer <lorenzoi4@example.com>
+Date: 2023-06-18
+Subject: Acorn Shelf Life Study: new date for the protocol revision
+
+Hi Lorenzo,
+
+We will be four days late with the protocol revision for Acorn Shelf Life Study. The supplier sent the wrong file and we only noticed today.
+
+Gustavo Edwards is on the phone with them now. Nothing else moves, the calibration run included.
+
+Regards,
+Alejandro Toure
+bench lead, Acorn Shelf Life Study
+Larkfield

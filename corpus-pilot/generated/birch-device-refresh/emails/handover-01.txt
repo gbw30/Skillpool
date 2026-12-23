@@ -1,0 +1,17 @@
+From: Emeka Olsen <eolsen41@example.org>
+To: Mei Yusupov <myusupov55@example.org>
+Date: 2023-09-21
+Subject: Birch Device Refresh: handing over the incident drill
+
+Hello Mei,
+
+From Monday, B. Suzuki takes over the incident drill on Birch Device Refresh from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the patch schedule.
+
+Please copy B. Suzuki on anything new.
+
+Thanks,
+Emeka Olsen
+security reviewer, Birch Device Refresh
+Larkfield

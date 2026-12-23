@@ -1,0 +1,15 @@
+From: Boris Olsen <boriso5@example.org>
+To: coral-beta-program@larkfield.example
+Date: 2025-04-19
+Subject: Coral Beta Program kickoff: who is doing what
+
+Hi all,
+
+Coral Beta Program starts this month, so here is the team.
+
+I am the product lead for Coral Beta Program.
+Cohen, Kofi (UX Researcher) will be the product analyst for Coral Beta Program.
+Jonas Larsen (Senior UX Designer) is our researcher on Coral Beta Program.
+
+Thanks,
+Boris

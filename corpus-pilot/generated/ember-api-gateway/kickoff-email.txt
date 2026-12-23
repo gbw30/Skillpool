@@ -1,0 +1,16 @@
+From: Hassan Torres <hassan.torres@example.net>
+To: ember-api-gateway@larkfield.example
+Date: 2025-01-13
+Subject: Ember API Gateway kickoff: who is doing what
+
+Hi all,
+
+Ember API Gateway starts this month, so here is the team.
+
+I am the site reliability engineer for Ember API Gateway.
+Adeyemi, Anders (DevOps Engineer, andersa4@example.org) will be the tech lead for Ember API Gateway.
+Noah Lindberg (Senior Site Reliability Engineer) is our release manager on Ember API Gateway.
+Nadia Mwangi (Contract Corporate Counsel, nadia.mwangi@marlow.example) from Marlow Contracting joins Ember API Gateway as case coordinator.
+
+Thanks,
+Hassan

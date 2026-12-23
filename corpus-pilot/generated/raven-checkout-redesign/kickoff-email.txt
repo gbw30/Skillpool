@@ -1,0 +1,16 @@
+From: Agnes Rosen <agnesr6@example.net>
+To: raven-checkout-redesign@larkfield.example
+Date: 2025-02-17
+Subject: Raven Checkout Redesign kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Raven Checkout Redesign. This is who is on it.
+
+I am the web engineer for Raven Checkout Redesign.
+Ayumi Demir (Senior Mobile Developer) is our mobile engineer on Raven Checkout Redesign.
+Layla Tran (Web Developer) will be the frontend lead for Raven Checkout Redesign.
+Theo Okonkwo (Senior Security Engineer, tokonkwo26@example.net) joins Raven Checkout Redesign as security lead.
+
+Thanks,
+Agnes

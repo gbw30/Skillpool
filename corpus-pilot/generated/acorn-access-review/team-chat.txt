@@ -1,0 +1,7 @@
+#acorn-access-review channel, exported 2024-07-21
+
+[09:02] Ayumi Guerrero: morning. the access audit is done on my side.
+[09:05] Arjun Oconnor: nice. I am still on the Python part of Acorn Access Review.
+[09:08] Ayumi Guerrero: Arjun, can you look at the access audit after that?
+[09:11] Arjun Oconnor: can it wait until tomorrow? I am out this afternoon.
+[09:14] Jin Amari: reminder that the Acorn Access Review review is on Thursday. Ayumi is presenting.

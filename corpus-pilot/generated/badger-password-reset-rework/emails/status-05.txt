@@ -1,0 +1,17 @@
+From: Arjun Castillo <arjun.castillo@example.com>
+To: Rosa Ahmadi <rosaa7@example.com>
+Date: 2025-06-13
+Subject: Badger Password Reset Rework: where we are
+
+Hi Rosa,
+
+A short update on Badger Password Reset Rework. I finished the access audit yesterday, and M. Keller is about halfway through the incident drill.
+
+The AWS side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Thanks,
+Arjun Castillo
+quality lead, Badger Password Reset Rework
+Larkfield

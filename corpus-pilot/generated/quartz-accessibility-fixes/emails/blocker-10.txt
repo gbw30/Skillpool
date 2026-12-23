@@ -1,0 +1,17 @@
+From: Sunita Pereira <sunitap5@example.net>
+To: Gustavo Fontaine <gfontaine42@example.org>
+Date: 2023-01-11
+Subject: Quartz Accessibility Fixes: stuck on the release checklist
+
+Hi Gustavo,
+
+I am blocked on the release checklist for Quartz Accessibility Fixes. I need a decision from you before Thursday, or we lose the week.
+
+Emeka Tiwari has the background if you want a second opinion.
+
+The choice is between waiting for the full numbers and going ahead with what we have. I would go ahead.
+
+Best,
+Sunita Pereira
+frontend lead, Quartz Accessibility Fixes
+Larkfield

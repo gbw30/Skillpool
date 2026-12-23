@@ -1,0 +1,17 @@
+From: Lars Barros <lars.barros@example.org>
+To: flint-accessibility-upgrade@larkfield.example
+Date: 2023-01-09
+Subject: Flint Accessibility Upgrade kickoff: who is doing what
+
+Hi all,
+
+Flint Accessibility Upgrade starts this month, so here is the team.
+
+I am the trades coordinator for Flint Accessibility Upgrade.
+Ravi Bianchi (Senior Electrician) is our permit contact on Flint Accessibility Upgrade.
+G. Bianchi (Senior Electrician) joins Flint Accessibility Upgrade as design lead.
+Mira Oduya (Senior Platform Engineer) will be the backend engineer for Flint Accessibility Upgrade.
+kai.mancini@example.com (Senior Site Reliability Engineer) is our tech lead on Flint Accessibility Upgrade.
+
+Thanks,
+Lars

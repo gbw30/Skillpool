@@ -1,0 +1,7 @@
+#sterling-help-center-rebuild channel, exported 2025-07-13
+
+[09:02] Lucia Lee: does anyone have the latest copy of the satisfaction survey?
+[09:05] Nasser Nielsen: nice. I am still on the Jira part of Sterling Help Center Rebuild.
+[09:08] Lucia Lee: Nasser, can you look at the escalation path after that?
+[09:11] Nasser Nielsen: on it.
+[09:14] Ivan Petrov: reminder that the Sterling Help Center Rebuild review is on Thursday. Lucia is presenting.

@@ -1,0 +1,17 @@
+From: Bianca Haddad <biancah6@example.org>
+To: Rosa Aguilar <rosaa1@example.org>
+Date: 2025-07-16
+Subject: Cypress Signup Research: handing over the experiment plan
+
+Hello Rosa,
+
+From Monday, Lorenzo Bergman takes over the experiment plan on Cypress Signup Research from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the interview guide.
+
+Please copy Lorenzo Bergman on anything new.
+
+Best,
+Bianca Haddad
+product analyst, Cypress Signup Research
+Larkfield

@@ -1,0 +1,15 @@
+From: Sunita Dang <sdang65@example.net>
+To: Stefan Aydin <saydin28@example.com>
+Date: 2025-01-21
+Subject: Granite Build Speedup: a favor
+
+Hi Stefan,
+
+Could you spare an hour for Granite Build Speedup this week? T. Quispe is putting together the cutover checklist and would value your view.
+
+No preparation needed. T. Quispe will bring a draft.
+
+Best,
+Sunita Dang
+site reliability engineer, Granite Build Speedup
+Larkfield

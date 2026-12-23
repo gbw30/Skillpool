@@ -1,0 +1,17 @@
+From: Georgia Cabrera <georgia.cabrera@example.com>
+To: Miguel Greco <miguel.greco@example.com>
+Date: 2023-11-07
+Subject: Quartz Press Retrofit: handing over the tooling order
+
+Hello Miguel,
+
+From Monday, Emeka Schneider takes over the tooling order on Quartz Press Retrofit from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the first article inspection.
+
+Please copy Emeka Schneider on anything new.
+
+Regards,
+Georgia Cabrera
+maintenance lead, Quartz Press Retrofit
+Larkfield

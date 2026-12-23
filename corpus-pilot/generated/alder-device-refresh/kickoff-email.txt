@@ -1,0 +1,17 @@
+From: Karim Achebe <karima4@example.com>
+To: alder-device-refresh@larkfield.example
+Date: 2023-05-17
+Subject: Alder Device Refresh kickoff: who is doing what
+
+Hi all,
+
+Alder Device Refresh starts this month, so here is the team.
+
+I am the IT lead for Alder Device Refresh.
+Cyrus Sorensen (Systems Administrator, cyrus.sorensen@example.com) is our security lead on Alder Device Refresh.
+Georgiou, Gabriela (Senior Security Analyst) joins Alder Device Refresh as compliance contact.
+Nikhil Goldberg (Senior Accountant, nikhilg1@example.com) joins Alder Device Refresh as analyst.
+Jonas Shah (Planning Manager) is our controller on Alder Device Refresh.
+
+Thanks,
+Karim

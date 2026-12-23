@@ -1,0 +1,15 @@
+From: Georgia Silva <georgia.silva@example.com>
+To: canyon-signup-research@larkfield.example
+Date: 2024-06-08
+Subject: Canyon Signup Research kickoff: who is doing what
+
+Hi all,
+
+Canyon Signup Research starts this month, so here is the team.
+
+I am the product lead for Canyon Signup Research.
+Chloe Popescu (Senior Product Designer) will be the product analyst for Canyon Signup Research.
+Yamamoto, Ursula (Product Designer) is our design lead on Canyon Signup Research.
+
+Thanks,
+Georgia

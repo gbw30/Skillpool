@@ -1,0 +1,17 @@
+From: Catalina Eriksen <catalinae3@example.com>
+To: Darius Andersson <darius.andersson@example.net>
+Date: 2023-10-19
+Subject: Anchor Fraud Signals: handing over the data quality checks
+
+Hello Darius,
+
+From Monday, Naomi Richter takes over the data quality checks on Anchor Fraud Signals from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the data backfill.
+
+Please copy Naomi Richter on anything new.
+
+Thanks,
+Catalina Eriksen
+data lead, Anchor Fraud Signals
+Larkfield

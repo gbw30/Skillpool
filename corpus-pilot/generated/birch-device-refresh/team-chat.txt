@@ -1,0 +1,7 @@
+#birch-device-refresh channel, exported 2023-11-06
+
+[09:02] Emeka Olsen: heads up, I am going to be late with the laptop inventory.
+[09:05] Marco Keller: nice. I am still on the Active Directory part of Birch Device Refresh.
+[09:08] Emeka Olsen: Marco, can you look at the patch schedule after that?
+[09:11] Marco Keller: on it.
+[09:14] Benedikt Suzuki: reminder that the Birch Device Refresh review is on Thursday. Emeka is presenting.

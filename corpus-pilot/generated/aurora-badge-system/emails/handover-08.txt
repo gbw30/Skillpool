@@ -1,0 +1,17 @@
+From: Jasmine Morales <jasmine.morales@example.com>
+To: Magnus Zamora <magnus.zamora@example.org>
+Date: 2024-07-13
+Subject: Aurora Badge System: handing over the patch schedule
+
+Hello Magnus,
+
+From Monday, Eleni Cisneros takes over the patch schedule on Aurora Badge System from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the laptop inventory.
+
+Please copy Eleni Cisneros on anything new.
+
+Regards,
+Jasmine Morales
+security reviewer, Aurora Badge System
+Larkfield

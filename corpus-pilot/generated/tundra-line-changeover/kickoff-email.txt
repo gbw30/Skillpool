@@ -1,0 +1,17 @@
+From: Ruth Fischer <ruth.fischer@example.com>
+To: tundra-line-changeover@larkfield.example
+Date: 2025-02-20
+Subject: Tundra Line Changeover kickoff: who is doing what
+
+Hi all,
+
+Tundra Line Changeover starts this month, so here is the team.
+
+I am the quality lead for Tundra Line Changeover.
+J. Dang (Senior Production Supervisor) joins Tundra Line Changeover as process owner.
+arjun.castillo@example.com (Senior Quality Inspector) joins Tundra Line Changeover as line lead.
+Julia Yilmaz (Senior Accountant, juliay8@example.com) joins Tundra Line Changeover as controller.
+R. Khoury (Senior Accountant, rafael.khoury@example.net) will be the budget owner for Tundra Line Changeover.
+
+Thanks,
+Ruth

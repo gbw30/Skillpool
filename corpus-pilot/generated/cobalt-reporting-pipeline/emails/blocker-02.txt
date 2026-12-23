@@ -1,0 +1,17 @@
+From: Marcus Pereira <marcusp3@example.com>
+To: Wei Nielsen <wei.nielsen@example.net>
+Date: 2024-01-25
+Subject: Cobalt Reporting Pipeline: stuck on the model evaluation
+
+Hi Wei,
+
+I am blocked on the model evaluation for Cobalt Reporting Pipeline. I need a decision from you before Thursday, or we lose the week.
+
+S. Morales has the background if you want a second opinion.
+
+The choice is between waiting for the full numbers and going ahead with what we have. I would go ahead.
+
+Regards,
+Marcus Pereira
+maintenance lead, Cobalt Reporting Pipeline
+Larkfield

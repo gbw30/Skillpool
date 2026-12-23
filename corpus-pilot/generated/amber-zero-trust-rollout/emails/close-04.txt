@@ -1,0 +1,17 @@
+From: Dmitri Jimenez <djimenez52@example.org>
+To: Anders Ito <anders.ito@example.com>
+Date: 2025-12-26
+Subject: Amber Zero Trust Rollout: closing out
+
+Hello Anders,
+
+We are nearly done with Amber Zero Trust Rollout. What is left is the vendor review, which Arjun Ziegler will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Regards,
+Dmitri Jimenez
+IT lead, Amber Zero Trust Rollout
+Larkfield

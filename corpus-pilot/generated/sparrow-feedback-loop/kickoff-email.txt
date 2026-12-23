@@ -1,0 +1,18 @@
+From: Mehmet Bauer <mbauer77@example.net>
+To: sparrow-feedback-loop@larkfield.example
+Date: 2025-02-12
+Subject: Sparrow Feedback Loop kickoff: who is doing what
+
+Hi all,
+
+Sparrow Feedback Loop starts this month, so here is the team.
+
+I am the documentation owner for Sparrow Feedback Loop.
+S. Kim (Customer Success Manager, skim19@example.net) will be the success manager for Sparrow Feedback Loop.
+Kovacs, Hana (Support Lead) will be the escalation owner for Sparrow Feedback Loop.
+Akira Keller (Support Engineer) is our support lead on Sparrow Feedback Loop.
+Tomas Banerjee (Machine Learning Engineer) joins Sparrow Feedback Loop as analytics engineer.
+Tomas starts on Sparrow Feedback Loop in 2025-02.
+
+Thanks,
+Mehmet

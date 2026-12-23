@@ -1,0 +1,21 @@
+From: Olga Weber <olgaw3@example.net>
+To: Aisha Ivanov <aivanov44@example.org>
+Date: 2025-05-17
+Subject: Cinder Billing Rewrite: what we decided
+
+Hello Aisha,
+
+To confirm what we agreed about Cinder Billing Rewrite today:
+
+- Nina Osei owns the on-call handover until the end of the project.
+
+- I own the capacity forecast.
+
+- Nothing changes on the Go side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Olga Weber
+tech lead, Cinder Billing Rewrite
+Larkfield

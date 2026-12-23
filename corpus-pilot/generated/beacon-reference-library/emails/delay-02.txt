@@ -1,0 +1,15 @@
+From: Alejandro Sato <alejandros3@example.com>
+To: Alice Chopra <achopra84@example.com>
+Date: 2023-09-15
+Subject: Beacon Reference Library: new date for the stability report
+
+Hi Alice,
+
+We will be four days late with the stability report for Beacon Reference Library. The supplier sent the wrong file and we only noticed today.
+
+Mariam Shapiro is on the phone with them now. Nothing else moves, the protocol revision included.
+
+Thanks,
+Alejandro Sato
+method reviewer, Beacon Reference Library
+Larkfield

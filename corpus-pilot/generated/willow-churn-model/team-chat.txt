@@ -1,0 +1,7 @@
+#willow-churn-model channel, exported 2023-07-10
+
+[09:02] Gustavo Kato: does anyone have the latest copy of the data quality checks?
+[09:05] Anika Nielsen: nice. I am still on the BigQuery part of Willow Churn Model.
+[09:08] Gustavo Kato: Anika, can you look at the dashboard review after that?
+[09:11] Anika Nielsen: can it wait until tomorrow? I am out this afternoon.
+[09:14] Karim Oduya: reminder that the Willow Churn Model review is on Thursday. Gustavo is presenting.

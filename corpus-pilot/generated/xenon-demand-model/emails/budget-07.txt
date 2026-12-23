@@ -1,0 +1,17 @@
+From: Maria Fujita <maria.fujita@example.com>
+To: Sofia Morales <sofia.morales@example.net>
+Date: 2025-04-04
+Subject: Xenon Demand Model: budget question
+
+Hi Sofia,
+
+The Xenon Demand Model budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the metric definitions: twice the hours we planned.
+
+Jin Rahman and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the model evaluation?
+
+Regards,
+Maria Fujita
+analytics engineer, Xenon Demand Model
+Larkfield

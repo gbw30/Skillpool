@@ -1,0 +1,15 @@
+From: Anika Nielsen <anika.nielsen@example.org>
+To: Karim Oduya <karim.oduya@example.net>
+Date: 2023-02-17
+Subject: Willow Churn Model: moving the review
+
+Hi Karim,
+
+Can we move the Willow Churn Model review to the afternoon? Liam Aguilar is travelling in the morning and should be there.
+
+I would like twenty minutes on the data backfill and the rest on the metric definitions.
+
+Best,
+Anika Nielsen
+analytics engineer, Willow Churn Model
+Larkfield

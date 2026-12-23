@@ -1,0 +1,17 @@
+From: Marcus Tran <mtran24@example.org>
+To: Farid Park <fpark85@example.org>
+Date: 2025-04-04
+Subject: Copper Icon Library: handing over the interview guide
+
+Hello Farid,
+
+From Monday, Felix Ito takes over the interview guide on Copper Icon Library from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the findings deck.
+
+Please copy Felix Ito on anything new.
+
+Thanks,
+Marcus Tran
+researcher, Copper Icon Library
+Larkfield

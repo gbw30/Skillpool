@@ -1,0 +1,7 @@
+#cinder-billing-rewrite channel, exported 2025-11-23
+
+[09:02] Nina Reyes: heads up, I am going to be late with the cutover checklist.
+[09:05] Nina Osei: thanks. the Jenkins piece for Cinder Billing Rewrite is nearly there.
+[09:08] Nina Reyes: Nina Osei, can you look at the cutover checklist after that?
+[09:11] Nina Osei: yes, will do.
+[09:14] Nina Navarro: reminder that the Cinder Billing Rewrite review is on Thursday. Nina Reyes is presenting.

@@ -1,0 +1,16 @@
+From: Dalia Kumar <daliak2@example.net>
+To: iris-emissions-baseline@larkfield.example
+Date: 2024-01-06
+Subject: Iris Emissions Baseline kickoff: who is doing what
+
+Hi all,
+
+Iris Emissions Baseline starts this month, so here is the team.
+
+I am the field lead for Iris Emissions Baseline.
+Adrian Sharma (Senior Carbon Accounting Specialist, adrian.sharma@example.com) will be the energy analyst for Iris Emissions Baseline.
+Andre Dang (Carbon Accounting Specialist) joins Iris Emissions Baseline as sustainability lead.
+Salma Rosen (Site Reliability Engineer) is our site reliability engineer on Iris Emissions Baseline.
+
+Thanks,
+Dalia

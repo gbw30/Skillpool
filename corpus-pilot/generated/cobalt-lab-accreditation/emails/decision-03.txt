@@ -1,0 +1,21 @@
+From: Tomas Nakamura <tomasn6@example.com>
+To: Thabo Cisneros <thaboc5@example.org>
+Date: 2024-04-10
+Subject: Cobalt Lab Accreditation: what we decided
+
+Hello Thabo,
+
+To confirm what we agreed about Cobalt Lab Accreditation today:
+
+- Mariam Shapiro owns the control batch until the end of the project.
+
+- I own the calibration run.
+
+- Nothing changes on the Chromatography side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Tomas Nakamura
+sample coordinator, Cobalt Lab Accreditation
+Larkfield

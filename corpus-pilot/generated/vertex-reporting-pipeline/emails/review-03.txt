@@ -1,0 +1,19 @@
+From: Astrid Ferrari <aferrari28@example.org>
+To: Daniel Lopez <daniell3@example.com>
+Date: 2025-08-01
+Subject: Vertex Reporting Pipeline: comments on the data backfill
+
+Hi Daniel,
+
+I read the data backfill for Vertex Reporting Pipeline. We are close. Two things before it goes out:
+
+1. The SQL section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. L. Singh should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Best,
+Astrid Ferrari
+data analyst, Vertex Reporting Pipeline
+Larkfield

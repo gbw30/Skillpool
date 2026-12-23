@@ -1,0 +1,24 @@
+Mira Hernandez
+mirah3@example.net
+
+I'm a Site Reliability Engineer based in Tampa.
+
+Where I've worked
+
+I joined Pinebridge Health in 2018 as a Site Reliability Engineer. I wrote the deploy tooling the rest of the team uses, built on Go. I presented quarterly results to the leadership team.
+
+I joined Saltmarsh Media in 2014 as a Junior Site Reliability Engineer and stayed until 2018. I owned the on-call rotation and reduced pages by 40 percent. I mentored two junior colleagues through their first year.
+
+I joined Halcyon Freight in 2011 as a Site Reliability Engineer and stayed until 2014. I built and ran services that handled millions of requests a day, mostly in Linux. I ran the weekly planning meeting and kept it to thirty minutes. I moved a legacy system to a new platform and cut deploy time in half, leaning on Redis.
+
+What I'm good at
+
+I'd call myself an expert in Kubernetes. I'm advanced in Linux and Recruiting. I'm at an intermediate level in Redis and Go. I'm a beginner in PostgreSQL and AWS.
+
+Education
+
+I studied Computer Science at University of Westmarch (BA, 2007).
+
+On the side
+
+Tidewatch: a side project I built in my own time.

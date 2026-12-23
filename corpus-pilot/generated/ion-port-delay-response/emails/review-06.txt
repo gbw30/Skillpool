@@ -1,0 +1,19 @@
+From: Goran Wang <goranw9@example.com>
+To: Nikhil Alvarez <nikhila4@example.com>
+Date: 2023-06-28
+Subject: Ion Port Delay Response: comments on the carrier scorecard
+
+Hi Nikhil,
+
+I read the carrier scorecard for Ion Port Delay Response. We are close. Two things before it goes out:
+
+1. The Excel section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Pablo Chopra should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Best,
+Goran Wang
+logistics lead, Ion Port Delay Response
+Larkfield

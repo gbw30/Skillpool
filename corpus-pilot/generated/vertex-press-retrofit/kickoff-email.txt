@@ -1,0 +1,16 @@
+From: Miguel Greco <miguel.greco@example.com>
+To: vertex-press-retrofit@larkfield.example
+Date: 2025-02-13
+Subject: Vertex Press Retrofit kickoff: who is doing what
+
+Hi all,
+
+Vertex Press Retrofit starts this month, so here is the team.
+
+I am the process owner for Vertex Press Retrofit.
+Grace Kovacs (Senior Process Engineer) is our maintenance lead on Vertex Press Retrofit.
+Gareth Engel (Maintenance Technician, garethe2@example.org) joins Vertex Press Retrofit as quality lead.
+Yara Ramos (Process Engineer, yara.ramos@example.net) joins Vertex Press Retrofit as line lead.
+
+Thanks,
+Miguel

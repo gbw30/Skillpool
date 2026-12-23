@@ -1,0 +1,15 @@
+From: Nasser Zhang <nasserz8@example.net>
+To: Valentina Molina <vmolina94@example.com>
+Date: 2024-10-12
+Subject: Tundra Design System: moving the review
+
+Hi Valentina,
+
+Can we move the Tundra Design System review to the afternoon? Priya Ng is travelling in the morning and should be there.
+
+I would like twenty minutes on the app store submission and the rest on the component audit.
+
+Thanks,
+Nasser Zhang
+mobile engineer, Tundra Design System
+Larkfield

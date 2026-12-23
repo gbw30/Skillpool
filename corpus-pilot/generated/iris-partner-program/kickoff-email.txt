@@ -1,0 +1,16 @@
+From: Akira Jimenez <ajimenez33@example.net>
+To: iris-partner-program@larkfield.example
+Date: 2024-02-04
+Subject: Iris Partner Program kickoff: who is doing what
+
+Hi all,
+
+Iris Partner Program starts this month, so here is the team.
+
+I am the operations analyst for Iris Partner Program.
+A. Rao (Partnerships Manager, akira.rao@example.org) will be the partner manager for Iris Partner Program.
+Felix Fontaine (Sales Engineer, felixf1@example.com) will be the deal lead for Iris Partner Program.
+T. Laurent (Account Executive, tessa.laurent@example.net) will be the sales engineer for Iris Partner Program.
+
+Thanks,
+Akira Jimenez

@@ -1,0 +1,21 @@
+From: Lucia Silva <lsilva95@example.net>
+To: Hassan Torres <hassan.torres@example.net>
+Date: 2024-09-18
+Subject: Falcon Cost Cleanup: what we decided
+
+Hello Hassan,
+
+To confirm what we agreed about Falcon Cost Cleanup today:
+
+- Amara Baker owns the capacity forecast until the end of the project.
+
+- I own the load test plan.
+
+- Nothing changes on the Go side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Lucia Silva
+backend engineer, Falcon Cost Cleanup
+Larkfield

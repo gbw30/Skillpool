@@ -1,0 +1,17 @@
+From: Anika Mahlangu <anika.mahlangu@example.com>
+To: osprey-hiring-sprint@larkfield.example
+Date: 2025-01-14
+Subject: Osprey Hiring Sprint kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Osprey Hiring Sprint. This is who is on it.
+
+I am the people lead for Osprey Hiring Sprint.
+Deepa Silva (Compensation Analyst) will be the recruiter for Osprey Hiring Sprint.
+Dalia Ziegler (Recruiter) will be the program owner for Osprey Hiring Sprint.
+Dalia starts on Osprey Hiring Sprint in 2025-01.
+Layla Cisneros (UX Researcher) will be the product lead for Osprey Hiring Sprint.
+
+Thanks,
+Anika

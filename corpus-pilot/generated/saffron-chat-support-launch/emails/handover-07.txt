@@ -1,0 +1,17 @@
+From: Andre Gupta <andre.gupta@example.net>
+To: Karim Stewart <karim.stewart@example.com>
+Date: 2023-07-12
+Subject: Saffron Chat Support Launch: handing over the handoff notes
+
+Hello Karim,
+
+From Monday, Lena Farouk takes over the handoff notes on Saffron Chat Support Launch from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the macro library.
+
+Please copy Lena Farouk on anything new.
+
+Best,
+Andre Gupta
+escalation owner, Saffron Chat Support Launch
+Larkfield

@@ -1,0 +1,21 @@
+Sunita Andersson
+sunita.andersson@example.net
+
+I'm a Data Engineer based in Recife.
+
+Where I've worked
+
+I joined Tidewater Labs in 2021 as a Data Engineer. I built the pipelines that feed the company's weekly reporting, mostly in pandas. I trained the wider team on a new process. I turned loose questions from other teams into dashboards people trust, using PyTorch.
+
+I joined Driftwood Travel in 2018 as a Machine Learning Engineer and stayed until 2021. I ran the weekly planning meeting and kept it to thirty minutes. I cut a nightly job from four hours to forty minutes by rewriting it with Tableau. I wrote the documentation new joiners still start with.
+
+I joined Quillon Software in 2014 as a Junior Data Engineer and stayed until 2018. I trained and shipped a forecasting model that the finance team still uses. I presented quarterly results to the leadership team. I took over a stalled project and delivered it within a quarter.
+
+What I'm good at
+
+I'd call myself an expert in BigQuery. I'm advanced in PyTorch, Python and Sales Forecasting. I'm at an intermediate level in Excel and pandas. I'm a beginner in Tableau.
+
+Education
+
+I studied Statistics at Cedar Valley College (BSc, 2011).
+I also hold the Six Sigma Green Belt.

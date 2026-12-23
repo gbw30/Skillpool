@@ -1,0 +1,17 @@
+From: Samir Silva <samirs9@example.net>
+To: Bruno Haddad <bruno.haddad@example.com>
+Date: 2023-03-03
+Subject: Lumen Mobile Relaunch: budget question
+
+Hi Bruno,
+
+The Lumen Mobile Relaunch budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the accessibility pass: twice the hours we planned.
+
+Elena Olsen and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the release checklist?
+
+Thanks,
+Samir Silva
+mobile engineer, Lumen Mobile Relaunch
+Larkfield

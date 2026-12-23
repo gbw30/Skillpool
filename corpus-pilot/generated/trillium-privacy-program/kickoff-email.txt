@@ -1,0 +1,17 @@
+From: Erin Mwangi <erinm1@example.net>
+To: trillium-privacy-program@larkfield.example
+Date: 2024-05-13
+Subject: Trillium Privacy Program kickoff: who is doing what
+
+Hi all,
+
+Trillium Privacy Program starts this month, so here is the team.
+
+I am the contract reviewer for Trillium Privacy Program.
+Otto Carvalho (Compliance Officer) will be the case coordinator for Trillium Privacy Program.
+Mira Toure (Senior Corporate Counsel) joins Trillium Privacy Program as compliance lead.
+Wanda Pacheco (Customer Success Manager) will be the documentation owner for Trillium Privacy Program.
+Wanda starts on Trillium Privacy Program in 2024-05.
+
+Thanks,
+Erin

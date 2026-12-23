@@ -1,0 +1,16 @@
+From: Liam Reyes <liam.reyes@example.net>
+To: ion-observability-rollout@larkfield.example
+Date: 2023-03-18
+Subject: Ion Observability Rollout kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Ion Observability Rollout. This is who is on it.
+
+I am the tech lead for Ion Observability Rollout.
+Tariq Nguyen (Backend Engineer) will be the release manager for Ion Observability Rollout.
+Murphy, Dalia (DevOps Engineer, dalia.murphy@example.net) joins Ion Observability Rollout as backend engineer.
+Ahmed Mahlangu (Senior Platform Engineer) is our site reliability engineer on Ion Observability Rollout.
+
+Thanks,
+Liam

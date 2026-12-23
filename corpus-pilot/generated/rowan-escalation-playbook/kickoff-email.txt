@@ -1,0 +1,17 @@
+From: Ravi Stewart <rstewart37@example.com>
+To: rowan-escalation-playbook@larkfield.example
+Date: 2023-02-13
+Subject: Rowan Escalation Playbook kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Rowan Escalation Playbook. This is who is on it.
+
+I am the support lead for Rowan Escalation Playbook.
+D. Rossi (Customer Success Manager) will be the escalation owner for Rowan Escalation Playbook.
+Yusra Meyer (Customer Success Manager, yusram6@example.org) joins Rowan Escalation Playbook as success manager.
+Mateo Alvarez (Senior Executive Chef, mateo.alvarez@example.org) will be the kitchen lead for Rowan Escalation Playbook.
+Mateo Engel (Executive Chef) is our guest services contact on Rowan Escalation Playbook.
+
+Thanks,
+Ravi

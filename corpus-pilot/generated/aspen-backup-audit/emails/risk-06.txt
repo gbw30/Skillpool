@@ -1,0 +1,17 @@
+From: Cyrus Sorensen <cyrus.sorensen@example.com>
+To: Kenji Bianchi <kenjib8@example.org>
+Date: 2025-06-11
+Subject: Aspen Backup Audit: one risk to watch
+
+Hi Kenji,
+
+One thing on Aspen Backup Audit worries me. We depend on the vendor review, and only Anders Ito knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Thanks,
+Cyrus Sorensen
+IT lead, Aspen Backup Audit
+Larkfield

@@ -1,0 +1,17 @@
+From: Sana Delgado <sdelgado49@example.net>
+To: linden-certification-track@larkfield.example
+Date: 2023-06-26
+Subject: Linden Certification Track kickoff: who is doing what
+
+Hi all,
+
+Linden Certification Track starts this month, so here is the team.
+
+I am the assessment lead for Linden Certification Track.
+Amara Phillips (Education Coordinator, amarap1@example.org) will be the facilitator for Linden Certification Track.
+Amara starts on Linden Certification Track in 2023-06.
+D. Mwangi (Corporate Trainer) will be the course author for Linden Certification Track.
+Contreras, Catalina (Senior Instructional Designer, ccontreras97@example.org) joins Linden Certification Track as program lead.
+
+Thanks,
+Sana

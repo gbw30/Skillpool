@@ -1,0 +1,7 @@
+#sage-phone-line-upgrade channel, exported 2024-10-07
+
+[09:02] Petra Fischer: heads up, I am going to be late with the macro library.
+[09:05] Mateo Alvarez: thanks. the Salesforce piece for Sage Phone Line Upgrade is nearly there.
+[09:08] Petra Fischer: Mateo, can you look at the escalation path after that?
+[09:11] Mateo Alvarez: can it wait until tomorrow? I am out this afternoon.
+[09:14] Pablo Silva: reminder that the Sage Phone Line Upgrade review is on Thursday. Petra is presenting.

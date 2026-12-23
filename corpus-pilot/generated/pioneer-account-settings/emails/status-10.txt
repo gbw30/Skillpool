@@ -1,0 +1,17 @@
+From: Daniel Barros <danielb6@example.net>
+To: Paolo Park <ppark60@example.com>
+Date: 2025-01-28
+Subject: Pioneer Account Settings: where we are
+
+Hi Paolo,
+
+A short update on Pioneer Account Settings. I finished the accessibility pass yesterday, and Bianca Baker is about halfway through the release checklist.
+
+The GraphQL side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Regards,
+Daniel Barros
+sample coordinator, Pioneer Account Settings
+Larkfield

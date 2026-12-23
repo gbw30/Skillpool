@@ -1,0 +1,17 @@
+From: Magnus Zamora <magnus.zamora@example.org>
+To: aurora-badge-system@larkfield.example
+Date: 2024-05-07
+Subject: Aurora Badge System kickoff: who is doing what
+
+Hi all,
+
+Aurora Badge System starts this month, so here is the team.
+
+I am the security lead for Aurora Badge System.
+Alice Carvalho (Security Analyst) is our compliance contact on Aurora Badge System.
+jasmine.morales@example.com (Senior Security Engineer) is our security reviewer on Aurora Badge System.
+Eleni Cisneros (Systems Administrator) joins Aurora Badge System as IT lead.
+Diego Novak (Senior Mobile Developer, diego.novak@example.org) will be the mobile engineer for Aurora Badge System.
+
+Thanks,
+Magnus

@@ -1,0 +1,18 @@
+From: Milan Brennan <mbrennan49@example.org>
+To: summit-packaging-trial@larkfield.example
+Date: 2025-06-12
+Subject: Summit Packaging Trial kickoff: who is doing what
+
+Hi all,
+
+Summit Packaging Trial starts this month, so here is the team.
+
+I am the process owner for Summit Packaging Trial.
+Y. Vargas (Maintenance Technician) is our line lead on Summit Packaging Trial.
+ivan.jensen@example.net (Process Engineer) joins Summit Packaging Trial as maintenance lead.
+Adrian Jensen (Senior Site Supervisor) joins Summit Packaging Trial as design lead.
+Adrian starts on Summit Packaging Trial in 2025-06.
+Alejandro Mazur (Senior Electrician) will be the permit contact for Summit Packaging Trial.
+
+Thanks,
+Milan

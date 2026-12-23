@@ -1,0 +1,7 @@
+#quartz-accessibility-fixes channel, exported 2023-11-10
+
+[09:02] Sunita Olsen: morning. the release checklist is done on my side.
+[09:04] Emeka Tiwari: nice. I am still on the Node.js part of Quartz Accessibility Fixes.
+[09:06] Sunita Olsen: Emeka, can you look at the accessibility pass after that?
+[09:08] Emeka Tiwari: on it.
+[09:10] Gustavo Fontaine: reminder that the Quartz Accessibility Fixes review is on Thursday. Sunita Olsen is presenting.

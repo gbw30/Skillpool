@@ -1,0 +1,18 @@
+Cyrus Sorensen
+cyrus.sorensen@example.com
+
+I'm a Systems Administrator based in Denver.
+
+Where I've worked
+
+I joined Emberline Retail in 2019 as a Systems Administrator. I automated account cleanup and removed hundreds of stale logins, drawing on Okta. I ran the weekly planning meeting and kept it to thirty minutes. I looked after Incident Response for a company of two thousand people.
+
+I joined Tallgrass Bank in 2017 as a Junior Systems Administrator and stayed until 2019. I took over a stalled project and delivered it within a quarter. I led the response to a phishing incident and wrote the playbook that followed. I worked with three other departments on a company-wide deadline and hit it.
+
+What I'm good at
+
+I'd call myself an expert in Linux, Okta, AWS and Incident Response. I'm advanced in Wireshark. I'm at an intermediate level in Penetration Testing.
+
+Education
+
+I studied Information Security at Harborview University (BA, 2015).

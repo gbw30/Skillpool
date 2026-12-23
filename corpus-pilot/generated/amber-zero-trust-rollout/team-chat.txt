@@ -1,0 +1,7 @@
+#amber-zero-trust-rollout channel, exported 2025-11-22
+
+[09:02] Zoe Kato: does anyone have the latest copy of the incident drill?
+[09:04] Arjun Ziegler: nice. I am still on the Penetration Testing part of Amber Zero Trust Rollout.
+[09:06] Zoe Kato: Arjun, can you look at the patch schedule after that?
+[09:08] Arjun Ziegler: on it.
+[09:10] Dmitri Jimenez: reminder that the Amber Zero Trust Rollout review is on Thursday. Zoe is presenting.

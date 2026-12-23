@@ -1,0 +1,17 @@
+From: Mei Yusupov <myusupov55@example.org>
+To: Zanele Baker <zbaker17@example.com>
+Date: 2023-05-07
+Subject: Birch Device Refresh: budget question
+
+Hi Zanele,
+
+The Birch Device Refresh budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the incident drill: twice the hours we planned.
+
+Marco Keller and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the vendor review?
+
+Regards,
+Mei Yusupov
+security lead, Birch Device Refresh
+Larkfield

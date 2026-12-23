@@ -1,0 +1,15 @@
+From: Daniel Lopez <daniell3@example.com>
+To: Layla Singh <lsingh20@example.net>
+Date: 2025-11-25
+Subject: Vertex Reporting Pipeline: a favor
+
+Hi Layla,
+
+Could you spare an hour for Vertex Reporting Pipeline this week? Astrid Ferrari is putting together the data backfill and would value your view.
+
+No preparation needed. Astrid Ferrari will bring a draft.
+
+Best,
+Daniel Lopez
+data lead, Vertex Reporting Pipeline
+Larkfield

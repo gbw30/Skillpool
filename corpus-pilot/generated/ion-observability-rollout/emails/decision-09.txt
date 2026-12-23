@@ -1,0 +1,21 @@
+From: Tariq Nguyen <tariq.nguyen@example.org>
+To: Liam Reyes <liam.reyes@example.net>
+Date: 2023-03-08
+Subject: Ion Observability Rollout: what we decided
+
+Hello Liam,
+
+To confirm what we agreed about Ion Observability Rollout today:
+
+- Ahmed Mahlangu owns the rollback runbook until the end of the project.
+
+- I own the cutover checklist.
+
+- Nothing changes on the Docker side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Tariq Nguyen
+release manager, Ion Observability Rollout
+Larkfield

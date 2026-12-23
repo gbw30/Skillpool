@@ -1,0 +1,22 @@
+Anton Park
+anton.park@example.com
+
+I'm a Senior Accountant based in Lisbon.
+
+Where I've worked
+
+I joined Pinebridge Health in 2021 as a Senior Accountant. I built the model the leadership team plans against, drawing on SQL. I took over a stalled project and delivered it within a quarter.
+
+I joined Fernhill Insurance in 2019 as a Senior Accountant and stayed until 2021. I took the company through its first external audit. I handled a key vendor relationship and renegotiated the contract. I ran the books for a business with ninety million in revenue, relying on NetSuite.
+
+What I'm good at
+
+I'd call myself an expert in Tableau. I'm advanced in Accounts Payable and GAAP. I'm at an intermediate level in NetSuite and SQL.
+
+Education
+
+I studied Accounting at University of Westmarch (MSc, 2017).
+
+On the side
+
+Hackathon Entry: a side project I built in my own time.

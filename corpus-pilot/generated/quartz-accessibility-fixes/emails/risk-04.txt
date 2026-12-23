@@ -1,0 +1,17 @@
+From: Emeka Tiwari <emekat6@example.net>
+To: Gustavo Fontaine <gfontaine42@example.org>
+Date: 2023-02-28
+Subject: Quartz Accessibility Fixes: one risk to watch
+
+Hi Gustavo,
+
+One thing on Quartz Accessibility Fixes worries me. We depend on the performance budget, and only Sunita Pereira knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Thanks,
+Emeka Tiwari
+inventory planner, Quartz Accessibility Fixes
+Larkfield

@@ -1,0 +1,19 @@
+From: Sana Nakamura <sana.nakamura@example.com>
+To: arbor-lab-accreditation@larkfield.example
+Date: 2025-03-20
+Subject: Arbor Lab Accreditation kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Arbor Lab Accreditation. This is who is on it.
+
+I am the bench lead for Arbor Lab Accreditation.
+Pablo Almeida (Senior Laboratory Technician) is our method reviewer on Arbor Lab Accreditation.
+Pablo starts on Arbor Lab Accreditation in 2025-03.
+Andersson, Nikhil (Research Scientist) will be the sample coordinator for Arbor Lab Accreditation.
+Iyer, Lorenzo (Senior Analytical Chemist, lorenzoi4@example.com) will be the principal investigator for Arbor Lab Accreditation.
+X. Mbeki (Journalist) will be the community contact for Arbor Lab Accreditation.
+Miguel Tran (Senior Public Relations Manager) will be the press lead for Arbor Lab Accreditation.
+
+Thanks,
+Sana

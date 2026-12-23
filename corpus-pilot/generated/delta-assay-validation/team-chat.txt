@@ -1,0 +1,7 @@
+#delta-assay-validation channel, exported 2023-10-13
+
+[09:02] Lena Rao: heads up, I am going to be late with the sample log.
+[09:04] Jamal Phillips: nice. I am still on the Mass Spectrometry part of Delta Assay Validation.
+[09:06] Lena Rao: Jamal, can you look at the calibration run after that?
+[09:08] Jamal Phillips: on it.
+[09:10] Mei Kumar: reminder that the Delta Assay Validation review is on Thursday. Lena is presenting.

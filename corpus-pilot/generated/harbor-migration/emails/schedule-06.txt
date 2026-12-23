@@ -1,0 +1,15 @@
+From: Sunita Mazur <sunita.mazur@example.net>
+To: Joanna Kato <jkato93@example.net>
+Date: 2023-09-21
+Subject: Harbor Migration: moving the review
+
+Hi Joanna,
+
+Can we move the Harbor Migration review to the afternoon? Stefan Aydin is travelling in the morning and should be there.
+
+I would like twenty minutes on the on-call handover and the rest on the cutover checklist.
+
+Best,
+Sunita Mazur
+data analyst, Harbor Migration
+Larkfield

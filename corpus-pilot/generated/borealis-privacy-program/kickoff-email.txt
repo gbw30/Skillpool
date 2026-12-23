@@ -1,0 +1,17 @@
+From: Grace Mbeki <grace.mbeki@example.org>
+To: borealis-privacy-program@larkfield.example
+Date: 2025-01-17
+Subject: Borealis Privacy Program kickoff: who is doing what
+
+Hi all,
+
+Borealis Privacy Program starts this month, so here is the team.
+
+I am the contract reviewer for Borealis Privacy Program.
+I. Ibarra (Senior Corporate Counsel) is our case coordinator on Borealis Privacy Program.
+Renata Lambert (Corporate Counsel) is our lead counsel on Borealis Privacy Program.
+Lars Tran (Senior Data Engineer) is our data analyst on Borealis Privacy Program.
+Ahmed Diaz (Analytics Engineer, ahmed.diaz@example.net) will be the model owner for Borealis Privacy Program.
+
+Thanks,
+Grace

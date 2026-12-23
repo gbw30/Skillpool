@@ -1,0 +1,17 @@
+From: Tomas Nakamura <tomasn6@example.com>
+To: Nikhil Andersson <nikhila6@example.net>
+Date: 2024-07-27
+Subject: Cobalt Lab Accreditation: handing over the stability report
+
+Hello Nikhil,
+
+From Monday, Thabo Cisneros takes over the stability report on Cobalt Lab Accreditation from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the calibration run.
+
+Please copy Thabo Cisneros on anything new.
+
+Regards,
+Tomas Nakamura
+sample coordinator, Cobalt Lab Accreditation
+Larkfield

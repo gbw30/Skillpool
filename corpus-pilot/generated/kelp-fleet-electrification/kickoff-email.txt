@@ -1,0 +1,16 @@
+From: Aisha Sokolov <aisha.sokolov@example.net>
+To: kelp-fleet-electrification@larkfield.example
+Date: 2023-04-21
+Subject: Kelp Fleet Electrification kickoff: who is doing what
+
+Hi all,
+
+Kelp Fleet Electrification starts this month, so here is the team.
+
+I am the field lead for Kelp Fleet Electrification.
+Pereira, Jonas (Senior Energy Engineer) will be the reporting owner for Kelp Fleet Electrification.
+Hassan Ng (Senior Energy Engineer, hassan.ng@example.net) joins Kelp Fleet Electrification as sustainability lead.
+Murphy, Milan (Energy Engineer) joins Kelp Fleet Electrification as energy analyst.
+
+Thanks,
+Aisha

@@ -1,0 +1,17 @@
+From: Olga Weber <olgaw3@example.net>
+To: Nina Navarro <nina.navarro@example.org>
+Date: 2025-09-18
+Subject: Borealis Observability Rollout: one risk to watch
+
+Hi Nina,
+
+One thing on Borealis Observability Rollout worries me. We depend on the load test plan, and only Irina Mazur knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Thanks,
+Olga Weber
+site reliability engineer, Borealis Observability Rollout
+Larkfield

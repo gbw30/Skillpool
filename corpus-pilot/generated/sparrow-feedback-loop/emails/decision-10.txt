@@ -1,0 +1,21 @@
+From: Mehmet Bauer <mbauer77@example.net>
+To: Tomas Banerjee <tomas.banerjee@example.net>
+Date: 2025-02-04
+Subject: Sparrow Feedback Loop: what we decided
+
+Hello Tomas,
+
+To confirm what we agreed about Sparrow Feedback Loop today:
+
+- S. Kim owns the satisfaction survey until the end of the project.
+
+- I own the escalation path.
+
+- Nothing changes on the Conflict Resolution side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Mehmet Bauer
+documentation owner, Sparrow Feedback Loop
+Larkfield

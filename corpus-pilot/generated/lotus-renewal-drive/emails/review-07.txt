@@ -1,0 +1,19 @@
+From: Liam Quispe <lquispe14@example.org>
+To: Sergio Bose <sergio.bose@example.com>
+Date: 2023-11-04
+Subject: Lotus Renewal Drive: comments on the customer demo
+
+Hi Sergio,
+
+I read the customer demo for Lotus Renewal Drive. We are close. Two things before it goes out:
+
+1. The Salesforce section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Darius Hoffman should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Liam Quispe
+deal lead, Lotus Renewal Drive
+Larkfield

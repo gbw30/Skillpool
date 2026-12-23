@@ -1,0 +1,18 @@
+Felix Keller
+felix.keller@example.com
+
+I'm a Senior Frontend Engineer based in Lisbon.
+
+Where I've worked
+
+I joined Sundial Energy in 2019 as a Senior Frontend Engineer. I rebuilt the signup flow and raised completion by a fifth, using React. I presented quarterly results to the leadership team.
+
+I joined Tallgrass Bank in 2016 as a Web Developer and stayed until 2019. I shipped features used by thousands of customers every week, mostly in React. I handled a key vendor relationship and renegotiated the contract.
+
+What I'm good at
+
+I'd call myself an expert in Figma. I'm advanced in Swift and GraphQL. I'm at an intermediate level in React. I'm a beginner in Vue and Scientific Writing.
+
+Education
+
+I studied Software Engineering at Harborview University (BA, 2013).

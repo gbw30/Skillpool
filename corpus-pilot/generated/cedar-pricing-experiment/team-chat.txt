@@ -1,0 +1,8 @@
+#cedar-pricing-experiment channel, exported 2025-10-10
+
+[09:02] Wanda Tanaka: quick update: I finished the findings deck yesterday.
+[09:04] Emeka Ueda: nice. I am still on the A/B Testing part of Cedar Pricing Experiment.
+[09:06] Wanda Tanaka: Emeka, can you look at the findings deck after that?
+[09:08] Emeka Ueda: on it.
+[09:10] Wanda Tanaka: I have run Miro for a whole team before, happy to own it here.
+[09:12] Georgia Silva: reminder that the Cedar Pricing Experiment review is on Thursday. Wanda is presenting.

@@ -1,0 +1,18 @@
+Rafael Yusupov
+rafaely5@example.com
+
+I'm a Frontend Engineer based in Recife.
+
+Where I've worked
+
+I joined Redfern Robotics in 2019 as a Frontend Engineer. I shipped features used by thousands of customers every week, mostly in Vue. I worked with three other departments on a company-wide deadline and hit it. I set up the test suite and brought flaky tests under control.
+
+I joined Sundial Energy in 2015 as a Frontend Engineer and stayed until 2019. I trained the wider team on a new process. I paired with designers to turn mockups into working screens. I took over a stalled project and delivered it within a quarter.
+
+What I'm good at
+
+I'm advanced in GraphQL, Node.js and JavaScript. I'm at an intermediate level in CSS, Figma, Vue, Data Privacy and Regulatory Compliance.
+
+Education
+
+I studied Software Engineering at Cedar Valley College (MSc, 2011).

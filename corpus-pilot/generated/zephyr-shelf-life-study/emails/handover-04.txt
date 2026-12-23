@@ -1,0 +1,17 @@
+From: Beatriz Demir <bdemir43@example.org>
+To: Lorenzo Kato <lkato61@example.com>
+Date: 2024-02-01
+Subject: Zephyr Shelf Life Study: handing over the control batch
+
+Hello Lorenzo,
+
+From Monday, Goran Diaz takes over the control batch on Zephyr Shelf Life Study from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the sample log.
+
+Please copy Goran Diaz on anything new.
+
+Regards,
+Beatriz Demir
+sample coordinator, Zephyr Shelf Life Study
+Larkfield

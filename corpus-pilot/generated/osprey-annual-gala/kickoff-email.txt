@@ -1,0 +1,17 @@
+From: Greta Khoury <gretak6@example.org>
+To: osprey-annual-gala@larkfield.example
+Date: 2025-05-11
+Subject: Osprey Annual Gala kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Osprey Annual Gala. This is who is on it.
+
+I am the guest services contact for Osprey Annual Gala.
+Dang, Daniel (Executive Chef) is our food safety owner on Osprey Annual Gala.
+vdelgado36@example.com (Senior Event Planner) joins Osprey Annual Gala as event lead.
+rosa.rivera@example.com (Compensation Analyst) will be the recruiter for Osprey Annual Gala.
+G. Hoffman (Senior People Partner, ghoffman68@example.org) joins Osprey Annual Gala as people lead.
+
+Thanks,
+Greta

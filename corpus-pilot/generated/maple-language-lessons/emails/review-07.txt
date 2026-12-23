@@ -1,0 +1,19 @@
+From: Amara Achebe <amara.achebe@example.com>
+To: Naomi Oconnor <naomio4@example.com>
+Date: 2023-01-14
+Subject: Maple Language Lessons: comments on the workshop slides
+
+Hi Naomi,
+
+I read the workshop slides for Maple Language Lessons. We are close. Two things before it goes out:
+
+1. The Mentoring section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Florence Mbeki should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Amara Achebe
+facilitator, Maple Language Lessons
+Larkfield

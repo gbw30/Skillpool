@@ -1,0 +1,16 @@
+From: Gareth Engel <garethe2@example.org>
+To: pioneer-scrap-reduction@larkfield.example
+Date: 2025-01-25
+Subject: Pioneer Scrap Reduction kickoff: who is doing what
+
+Hi all,
+
+Pioneer Scrap Reduction starts this month, so here is the team.
+
+I am the quality lead for Pioneer Scrap Reduction.
+Lars Aguilar (Process Engineer) is our maintenance lead on Pioneer Scrap Reduction.
+Kenji Sato (Senior Process Engineer, kenjis8@example.com) will be the line lead for Pioneer Scrap Reduction.
+M. Brennan (Production Supervisor, mbrennan49@example.org) will be the process owner for Pioneer Scrap Reduction.
+
+Thanks,
+Gareth

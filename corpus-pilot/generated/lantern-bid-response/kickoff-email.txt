@@ -1,0 +1,16 @@
+From: Miguel Reyes <miguelr2@example.org>
+To: lantern-bid-response@larkfield.example
+Date: 2025-02-10
+Subject: Lantern Bid Response kickoff: who is doing what
+
+Hi all,
+
+Lantern Bid Response starts this month, so here is the team.
+
+I am the partner manager for Lantern Bid Response.
+csorensen84@example.com (Partnerships Manager) joins Lantern Bid Response as sales engineer.
+bmurphy31@example.org (Sales Engineer) is our deal lead on Lantern Bid Response.
+Dmitri Ibarra (Partnerships Manager) will be the operations analyst for Lantern Bid Response.
+
+Thanks,
+Miguel

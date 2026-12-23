@@ -1,0 +1,22 @@
+Akira Keller
+akeller77@example.com
+
+I'm a Support Engineer based in Tampa.
+
+Where I've worked
+
+I joined Paperbirch Publishing in 2019 as a Support Engineer. I set up the tooling for a forty-person support team, built around SQL. I worked with three other departments on a company-wide deadline and hit it. I answered the hardest tickets and wrote them up so nobody had to solve them twice.
+
+I joined Stonebridge Capital in 2017 as a Support Engineer and stayed until 2019. I handled a key vendor relationship and renegotiated the contract. I cut first-response time from nine hours to two.
+
+What I'm good at
+
+I'd call myself an expert in Technical Writing. I'm at an intermediate level in Salesforce, SQL, PyTorch and Case Management. I'm a beginner in Troubleshooting and Conflict Resolution.
+
+Education
+
+I studied Information Systems at Northfield Polytechnic (BSc, 2014).
+
+On the side
+
+Mapstack: a side project I built in my own time.

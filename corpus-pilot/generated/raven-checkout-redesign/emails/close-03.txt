@@ -1,0 +1,17 @@
+From: Agnes Rosen <agnesr6@example.net>
+To: Theo Okonkwo <tokonkwo26@example.net>
+Date: 2025-01-02
+Subject: Raven Checkout Redesign: closing out
+
+Hello Theo,
+
+We are nearly done with Raven Checkout Redesign. What is left is the accessibility pass, which Ayumi Demir will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Regards,
+Agnes Rosen
+web engineer, Raven Checkout Redesign
+Larkfield

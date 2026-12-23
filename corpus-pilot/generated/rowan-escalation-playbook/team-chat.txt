@@ -1,0 +1,8 @@
+#rowan-escalation-playbook channel, exported 2023-09-09
+
+[09:02] Yusra Meyer: morning. the handoff notes is done on my side.
+[09:06] Ravi Stewart: nice. I am still on the Conflict Resolution part of Rowan Escalation Playbook.
+[09:10] Yusra Meyer: Ravi, can you look at the macro library after that?
+[09:14] Ravi Stewart: can it wait until tomorrow? I am out this afternoon.
+[09:18] Ravi Stewart: I used Freshdesk for two years at my last job, so I can take that part.
+[09:22] Dorothy Rossi: reminder that the Rowan Escalation Playbook review is on Thursday. Yusra is presenting.

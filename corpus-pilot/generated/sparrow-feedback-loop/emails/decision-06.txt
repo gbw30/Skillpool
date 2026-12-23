@@ -1,0 +1,21 @@
+From: Hana Kovacs <hana.kovacs@example.com>
+To: Samir Kim <skim19@example.net>
+Date: 2025-08-22
+Subject: Sparrow Feedback Loop: what we decided
+
+Hello Samir,
+
+To confirm what we agreed about Sparrow Feedback Loop today:
+
+- Mehmet Bauer owns the handoff notes until the end of the project.
+
+- I own the escalation path.
+
+- Nothing changes on the Customer Onboarding side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Hana Kovacs
+escalation owner, Sparrow Feedback Loop
+Larkfield

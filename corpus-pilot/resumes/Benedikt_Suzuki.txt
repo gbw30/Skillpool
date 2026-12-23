@@ -1,0 +1,18 @@
+Benedikt Suzuki
+benedikts3@example.org
+
+I'm a Security Analyst based in Toronto.
+
+Where I've worked
+
+I joined Mistral Telecom in 2018 as a Security Analyst. I closed out an external audit with no major findings. I presented quarterly results to the leadership team. I led the response to a phishing incident and wrote the playbook that followed.
+
+I joined Tidewater Labs in 2016 as a Junior Security Analyst and stayed until 2018. I mentored two junior colleagues through their first year. I looked after AWS for a company of two thousand people.
+
+What I'm good at
+
+I'd call myself an expert in Linux, Python and Vulnerability Management. I'm advanced in AWS. I'm at an intermediate level in Incident Response.
+
+Education
+
+I studied Information Security at Northfield Polytechnic (MSc, 2012).

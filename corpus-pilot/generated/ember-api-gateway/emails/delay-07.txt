@@ -1,0 +1,15 @@
+From: Anders Adeyemi <andersa4@example.org>
+To: Noah Lindberg <noah.lindberg@example.net>
+Date: 2025-07-10
+Subject: Ember API Gateway: new date for the capacity forecast
+
+Hi Noah,
+
+We will be four days late with the capacity forecast for Ember API Gateway. The supplier sent the wrong file and we only noticed today.
+
+Hassan Torres is on the phone with them now. Nothing else moves, the load test plan included.
+
+Best,
+Anders Adeyemi
+tech lead, Ember API Gateway
+Larkfield

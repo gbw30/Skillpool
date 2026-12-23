@@ -1,0 +1,17 @@
+From: Priya Garcia <priyag1@example.net>
+To: Aisha Chen <aisha.chen@example.com>
+Date: 2023-07-25
+Subject: Dynamo Disaster Recovery Test: where we are
+
+Hi Aisha,
+
+A short update on Dynamo Disaster Recovery Test. I finished the rollback runbook yesterday, and Jasmine Ozturk is about halfway through the cutover checklist.
+
+The PostgreSQL side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Regards,
+Priya Garcia
+release manager, Dynamo Disaster Recovery Test
+Larkfield

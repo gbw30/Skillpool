@@ -1,0 +1,17 @@
+From: Florence Mbeki <florencem4@example.com>
+To: maple-language-lessons@larkfield.example
+Date: 2023-03-26
+Subject: Maple Language Lessons kickoff: who is doing what
+
+Hi all,
+
+Maple Language Lessons starts this month, so here is the team.
+
+I am the program lead for Maple Language Lessons.
+Maria Romano (Senior Education Coordinator) will be the assessment lead for Maple Language Lessons.
+Maria starts on Maple Language Lessons in 2023-03.
+Oconnor, Naomi (Corporate Trainer, naomio4@example.com) joins Maple Language Lessons as course author.
+Achebe, Amara (Instructional Designer, amara.achebe@example.com) joins Maple Language Lessons as facilitator.
+
+Thanks,
+Florence

@@ -1,0 +1,21 @@
+From: Alice Carvalho <alice.carvalho@example.org>
+To: Diego Novak <diego.novak@example.org>
+Date: 2024-02-26
+Subject: Aurora Badge System: what we decided
+
+Hello Diego,
+
+To confirm what we agreed about Aurora Badge System today:
+
+- Magnus Zamora owns the laptop inventory until the end of the project.
+
+- I own the incident drill.
+
+- Nothing changes on the Active Directory side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Alice Carvalho
+compliance contact, Aurora Badge System
+Larkfield

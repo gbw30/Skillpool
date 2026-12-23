@@ -1,0 +1,17 @@
+From: Simone Gomez <simoneg4@example.org>
+To: rowan-town-hall-broadcast@larkfield.example
+Date: 2023-03-20
+Subject: Rowan Town Hall Broadcast kickoff: who is doing what
+
+Hi all,
+
+Rowan Town Hall Broadcast starts this month, so here is the team.
+
+I am the producer for Rowan Town Hall Broadcast.
+Okafor, Yusra (Translator) will be the press lead for Rowan Town Hall Broadcast.
+Jonas Adeyemi (Senior Journalist, jonasa9@example.com) joins Rowan Town Hall Broadcast as community contact.
+Nasser Nguyen (Public Relations Manager) joins Rowan Town Hall Broadcast as editor.
+Astrid Ramos (Senior Architectural Designer) is our design lead on Rowan Town Hall Broadcast.
+
+Thanks,
+Simone

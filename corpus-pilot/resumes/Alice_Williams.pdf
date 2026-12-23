@@ -1,0 +1,63 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (skillpool)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 <<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+>>
+>>
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Contents 5 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 1107
+>>
+stream
+BT /F1 10 Tf 12 TL 54 728 Td (Alice Williams) Tj T* (Senior Security Analyst) Tj T* (alice.williams@example.com | 555-0141 | Austin) Tj T* T* (EXPERIENCE) Tj T* (Senior Security Analyst, Northgate Logistics \(2021 to present\)) Tj T* (- Led the response to a phishing incident and wrote the playbook that followed.) Tj T* (- Took over a stalled project and delivered it within a quarter.) Tj T* (- Looked after Penetration Testing for a company of two thousand people.) Tj T* T* (Junior Security Analyst, Tidewater Labs \(2019 to 2021\)) Tj T* (- Presented quarterly results to the leadership team.) Tj T* (- Automated account cleanup and removed hundreds of stale logins, drawing on Python.) Tj T* T* (EDUCATION) Tj T* (MSc in Information Security, University of Westmarch, 2017) Tj T* T* (SKILLS) Tj T* (Vulnerability Management \(intermediate\), Wireshark \(expert\), AWS \(expert\), Penetration) Tj T* (Testing \(beginner\), Incident Response \(advanced\), Python \(expert\)) Tj T* T* (CERTIFICATIONS) Tj T* (CISSP) Tj T* T* (PROJECTS) Tj T* (Fieldnotes: a side project I built in my own time.) Tj T* ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000166 00000 n 
+0000000374 00000 n 
+trailer
+<<
+/Size 6
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+1533
+%%EOF

@@ -1,0 +1,17 @@
+From: Ivan Petrov <ipetrov69@example.net>
+To: Lucia Lee <llee40@example.com>
+Date: 2025-05-25
+Subject: Sterling Help Center Rebuild: one risk to watch
+
+Hi Lucia,
+
+One thing on Sterling Help Center Rebuild worries me. We depend on the macro library, and only Nasser Nielsen knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Regards,
+Ivan Petrov
+documentation owner, Sterling Help Center Rebuild
+Larkfield

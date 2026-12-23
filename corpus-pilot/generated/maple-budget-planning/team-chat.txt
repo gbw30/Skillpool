@@ -1,0 +1,8 @@
+#maple-budget-planning channel, exported 2024-12-16
+
+[09:02] Hassan Georgiou: quick update: I finished the variance report yesterday.
+[09:06] Diego Ortiz: nice. I am still on the Tableau part of Maple Budget Planning.
+[09:10] Hassan Georgiou: Diego, can you look at the vendor reconciliation after that?
+[09:14] Diego Ortiz: yes, will do.
+[09:18] Diego Ortiz: I used QuickBooks for two years at my last job, so I can take that part.
+[09:22] Priya Zhang: reminder that the Maple Budget Planning review is on Thursday. Hassan is presenting.

@@ -1,0 +1,15 @@
+From: Priya Garcia <priyag1@example.net>
+To: Jasmine Ozturk <jasmineo9@example.org>
+Date: 2023-10-01
+Subject: Dynamo Disaster Recovery Test: a favor
+
+Hi Jasmine,
+
+Could you spare an hour for Dynamo Disaster Recovery Test this week? Aisha Chen is putting together the capacity forecast and would value your view.
+
+No preparation needed. Aisha Chen will bring a draft.
+
+Thanks,
+Priya Garcia
+release manager, Dynamo Disaster Recovery Test
+Larkfield

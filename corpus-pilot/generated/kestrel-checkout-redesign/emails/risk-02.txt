@@ -1,0 +1,17 @@
+From: Sunita Mazur <sunita.mazur@example.net>
+To: Uma Costa <umac8@example.com>
+Date: 2025-05-11
+Subject: Kestrel Checkout Redesign: one risk to watch
+
+Hi Uma,
+
+One thing on Kestrel Checkout Redesign worries me. We depend on the component audit, and only Lucia Amari knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Regards,
+Sunita Mazur
+data analyst, Kestrel Checkout Redesign
+Larkfield

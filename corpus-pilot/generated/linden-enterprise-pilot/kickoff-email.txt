@@ -1,0 +1,18 @@
+From: Karim Yilmaz <kyilmaz13@example.org>
+To: linden-enterprise-pilot@larkfield.example
+Date: 2025-01-09
+Subject: Linden Enterprise Pilot kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Linden Enterprise Pilot. This is who is on it.
+
+I am the operations analyst for Linden Enterprise Pilot.
+Rosa Shah (Senior Account Executive) will be the sales engineer for Linden Enterprise Pilot.
+Lorenzo Lambert (Partnerships Manager) will be the partner manager for Linden Enterprise Pilot.
+Y. Phillips (Sales Engineer) will be the deal lead for Linden Enterprise Pilot.
+Novak, Lorenzo (Support Engineer) will be the documentation owner for Linden Enterprise Pilot.
+Gareth Diaz (Customer Success Manager) will be the success manager for Linden Enterprise Pilot.
+
+Thanks,
+Karim

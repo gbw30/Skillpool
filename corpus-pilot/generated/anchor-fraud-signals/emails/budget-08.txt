@@ -1,0 +1,17 @@
+From: Naomi Richter <naomi.richter@example.org>
+To: Catalina Eriksen <catalinae3@example.com>
+Date: 2023-02-11
+Subject: Anchor Fraud Signals: budget question
+
+Hi Catalina,
+
+The Anchor Fraud Signals budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the data backfill: twice the hours we planned.
+
+D. Andersson and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the metric definitions?
+
+Regards,
+Naomi Richter
+analytics engineer, Anchor Fraud Signals
+Larkfield

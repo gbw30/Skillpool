@@ -1,0 +1,20 @@
+Lena Lambert
+lena.lambert@example.com
+
+I'm a Mobile Developer based in Toronto.
+
+Where I've worked
+
+I joined Mistral Telecom in 2023 as a Mobile Developer. I paired with designers to turn mockups into working screens. I wrote the documentation new joiners still start with.
+
+I joined Pinebridge Health in 2020 as a Mobile Developer and stayed until 2023. I shipped features used by thousands of customers every week, mostly in CSS. I worked with three other departments on a company-wide deadline and hit it.
+
+I joined Ironbark Systems in 2016 as a Mobile Developer and stayed until 2020. I set up the test suite and brought flaky tests under control. I took over a stalled project and delivered it within a quarter.
+
+What I'm good at
+
+I'm advanced in Vue, CSS and JavaScript. I'm at an intermediate level in GraphQL. I'm a beginner in Figma.
+
+Education
+
+I studied Software Engineering at Lakeshore Institute of Technology (MSc, 2014).

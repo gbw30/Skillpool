@@ -1,0 +1,18 @@
+From: Priya Navarro <priyan5@example.net>
+To: tamarack-escalation-playbook@larkfield.example
+Date: 2023-05-08
+Subject: Tamarack Escalation Playbook kickoff: who is doing what
+
+Hi all,
+
+Tamarack Escalation Playbook starts this month, so here is the team.
+
+I am the support lead for Tamarack Escalation Playbook.
+K. Gupta (Senior Support Engineer) is our documentation owner on Tamarack Escalation Playbook.
+Adrian Lindberg (Senior Support Lead) is our success manager on Tamarack Escalation Playbook.
+P. Zamora (Customer Success Manager) is our escalation owner on Tamarack Escalation Playbook.
+Quentin Jensen (Public Relations Manager, quentinj8@example.com) will be the producer for Tamarack Escalation Playbook.
+Ximena Mbeki (Journalist) will be the press lead for Tamarack Escalation Playbook.
+
+Thanks,
+Priya

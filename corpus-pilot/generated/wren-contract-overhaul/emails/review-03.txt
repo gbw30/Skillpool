@@ -1,0 +1,19 @@
+From: Ivan Toure <ivan.toure@example.net>
+To: Liam Adeyemi <ladeyemi87@example.net>
+Date: 2023-12-25
+Subject: Wren Contract Overhaul: comments on the clause library
+
+Hi Liam,
+
+I read the clause library for Wren Contract Overhaul. We are close. Two things before it goes out:
+
+1. The Contract Drafting section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Ahmed Shah should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Ivan Toure
+lead counsel, Wren Contract Overhaul
+Larkfield

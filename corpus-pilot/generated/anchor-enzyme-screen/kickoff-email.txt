@@ -1,0 +1,18 @@
+From: Alejandro Sato <alejandros3@example.com>
+To: anchor-enzyme-screen@larkfield.example
+Date: 2024-06-19
+Subject: Anchor Enzyme Screen kickoff: who is doing what
+
+Hi all,
+
+Anchor Enzyme Screen starts this month, so here is the team.
+
+I am the method reviewer for Anchor Enzyme Screen.
+Lorenzo Kato (Laboratory Technician, lkato61@example.com) will be the sample coordinator for Anchor Enzyme Screen.
+tnair22@example.net (Laboratory Technician) joins Anchor Enzyme Screen as principal investigator.
+Beatriz Demir (Senior Analytical Chemist, bdemir43@example.org) is our bench lead on Anchor Enzyme Screen.
+N. Tanaka (Senior Security Analyst) will be the IT lead for Anchor Enzyme Screen.
+Grace Gomez (IT Administrator) is our security lead on Anchor Enzyme Screen.
+
+Thanks,
+Alejandro

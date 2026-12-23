@@ -1,0 +1,7 @@
+#granite-cold-chain-upgrade channel, exported 2023-10-07
+
+[09:02] Andre Khan: morning. the customs paperwork is done on my side.
+[09:04] Sergio Andersson: nice. I am still on the Customs Clearance part of Granite Cold Chain Upgrade.
+[09:06] Andre Khan: Sergio, can you look at the stock count after that?
+[09:08] Sergio Andersson: can it wait until tomorrow? I am out this afternoon.
+[09:10] Diego Yang: reminder that the Granite Cold Chain Upgrade review is on Thursday. Andre is presenting.

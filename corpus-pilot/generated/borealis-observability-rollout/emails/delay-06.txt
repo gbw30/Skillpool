@@ -1,0 +1,15 @@
+From: Olga Weber <olgaw3@example.net>
+To: Irina Mazur <irina.mazur@example.net>
+Date: 2025-06-13
+Subject: Borealis Observability Rollout: new date for the load test plan
+
+Hi Irina,
+
+We will be four days late with the load test plan for Borealis Observability Rollout. The supplier sent the wrong file and we only noticed today.
+
+Nina Navarro is on the phone with them now. Nothing else moves, the rollback runbook included.
+
+Regards,
+Olga Weber
+site reliability engineer, Borealis Observability Rollout
+Larkfield

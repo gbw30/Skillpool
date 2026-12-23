@@ -1,0 +1,18 @@
+Alice Farouk
+afarouk99@example.org
+
+I'm a Full Stack Developer based in Lisbon.
+
+Where I've worked
+
+I joined Corvid Analytics in 2021 as a Full Stack Developer. I set up the test suite and brought flaky tests under control. I trained the wider team on a new process. I shipped features used by thousands of customers every week, mostly in Kotlin.
+
+I joined Sundial Energy in 2017 as a Web Developer and stayed until 2021. I worked with three other departments on a company-wide deadline and hit it. I paired with designers to turn mockups into working screens. I handled a key vendor relationship and renegotiated the contract.
+
+What I'm good at
+
+I'd call myself an expert in Swift and HVAC. I'm advanced in JavaScript, Kotlin and E-Learning Development. I'm at an intermediate level in GraphQL and React. I'm a beginner in Node.js and CSS.
+
+Education
+
+I studied Software Engineering at Cedar Valley College (BSc, 2014).

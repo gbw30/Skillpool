@@ -1,0 +1,7 @@
+#crane-loading-dock-extension channel, exported 2023-11-24
+
+[09:02] Ivan Petrov: heads up, I am going to be late with the lift inspection.
+[09:05] Quentin Popescu: nice. I am still on the Blueprint Reading part of Crane Loading Dock Extension.
+[09:08] Ivan Petrov: Quentin, can you look at the floor plan after that?
+[09:11] Quentin Popescu: sure, after lunch.
+[09:14] Kenji Bianchi: reminder that the Crane Loading Dock Extension review is on Thursday. Ivan is presenting.

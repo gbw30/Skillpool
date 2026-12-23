@@ -1,0 +1,17 @@
+From: Arjun Ziegler <aziegler83@example.com>
+To: Mira Ahmadi <miraa5@example.com>
+Date: 2025-10-08
+Subject: Amber Zero Trust Rollout: handing over the access audit
+
+Hello Mira,
+
+From Monday, Zoe Kato takes over the access audit on Amber Zero Trust Rollout from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the laptop inventory.
+
+Please copy Zoe Kato on anything new.
+
+Regards,
+Arjun Ziegler
+security reviewer, Amber Zero Trust Rollout
+Larkfield

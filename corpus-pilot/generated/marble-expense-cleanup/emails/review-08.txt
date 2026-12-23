@@ -1,0 +1,19 @@
+From: Daniel Engel <daniel.engel@example.net>
+To: Sergio Almeida <salmeida57@example.org>
+Date: 2025-08-17
+Subject: Marble Expense Cleanup: comments on the board numbers
+
+Hi Sergio,
+
+I read the board numbers for Marble Expense Cleanup. We are close. Two things before it goes out:
+
+1. The Accounts Payable section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Kamala Keller should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Thanks,
+Daniel Engel
+clinical lead, Marble Expense Cleanup
+Larkfield

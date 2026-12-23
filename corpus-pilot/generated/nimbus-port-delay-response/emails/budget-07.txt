@@ -1,0 +1,17 @@
+From: Maria Varga <maria.varga@example.net>
+To: Yusuf Rao <yrao83@example.net>
+Date: 2023-08-27
+Subject: Nimbus Port Delay Response: budget question
+
+Hi Yusuf,
+
+The Nimbus Port Delay Response budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the slotting plan: twice the hours we planned.
+
+Benedikt Murphy and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the stock count?
+
+Best,
+Maria Varga
+inventory planner, Nimbus Port Delay Response
+Larkfield

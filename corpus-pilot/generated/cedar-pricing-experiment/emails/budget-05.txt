@@ -1,0 +1,17 @@
+From: Georgia Silva <georgia.silva@example.com>
+To: Emeka Ueda <emekau3@example.org>
+Date: 2025-02-21
+Subject: Cedar Pricing Experiment: budget question
+
+Hi Emeka,
+
+The Cedar Pricing Experiment budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the findings deck: twice the hours we planned.
+
+A. Obi and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the prototype review?
+
+Regards,
+Georgia Silva
+design lead, Cedar Pricing Experiment
+Larkfield

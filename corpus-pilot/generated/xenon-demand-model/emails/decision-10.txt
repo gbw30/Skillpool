@@ -1,0 +1,21 @@
+From: Sofia Morales <sofia.morales@example.net>
+To: Jin Rahman <jinr6@example.com>
+Date: 2025-05-12
+Subject: Xenon Demand Model: what we decided
+
+Hello Jin,
+
+To confirm what we agreed about Xenon Demand Model today:
+
+- Sunita Andersson owns the model evaluation until the end of the project.
+
+- I own the data backfill.
+
+- Nothing changes on the dbt side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Sofia Morales
+model owner, Xenon Demand Model
+Larkfield

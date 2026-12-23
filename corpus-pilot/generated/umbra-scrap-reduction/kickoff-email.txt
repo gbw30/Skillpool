@@ -1,0 +1,18 @@
+From: Grace Kovacs <grace.kovacs@example.net>
+To: umbra-scrap-reduction@larkfield.example
+Date: 2024-06-07
+Subject: Umbra Scrap Reduction kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Umbra Scrap Reduction. This is who is on it.
+
+I am the line lead for Umbra Scrap Reduction.
+Salma Larsen (Process Engineer) will be the process owner for Umbra Scrap Reduction.
+Salma starts on Umbra Scrap Reduction in 2024-06.
+Dogan, Farah (Maintenance Technician) is our quality lead on Umbra Scrap Reduction.
+Vikram Richter (Maintenance Technician, vikram.richter@example.com) is our maintenance lead on Umbra Scrap Reduction.
+A. Watanabe (Senior Microbiologist, astrid.watanabe@example.net) is our sample coordinator on Umbra Scrap Reduction.
+
+Thanks,
+Grace

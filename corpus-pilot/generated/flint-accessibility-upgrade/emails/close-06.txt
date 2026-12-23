@@ -1,0 +1,17 @@
+From: Kai Mancini <kai.mancini@example.com>
+To: Georgia Bianchi <georgia.bianchi@example.com>
+Date: 2023-11-22
+Subject: Flint Accessibility Upgrade: closing out
+
+Hello Georgia,
+
+We are nearly done with Flint Accessibility Upgrade. What is left is the punch list, which Ravi Bianchi will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Regards,
+Kai Mancini
+tech lead, Flint Accessibility Upgrade
+Larkfield

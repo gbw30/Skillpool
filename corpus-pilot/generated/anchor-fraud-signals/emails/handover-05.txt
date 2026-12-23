@@ -1,0 +1,17 @@
+From: Catalina Eriksen <catalinae3@example.com>
+To: Naomi Richter <naomi.richter@example.org>
+Date: 2023-04-12
+Subject: Anchor Fraud Signals: handing over the model evaluation
+
+Hello Naomi,
+
+From Monday, Darius Andersson takes over the model evaluation on Anchor Fraud Signals from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the metric definitions.
+
+Please copy Darius Andersson on anything new.
+
+Regards,
+Catalina Eriksen
+data lead, Anchor Fraud Signals
+Larkfield

@@ -1,0 +1,17 @@
+From: Ingrid Fernandez <ingrid.fernandez@example.org>
+To: fern-launch-campaign@larkfield.example
+Date: 2023-01-04
+Subject: Fern Launch Campaign kickoff: who is doing what
+
+Hi all,
+
+Fern Launch Campaign starts this month, so here is the team.
+
+I am the designer for Fern Launch Campaign.
+Okonkwo, Adrian (Marketing Analyst, adrian.okonkwo@example.org) is our campaign lead on Fern Launch Campaign.
+Magnus Keller (Marketing Analyst) is our content owner on Fern Launch Campaign.
+Boris Ahmadi (Marketing Analyst) joins Fern Launch Campaign as marketing analyst.
+Dalia Kumar (Sustainability Analyst) joins Fern Launch Campaign as sustainability lead.
+
+Thanks,
+Ingrid

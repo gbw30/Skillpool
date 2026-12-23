@@ -1,0 +1,7 @@
+#badger-password-reset-rework channel, exported 2025-11-02
+
+[09:02] Arjun Castillo: quick update: I finished the vendor review yesterday.
+[09:05] Lena Singh: nice. I am still on the AWS part of Badger Password Reset Rework.
+[09:08] Arjun Castillo: Lena, can you look at the access audit after that?
+[09:11] Lena Singh: yes, will do.
+[09:14] Rosa Ahmadi: reminder that the Badger Password Reset Rework review is on Thursday. Arjun Castillo is presenting.

@@ -1,0 +1,18 @@
+From: Astrid Greco <astrid.greco@example.org>
+To: mesa-canteen-reopening@larkfield.example
+Date: 2025-02-22
+Subject: Mesa Canteen Reopening kickoff: who is doing what
+
+Hi all,
+
+Mesa Canteen Reopening starts this month, so here is the team.
+
+I am the guest services contact for Mesa Canteen Reopening.
+Ferrari, Renata (Executive Chef, renataf3@example.com) is our kitchen lead on Mesa Canteen Reopening.
+elenas3@example.com (Catering Manager) will be the event lead for Mesa Canteen Reopening.
+O. Dubois (Executive Chef, olgad1@example.net) joins Mesa Canteen Reopening as food safety owner.
+Erin Ibarra (Curriculum Developer) will be the program lead for Mesa Canteen Reopening.
+Sana Yusupov (Curriculum Developer) joins Mesa Canteen Reopening as facilitator.
+
+Thanks,
+Astrid

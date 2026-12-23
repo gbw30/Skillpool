@@ -1,0 +1,21 @@
+From: Priya Zhang <priya.zhang@example.org>
+To: Hassan Georgiou <hassang7@example.net>
+Date: 2024-06-03
+Subject: Maple Budget Planning: what we decided
+
+Hello Hassan,
+
+To confirm what we agreed about Maple Budget Planning today:
+
+- Sergio Andersson owns the close checklist until the end of the project.
+
+- I own the board numbers.
+
+- Nothing changes on the Tableau side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Priya Zhang
+analyst, Maple Budget Planning
+Larkfield

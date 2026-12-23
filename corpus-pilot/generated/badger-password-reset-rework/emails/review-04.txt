@@ -1,0 +1,19 @@
+From: Marco Keller <marco.keller@example.com>
+To: Lena Singh <lenas3@example.net>
+Date: 2025-03-19
+Subject: Badger Password Reset Rework: comments on the patch schedule
+
+Hi Lena,
+
+I read the patch schedule for Badger Password Reset Rework. We are close. Two things before it goes out:
+
+1. The AWS section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Simone Guerrero should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Thanks,
+Marco Keller
+compliance contact, Badger Password Reset Rework
+Larkfield

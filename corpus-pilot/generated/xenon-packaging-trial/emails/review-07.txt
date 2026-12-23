@@ -1,0 +1,19 @@
+From: Arjun Takahashi <arjunt3@example.com>
+To: Benedikt Ivanov <benedikti1@example.org>
+Date: 2025-12-08
+Subject: Xenon Packaging Trial: comments on the tooling order
+
+Hi Benedikt,
+
+I read the tooling order for Xenon Packaging Trial. We are close. Two things before it goes out:
+
+1. The Preventive Maintenance section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Renata Fontaine should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Best,
+Arjun Takahashi
+maintenance lead, Xenon Packaging Trial
+Larkfield

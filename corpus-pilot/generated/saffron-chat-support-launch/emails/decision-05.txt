@@ -1,0 +1,21 @@
+From: Andre Gupta <andre.gupta@example.net>
+To: Malik Jimenez <mjimenez89@example.net>
+Date: 2023-12-09
+Subject: Saffron Chat Support Launch: what we decided
+
+Hello Malik,
+
+To confirm what we agreed about Saffron Chat Support Launch today:
+
+- M. Lambert owns the macro library until the end of the project.
+
+- I own the satisfaction survey.
+
+- Nothing changes on the Customer Onboarding side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Andre Gupta
+escalation owner, Saffron Chat Support Launch
+Larkfield

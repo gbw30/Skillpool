@@ -1,0 +1,20 @@
+From: Pablo Chopra <pablo.chopra@example.org>
+To: ember-warehouse-relocation@larkfield.example
+Date: 2024-03-07
+Subject: Ember Warehouse Relocation kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Ember Warehouse Relocation. This is who is on it.
+
+I am the warehouse contact for Ember Warehouse Relocation.
+Andre Khan (Procurement Specialist, andrek4@example.com) joins Ember Warehouse Relocation as logistics lead.
+Jonas Hernandez (Logistics Coordinator) is our buyer on Ember Warehouse Relocation.
+Jonas starts on Ember Warehouse Relocation in 2024-03.
+Maria Varga (Warehouse Manager) is our inventory planner on Ember Warehouse Relocation.
+Vikram Bianchi (Senior Compensation Analyst) will be the people lead for Ember Warehouse Relocation.
+Vikram starts on Ember Warehouse Relocation in 2024-03.
+Zoe Zhang (Compensation Analyst) will be the program owner for Ember Warehouse Relocation.
+
+Thanks,
+Pablo

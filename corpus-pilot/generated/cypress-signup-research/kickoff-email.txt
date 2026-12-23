@@ -1,0 +1,15 @@
+From: Lorenzo Bergman <lbergman48@example.com>
+To: cypress-signup-research@larkfield.example
+Date: 2025-05-01
+Subject: Cypress Signup Research kickoff: who is doing what
+
+Hi all,
+
+Cypress Signup Research starts this month, so here is the team.
+
+I am the researcher for Cypress Signup Research.
+Rosa Aguilar (UX Researcher) joins Cypress Signup Research as design lead.
+Bianca Haddad (UX Researcher, biancah6@example.org) joins Cypress Signup Research as product analyst.
+
+Thanks,
+Lorenzo

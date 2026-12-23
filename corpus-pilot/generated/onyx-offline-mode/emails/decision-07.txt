@@ -1,0 +1,21 @@
+From: Paolo Park <ppark60@example.com>
+To: Hassan Flores <hassan.flores@example.org>
+Date: 2023-08-20
+Subject: Onyx Offline Mode: what we decided
+
+Hello Hassan,
+
+To confirm what we agreed about Onyx Offline Mode today:
+
+- V. Dogan owns the accessibility pass until the end of the project.
+
+- I own the component audit.
+
+- Nothing changes on the Vue side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Paolo Park
+frontend lead, Onyx Offline Mode
+Larkfield

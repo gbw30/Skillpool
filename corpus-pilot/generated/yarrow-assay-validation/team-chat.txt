@@ -1,0 +1,7 @@
+#yarrow-assay-validation channel, exported 2023-07-17
+
+[09:02] Goran Diaz: quick update: I finished the stability report yesterday.
+[09:05] Yara Mendoza: nice. I am still on the Experimental Design part of Yarrow Assay Validation.
+[09:08] Goran Diaz: Yara, can you look at the control batch after that?
+[09:11] Yara Mendoza: on it.
+[09:14] Maria Bose: reminder that the Yarrow Assay Validation review is on Thursday. Goran is presenting.

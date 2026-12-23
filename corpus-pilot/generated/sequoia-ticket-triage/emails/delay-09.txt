@@ -1,0 +1,15 @@
+From: Ursula Gomez <ursula.gomez@example.com>
+To: Ruth Walker <ruth.walker@example.com>
+Date: 2023-10-08
+Subject: Sequoia Ticket Triage: new date for the escalation path
+
+Hi Ruth,
+
+We will be four days late with the escalation path for Sequoia Ticket Triage. The supplier sent the wrong file and we only noticed today.
+
+Noah Keller is on the phone with them now. Nothing else moves, the help article backlog included.
+
+Regards,
+Ursula Gomez
+escalation owner, Sequoia Ticket Triage
+Larkfield

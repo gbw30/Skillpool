@@ -1,0 +1,17 @@
+From: Naomi Richter <naomi.richter@example.org>
+To: Darius Andersson <darius.andersson@example.net>
+Date: 2023-07-08
+Subject: Anchor Fraud Signals: closing out
+
+Hello Darius,
+
+We are nearly done with Anchor Fraud Signals. What is left is the model evaluation, which Catalina Eriksen will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Regards,
+Naomi Richter
+analytics engineer, Anchor Fraud Signals
+Larkfield

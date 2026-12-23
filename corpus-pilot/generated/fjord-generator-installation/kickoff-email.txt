@@ -1,0 +1,18 @@
+From: Diego Richter <diego.richter@example.com>
+To: fjord-generator-installation@larkfield.example
+Date: 2025-04-24
+Subject: Fjord Generator Installation kickoff: who is doing what
+
+Hi all,
+
+Fjord Generator Installation starts this month, so here is the team.
+
+I am the trades coordinator for Fjord Generator Installation.
+Georgia Bianchi (Senior Electrician, georgia.bianchi@example.com) joins Fjord Generator Installation as site lead.
+Georgia starts on Fjord Generator Installation in 2025-04.
+Jonas Quispe (Architectural Designer, jquispe54@example.com) is our design lead on Fjord Generator Installation.
+Obi, Otto (Senior UX Designer, oobi26@example.com) will be the product analyst for Fjord Generator Installation.
+Chloe Popescu (Senior Product Designer, chloep6@example.com) joins Fjord Generator Installation as product lead.
+
+Thanks,
+Diego

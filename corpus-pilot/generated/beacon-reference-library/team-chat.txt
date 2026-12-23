@@ -1,0 +1,7 @@
+#beacon-reference-library channel, exported 2023-12-22
+
+[09:02] Mariam Shapiro: does anyone have the latest copy of the protocol revision?
+[09:04] Alejandro Sato: nice. I am still on the Cell Culture part of Beacon Reference Library.
+[09:06] Mariam Shapiro: Alejandro, can you look at the protocol revision after that?
+[09:08] Alejandro Sato: can it wait until tomorrow? I am out this afternoon.
+[09:10] Alice Chopra: reminder that the Beacon Reference Library review is on Thursday. Mariam is presenting.

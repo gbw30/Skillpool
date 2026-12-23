@@ -1,0 +1,16 @@
+From: Sunita Andersson <sunita.andersson@example.net>
+To: umbra-data-platform@larkfield.example
+Date: 2024-05-07
+Subject: Umbra Data Platform kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Umbra Data Platform. This is who is on it.
+
+I am the data analyst for Umbra Data Platform.
+Deepa Georgiou (Data Analyst) is our data lead on Umbra Data Platform.
+Dang, Theo (Data Engineer) joins Umbra Data Platform as analytics engineer.
+Ravi Rahman (Analytics Engineer) joins Umbra Data Platform as model owner.
+
+Thanks,
+Sunita

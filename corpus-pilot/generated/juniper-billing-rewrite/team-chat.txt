@@ -1,0 +1,7 @@
+#juniper-billing-rewrite channel, exported 2023-10-28
+
+[09:02] Stefan Osei: quick update: I finished the capacity forecast yesterday.
+[09:06] Darius Martins: thanks. the Java piece for Juniper Billing Rewrite is nearly there.
+[09:10] Stefan Osei: Darius, can you look at the cutover checklist after that?
+[09:14] Darius Martins: can it wait until tomorrow? I am out this afternoon.
+[09:18] Anika Nkosi: reminder that the Juniper Billing Rewrite review is on Thursday. Stefan is presenting.

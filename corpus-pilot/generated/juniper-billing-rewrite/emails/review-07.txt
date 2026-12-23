@@ -1,0 +1,19 @@
+From: Stefan Osei <stefano3@example.org>
+To: Anika Nkosi <ankosi64@example.org>
+Date: 2023-12-07
+Subject: Juniper Billing Rewrite: comments on the load test plan
+
+Hi Anika,
+
+I read the load test plan for Juniper Billing Rewrite. We are close. Two things before it goes out:
+
+1. The Linux section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. N. Toure should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Regards,
+Stefan Osei
+tech lead, Juniper Billing Rewrite
+Larkfield

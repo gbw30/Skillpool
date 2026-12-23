@@ -1,0 +1,15 @@
+From: Wanda Watanabe <wanda.watanabe@example.com>
+To: magnolia-course-library@larkfield.example
+Date: 2023-03-26
+Subject: Magnolia Course Library kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Magnolia Course Library. This is who is on it.
+
+I am the course author for Magnolia Course Library.
+Simone Osei (Corporate Trainer, simoneo9@example.com) is our program lead on Magnolia Course Library.
+I. Contreras (Senior Education Coordinator) is our assessment lead on Magnolia Course Library.
+
+Thanks,
+Wanda

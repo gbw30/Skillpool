@@ -1,0 +1,7 @@
+#larch-language-lessons channel, exported 2025-11-24
+
+[09:02] Esther Campbell: heads up, I am going to be late with the workshop slides.
+[09:04] Petra Andersson: thanks. the Mentoring piece for Larch Language Lessons is nearly there.
+[09:06] Esther Campbell: Petra, can you look at the lesson plans after that?
+[09:08] Petra Andersson: on it.
+[09:10] Marco Ozturk: reminder that the Larch Language Lessons review is on Thursday. Esther is presenting.

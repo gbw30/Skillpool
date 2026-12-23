@@ -1,0 +1,17 @@
+From: Karim Yilmaz <kyilmaz13@example.org>
+To: ivory-enterprise-pilot@larkfield.example
+Date: 2023-01-03
+Subject: Ivory Enterprise Pilot kickoff: who is doing what
+
+Hi all,
+
+Ivory Enterprise Pilot starts this month, so here is the team.
+
+I am the sales engineer for Ivory Enterprise Pilot.
+Chloe Baker (Senior Sales Operations Analyst, cbaker81@example.net) will be the operations analyst for Ivory Enterprise Pilot.
+A. Rao (Partnerships Manager) is our partner manager on Ivory Enterprise Pilot.
+Yusra Schneider (Marketing Analyst) is our content owner on Ivory Enterprise Pilot.
+Ingrid Fernandez (Brand Designer, ingrid.fernandez@example.org) joins Ivory Enterprise Pilot as designer.
+
+Thanks,
+Karim

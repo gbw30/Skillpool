@@ -1,0 +1,15 @@
+From: Cyrus Sorensen <cyrus.sorensen@example.com>
+To: Karim Achebe <karima4@example.com>
+Date: 2023-02-23
+Subject: Alder Device Refresh: new date for the patch schedule
+
+Hi Karim,
+
+We will be four days late with the patch schedule for Alder Device Refresh. The supplier sent the wrong file and we only noticed today.
+
+Nikhil Goldberg is on the phone with them now. Nothing else moves, the laptop inventory included.
+
+Regards,
+Cyrus Sorensen
+security lead, Alder Device Refresh
+Larkfield

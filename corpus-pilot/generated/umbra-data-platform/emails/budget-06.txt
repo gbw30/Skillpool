@@ -1,0 +1,17 @@
+From: Deepa Georgiou <deepag7@example.net>
+To: Ravi Rahman <ravir3@example.com>
+Date: 2024-05-09
+Subject: Umbra Data Platform: budget question
+
+Hi Ravi,
+
+The Umbra Data Platform budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the metric definitions: twice the hours we planned.
+
+Sunita Andersson and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the dashboard review?
+
+Thanks,
+Deepa Georgiou
+data lead, Umbra Data Platform
+Larkfield

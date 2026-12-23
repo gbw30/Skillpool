@@ -1,0 +1,15 @@
+From: Diego Mendoza <diegom1@example.net>
+To: hickory-launch-campaign@larkfield.example
+Date: 2024-04-18
+Subject: Hickory Launch Campaign kickoff: who is doing what
+
+Hi all,
+
+Hickory Launch Campaign starts this month, so here is the team.
+
+I am the content owner for Hickory Launch Campaign.
+Kaplan, Mariam (Senior Growth Marketer) joins Hickory Launch Campaign as designer.
+Yusra Schneider (Marketing Analyst) will be the marketing analyst for Hickory Launch Campaign.
+
+Thanks,
+Diego

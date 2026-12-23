@@ -1,0 +1,16 @@
+From: Tariq Gupta <tgupta99@example.com>
+To: laurel-school-partnership@larkfield.example
+Date: 2023-01-12
+Subject: Laurel School Partnership kickoff: who is doing what
+
+Hi all,
+
+Laurel School Partnership starts this month, so here is the team.
+
+I am the facilitator for Laurel School Partnership.
+Vasquez, Lorenzo (Corporate Trainer) is our course author on Laurel School Partnership.
+L. Fontaine (Curriculum Developer) will be the assessment lead for Laurel School Partnership.
+Miguel Wojcik (Corporate Trainer) will be the program lead for Laurel School Partnership.
+
+Thanks,
+Tariq

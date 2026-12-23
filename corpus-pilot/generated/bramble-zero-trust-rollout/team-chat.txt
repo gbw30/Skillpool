@@ -1,0 +1,7 @@
+#bramble-zero-trust-rollout channel, exported 2024-09-22
+
+[09:02] Theo Varga: quick update: I finished the patch schedule yesterday.
+[09:04] Simone Guerrero: thanks. the Okta piece for Bramble Zero Trust Rollout is nearly there.
+[09:06] Theo Varga: Simone, can you look at the vendor review after that?
+[09:08] Simone Guerrero: yes, will do.
+[09:10] Anika Gupta: reminder that the Bramble Zero Trust Rollout review is on Thursday. Theo is presenting.

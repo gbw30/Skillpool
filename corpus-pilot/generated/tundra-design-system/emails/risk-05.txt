@@ -1,0 +1,17 @@
+From: Deepa Amari <deepaa8@example.com>
+To: Lucia Phillips <luciap7@example.net>
+Date: 2024-01-26
+Subject: Tundra Design System: one risk to watch
+
+Hi Lucia,
+
+One thing on Tundra Design System worries me. We depend on the accessibility pass, and only Priya Ng knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Regards,
+Deepa Amari
+QA lead, Tundra Design System
+Larkfield

@@ -1,0 +1,24 @@
+Irina Mazur
+irina.mazur@example.net
+
+I'm a Senior Platform Engineer based in Toronto.
+
+Where I've worked
+
+I joined Larkspur Foods in 2023 as a Senior Platform Engineer. I owned the on-call rotation and reduced pages by 40 percent. I wrote the documentation new joiners still start with. I moved a legacy system to a new platform and cut deploy time in half, leaning on Python.
+
+I joined Tallgrass Bank in 2020 as a Platform Engineer and stayed until 2023. I worked with three other departments on a company-wide deadline and hit it. I built and ran services that handled millions of requests a day, mostly in Docker.
+
+I joined Redfern Robotics in 2018 as a DevOps Engineer and stayed until 2020. I trained the wider team on a new process. I wrote the deploy tooling the rest of the team uses, built on Python.
+
+What I'm good at
+
+I'd call myself an expert in Linux and Water Quality Testing. I'm advanced in Docker and Kubernetes. I'm at an intermediate level in Jenkins. I'm a beginner in Python.
+
+Education
+
+I studied Computer Science at University of Westmarch (BSc, 2015).
+
+On the side
+
+Tidewatch: a side project I built in my own time.

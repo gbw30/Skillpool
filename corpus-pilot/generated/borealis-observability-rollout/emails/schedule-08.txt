@@ -1,0 +1,15 @@
+From: Irina Mazur <irina.mazur@example.net>
+To: Olga Weber <olgaw3@example.net>
+Date: 2025-07-17
+Subject: Borealis Observability Rollout: moving the review
+
+Hi Olga,
+
+Can we move the Borealis Observability Rollout review to the afternoon? Nina Navarro is travelling in the morning and should be there.
+
+I would like twenty minutes on the capacity forecast and the rest on the load test plan.
+
+Thanks,
+Irina Mazur
+tech lead, Borealis Observability Rollout
+Larkfield

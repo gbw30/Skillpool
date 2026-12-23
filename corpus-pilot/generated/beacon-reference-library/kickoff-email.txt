@@ -1,0 +1,16 @@
+From: Alejandro Sato <alejandros3@example.com>
+To: beacon-reference-library@larkfield.example
+Date: 2023-06-14
+Subject: Beacon Reference Library kickoff: who is doing what
+
+Hi all,
+
+Beacon Reference Library starts this month, so here is the team.
+
+I am the method reviewer for Beacon Reference Library.
+Alice Kovacs (Senior Microbiologist, alice.kovacs@example.net) joins Beacon Reference Library as sample coordinator.
+M. Shapiro (Research Scientist) will be the bench lead for Beacon Reference Library.
+Alice Chopra (Compliance Officer) joins Beacon Reference Library as lead counsel.
+
+Thanks,
+Alejandro

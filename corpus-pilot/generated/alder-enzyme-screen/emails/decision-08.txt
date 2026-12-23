@@ -1,0 +1,21 @@
+From: Ewa Suzuki <ewas7@example.org>
+To: Sana Alvarez <sanaa4@example.org>
+Date: 2024-02-21
+Subject: Alder Enzyme Screen: what we decided
+
+Hello Sana,
+
+To confirm what we agreed about Alder Enzyme Screen today:
+
+- Benedikt Ivanov owns the protocol revision until the end of the project.
+
+- I own the control batch.
+
+- Nothing changes on the Experimental Design side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Ewa Suzuki
+principal investigator, Alder Enzyme Screen
+Larkfield

@@ -1,0 +1,17 @@
+From: Katarina Nkosi <katarinan5@example.com>
+To: Chidi Murphy <chidi.murphy@example.net>
+Date: 2023-09-18
+Subject: Nimbus Search Redesign: one risk to watch
+
+Hi Chidi,
+
+One thing on Nimbus Search Redesign worries me. We depend on the component audit, and only Agnes Wojcik knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Best,
+Katarina Nkosi
+tech lead, Nimbus Search Redesign
+Larkfield

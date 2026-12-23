@@ -1,0 +1,16 @@
+From: Ursula Yamamoto <ursulay7@example.org>
+To: copper-icon-library@larkfield.example
+Date: 2025-03-05
+Subject: Copper Icon Library kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Copper Icon Library. This is who is on it.
+
+I am the design lead for Copper Icon Library.
+Ito, Felix (UX Designer) is our product analyst on Copper Icon Library.
+Park, Farid (UX Designer) is our product lead on Copper Icon Library.
+Tran, Marcus (Product Manager, mtran24@example.org) will be the researcher for Copper Icon Library.
+
+Thanks,
+Ursula

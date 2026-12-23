@@ -1,0 +1,7 @@
+#opal-budget-planning channel, exported 2025-07-25
+
+[09:02] Stefan Yang: heads up, I am going to be late with the budget template.
+[09:06] Jin Ito: thanks. the NetSuite piece for Opal Budget Planning is nearly there.
+[09:10] Stefan Yang: Jin, can you look at the budget template after that?
+[09:14] Jin Ito: on it.
+[09:18] Darius Oduya: reminder that the Opal Budget Planning review is on Thursday. Stefan is presenting.

@@ -1,0 +1,7 @@
+#pioneer-account-settings channel, exported 2025-09-01
+
+[09:02] Paolo Park: heads up, I am going to be late with the performance budget.
+[09:04] Valentina Ferrari: thanks. the TypeScript piece for Pioneer Account Settings is nearly there.
+[09:06] Paolo Park: Valentina, can you look at the performance budget after that?
+[09:08] Valentina Ferrari: on it.
+[09:10] Daniel Barros: reminder that the Pioneer Account Settings review is on Thursday. Paolo is presenting.

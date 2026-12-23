@@ -1,0 +1,17 @@
+From: Theo Okonkwo <tokonkwo26@example.net>
+To: Ayumi Demir <ademir64@example.net>
+Date: 2025-03-16
+Subject: Raven Checkout Redesign: budget question
+
+Hi Ayumi,
+
+The Raven Checkout Redesign budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the performance budget: twice the hours we planned.
+
+Agnes Rosen and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the release checklist?
+
+Best,
+Theo Okonkwo
+security lead, Raven Checkout Redesign
+Larkfield

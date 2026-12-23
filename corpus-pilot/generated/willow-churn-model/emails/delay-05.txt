@@ -1,0 +1,15 @@
+From: Liam Aguilar <liam.aguilar@example.net>
+To: Anika Nielsen <anika.nielsen@example.org>
+Date: 2023-11-10
+Subject: Willow Churn Model: new date for the dashboard review
+
+Hi Anika,
+
+We will be four days late with the dashboard review for Willow Churn Model. The supplier sent the wrong file and we only noticed today.
+
+Gustavo Kato is on the phone with them now. Nothing else moves, the data backfill included.
+
+Best,
+Liam Aguilar
+data analyst, Willow Churn Model
+Larkfield

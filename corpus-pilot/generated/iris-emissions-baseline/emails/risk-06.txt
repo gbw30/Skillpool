@@ -1,0 +1,17 @@
+From: Salma Rosen <salmar7@example.org>
+To: Dalia Kumar <daliak2@example.net>
+Date: 2024-11-04
+Subject: Iris Emissions Baseline: one risk to watch
+
+Hi Dalia,
+
+One thing on Iris Emissions Baseline worries me. We depend on the meter readings, and only Andre Dang knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Regards,
+Salma Rosen
+site reliability engineer, Iris Emissions Baseline
+Larkfield

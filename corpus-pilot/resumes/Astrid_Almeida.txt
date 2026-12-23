@@ -1,0 +1,22 @@
+Astrid Almeida
+astrid.almeida@example.com
+
+I'm a Full Stack Developer based in Tampa.
+
+Where I've worked
+
+I joined Quillon Software in 2019 as a Full Stack Developer. I shipped features used by thousands of customers every week, mostly in Vue. I trained the wider team on a new process. I set up the test suite and brought flaky tests under control.
+
+I joined Fernhill Insurance in 2017 as a Full Stack Developer and stayed until 2019. I ran the weekly planning meeting and kept it to thirty minutes. I rebuilt the signup flow and raised completion by a fifth, using JavaScript.
+
+What I'm good at
+
+I'd call myself an expert in Node.js, Figma, Auditing and Assessment Design. I'm advanced in TypeScript. I'm at an intermediate level in Vue and JavaScript.
+
+Education
+
+I studied Software Engineering at University of Westmarch (BSc, 2014).
+
+On the side
+
+Mapstack: a side project I built in my own time.

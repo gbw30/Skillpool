@@ -1,0 +1,20 @@
+Aisha Hernandez
+ahernandez81@example.org
+
+I'm a Senior Platform Engineer based in Pune.
+
+Where I've worked
+
+I joined Northgate Logistics in 2022 as a Senior Platform Engineer. I wrote the deploy tooling the rest of the team uses, built on Redis. I handled a key vendor relationship and renegotiated the contract.
+
+I joined Saltmarsh Media in 2020 as a Backend Engineer and stayed until 2022. I built and ran services that handled millions of requests a day, mostly in Go. I mentored two junior colleagues through their first year. I moved a legacy system to a new platform and cut deploy time in half, leaning on Go.
+
+I joined Obsidian Games in 2016 as a Junior Platform Engineer and stayed until 2020. I took over a stalled project and delivered it within a quarter. I owned the on-call rotation and reduced pages by 40 percent. I worked with three other departments on a company-wide deadline and hit it.
+
+What I'm good at
+
+I'd call myself an expert in Docker and Go. I'm advanced in AWS. I'm at an intermediate level in Kubernetes and Patient Care. I'm a beginner in Redis.
+
+Education
+
+I studied Computer Science at Riverton State University (BA, 2014).

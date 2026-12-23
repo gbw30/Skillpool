@@ -1,0 +1,17 @@
+From: Lorenzo Novak <lorenzo.novak@example.com>
+To: Gareth Diaz <garethd3@example.net>
+Date: 2025-08-08
+Subject: Linden Enterprise Pilot: handing over the customer demo
+
+Hello Gareth,
+
+From Monday, K. Yilmaz takes over the customer demo on Linden Enterprise Pilot from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the pilot agreement.
+
+Please copy K. Yilmaz on anything new.
+
+Thanks,
+Lorenzo Novak
+documentation owner, Linden Enterprise Pilot
+Larkfield

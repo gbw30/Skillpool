@@ -1,0 +1,7 @@
+#raven-checkout-redesign channel, exported 2025-09-23
+
+[09:02] Theo Okonkwo: heads up, I am going to be late with the app store submission.
+[09:04] Ayumi Demir: thanks. the GraphQL piece for Raven Checkout Redesign is nearly there.
+[09:06] Theo Okonkwo: Ayumi, can you look at the performance budget after that?
+[09:08] Ayumi Demir: on it.
+[09:10] Agnes Rosen: reminder that the Raven Checkout Redesign review is on Thursday. Theo is presenting.

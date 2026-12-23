@@ -1,0 +1,25 @@
+Catalina Eriksen
+catalinae3@example.com
+
+I'm a Senior Data Engineer based in Lisbon.
+
+Where I've worked
+
+I joined Paperbirch Publishing in 2023 as a Senior Data Engineer. I trained and shipped a forecasting model that the finance team still uses. I worked with three other departments on a company-wide deadline and hit it.
+
+I joined Tidewater Labs in 2021 as a Junior Data Engineer and stayed until 2023. I turned loose questions from other teams into dashboards people trust, using BigQuery. I trained the wider team on a new process.
+
+I joined Fernhill Insurance in 2018 as a Data Analyst and stayed until 2021. I cut a nightly job from four hours to forty minutes by rewriting it with PyTorch. I presented quarterly results to the leadership team.
+
+What I'm good at
+
+I'd call myself an expert in Excel, Python, BigQuery and Recruiting. I'm at an intermediate level in SQL, pandas and PyTorch. I'm a beginner in Tableau and Experimental Design.
+
+Education
+
+I studied Statistics at University of Westmarch (MSc, 2014).
+I also hold the Six Sigma Green Belt.
+
+On the side
+
+Mapstack: a side project I built in my own time.

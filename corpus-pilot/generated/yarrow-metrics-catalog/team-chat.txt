@@ -1,0 +1,7 @@
+#yarrow-metrics-catalog channel, exported 2023-07-04
+
+[09:02] Uma Amari: morning. the dashboard review is done on my side.
+[09:05] Daniel Lopez: thanks. the Looker piece for Yarrow Metrics Catalog is nearly there.
+[09:08] Uma Amari: Daniel, can you look at the dashboard review after that?
+[09:11] Daniel Lopez: sure, after lunch.
+[09:14] Ingrid Contreras: reminder that the Yarrow Metrics Catalog review is on Thursday. Uma is presenting.

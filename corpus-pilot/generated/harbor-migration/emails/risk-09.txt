@@ -1,0 +1,17 @@
+From: Stefan Osei <stefano3@example.org>
+To: Sunita Mazur <sunita.mazur@example.net>
+Date: 2023-06-01
+Subject: Harbor Migration: one risk to watch
+
+Hi Sunita,
+
+One thing on Harbor Migration worries me. We depend on the cutover checklist, and only Tomas Banerjee knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Thanks,
+Stefan Osei
+release manager, Harbor Migration
+Larkfield

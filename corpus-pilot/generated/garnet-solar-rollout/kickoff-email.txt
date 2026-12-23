@@ -1,0 +1,15 @@
+From: Victor Dubois <victor.dubois@example.net>
+To: garnet-solar-rollout@larkfield.example
+Date: 2025-05-03
+Subject: Garnet Solar Rollout kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Garnet Solar Rollout. This is who is on it.
+
+I am the sustainability lead for Garnet Solar Rollout.
+Mahlangu, Anton (Environmental Scientist, amahlangu99@example.net) joins Garnet Solar Rollout as field lead.
+Mazur, Olga (Energy Engineer, olga.mazur@example.com) joins Garnet Solar Rollout as reporting owner.
+
+Thanks,
+Victor

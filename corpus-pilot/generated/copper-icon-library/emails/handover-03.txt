@@ -1,0 +1,17 @@
+From: Felix Ito <fito74@example.org>
+To: Marcus Tran <mtran24@example.org>
+Date: 2025-09-18
+Subject: Copper Icon Library: handing over the interview guide
+
+Hello Marcus,
+
+From Monday, Ursula Yamamoto takes over the interview guide on Copper Icon Library from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the roadmap update.
+
+Please copy Ursula Yamamoto on anything new.
+
+Regards,
+Felix Ito
+product analyst, Copper Icon Library
+Larkfield

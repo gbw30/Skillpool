@@ -1,0 +1,17 @@
+From: Wanda Contreras <wanda.contreras@example.org>
+To: mesa-payroll-move@larkfield.example
+Date: 2025-06-14
+Subject: Mesa Payroll Move kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Mesa Payroll Move. This is who is on it.
+
+I am the finance lead for Mesa Payroll Move.
+A. Goldberg (Financial Analyst) will be the budget owner for Mesa Payroll Move.
+Sergio Almeida (Senior Accountant, salmeida57@example.org) will be the controller for Mesa Payroll Move.
+Greta Mancini (Senior Corporate Counsel, gretam8@example.org) joins Mesa Payroll Move as compliance lead.
+Georgia Kovacs (Contracts Manager) will be the case coordinator for Mesa Payroll Move.
+
+Thanks,
+Wanda

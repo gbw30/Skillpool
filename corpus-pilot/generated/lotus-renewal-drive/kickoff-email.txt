@@ -1,0 +1,17 @@
+From: Sergio Bose <sergio.bose@example.com>
+To: lotus-renewal-drive@larkfield.example
+Date: 2023-05-07
+Subject: Lotus Renewal Drive kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Lotus Renewal Drive. This is who is on it.
+
+I am the sales engineer for Lotus Renewal Drive.
+Quispe, Liam (Sales Engineer) is our deal lead on Lotus Renewal Drive.
+Imani Hoffman (Account Executive) joins Lotus Renewal Drive as operations analyst.
+Camille Keller (Senior Food Safety Specialist) is our kitchen lead on Lotus Renewal Drive.
+Hoffman, Darius (Senior Executive Chef, darius.hoffman@example.net) joins Lotus Renewal Drive as event lead.
+
+Thanks,
+Sergio

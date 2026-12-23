@@ -1,0 +1,20 @@
+From: Aisha Chen <aisha.chen@example.com>
+To: harbor-migration@larkfield.example
+Date: 2023-01-26
+Subject: Harbor Migration kickoff: who is doing what
+
+Hi all,
+
+Harbor Migration starts this month, so here is the team.
+
+I am the tech lead for Harbor Migration.
+Joanna Kato (Site Reliability Engineer) joins Harbor Migration as site reliability engineer.
+Joanna starts on Harbor Migration in 2023-01.
+Stefan Aydin (Senior Site Reliability Engineer) joins Harbor Migration as backend engineer.
+Stefan Osei (DevOps Engineer) will be the release manager for Harbor Migration.
+Sunita Mazur (Senior Data Engineer) joins Harbor Migration as data analyst.
+Tomas Banerjee (Machine Learning Engineer) is our model owner on Harbor Migration.
+Gustavo Marino (Contract Data Analyst, gustavo.marino@okafor.example) from Okafor Systems will be the data lead for Harbor Migration.
+
+Thanks,
+Aisha

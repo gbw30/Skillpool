@@ -1,0 +1,17 @@
+From: Akira Nielsen <akiran7@example.com>
+To: Gustavo Marino <gmarino59@example.com>
+Date: 2023-04-05
+Subject: Delta Churn Model: closing out
+
+Hello Gustavo,
+
+We are nearly done with Delta Churn Model. What is left is the data backfill, which Gabriela Horvat will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Thanks,
+Akira Nielsen
+community contact, Delta Churn Model
+Larkfield

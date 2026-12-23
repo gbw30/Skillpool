@@ -1,0 +1,17 @@
+From: Amara Baker <amara.baker@example.com>
+To: Hassan Torres <hassan.torres@example.net>
+Date: 2024-10-12
+Subject: Falcon Cost Cleanup: handing over the capacity forecast
+
+Hello Hassan,
+
+From Monday, L. Silva takes over the capacity forecast on Falcon Cost Cleanup from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the cutover checklist.
+
+Please copy L. Silva on anything new.
+
+Regards,
+Amara Baker
+release manager, Falcon Cost Cleanup
+Larkfield

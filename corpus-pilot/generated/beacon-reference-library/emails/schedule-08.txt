@@ -1,0 +1,15 @@
+From: Alejandro Sato <alejandros3@example.com>
+To: Alice Kovacs <alice.kovacs@example.net>
+Date: 2023-10-19
+Subject: Beacon Reference Library: moving the review
+
+Hi Alice,
+
+Can we move the Beacon Reference Library review to the afternoon? Mariam Shapiro is travelling in the morning and should be there.
+
+I would like twenty minutes on the calibration run and the rest on the stability report.
+
+Best,
+Alejandro Sato
+method reviewer, Beacon Reference Library
+Larkfield

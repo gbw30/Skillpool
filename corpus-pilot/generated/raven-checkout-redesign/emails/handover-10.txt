@@ -1,0 +1,17 @@
+From: Agnes Rosen <agnesr6@example.net>
+To: Theo Okonkwo <tokonkwo26@example.net>
+Date: 2025-04-18
+Subject: Raven Checkout Redesign: handing over the release checklist
+
+Hello Theo,
+
+From Monday, Layla Tran takes over the release checklist on Raven Checkout Redesign from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the performance budget.
+
+Please copy Layla Tran on anything new.
+
+Best,
+Agnes Rosen
+web engineer, Raven Checkout Redesign
+Larkfield

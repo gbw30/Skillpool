@@ -1,0 +1,18 @@
+From: Deepa Silva <deepa.silva@example.net>
+To: poppy-manager-coaching@larkfield.example
+Date: 2025-03-17
+Subject: Poppy Manager Coaching kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Poppy Manager Coaching. This is who is on it.
+
+I am the compensation analyst for Poppy Manager Coaching.
+H. Gallagher (People Partner) will be the people lead for Poppy Manager Coaching.
+Alvarez, Quentin (Senior Learning Specialist, quentin.alvarez@example.com) will be the recruiter for Poppy Manager Coaching.
+R. Rivera (Compensation Analyst) is our program owner on Poppy Manager Coaching.
+O. Carvalho (Compliance Officer) is our case coordinator on Poppy Manager Coaching.
+Nina Okafor (Compliance Officer, ninao1@example.org) is our contract reviewer on Poppy Manager Coaching.
+
+Thanks,
+Deepa

@@ -1,0 +1,17 @@
+From: Tomas Mancini <tomas.mancini@example.net>
+To: Priya Zhang <priya.zhang@example.org>
+Date: 2025-03-26
+Subject: Marsh Audit Preparation: one risk to watch
+
+Hi Priya,
+
+One thing on Marsh Audit Preparation worries me. We depend on the vendor reconciliation, and only H. Shah knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Regards,
+Tomas Mancini
+finance lead, Marsh Audit Preparation
+Larkfield

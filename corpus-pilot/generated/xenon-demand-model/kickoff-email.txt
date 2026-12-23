@@ -1,0 +1,19 @@
+From: Sunita Andersson <sunita.andersson@example.net>
+To: xenon-demand-model@larkfield.example
+Date: 2025-06-12
+Subject: Xenon Demand Model kickoff: who is doing what
+
+Hi all,
+
+Xenon Demand Model starts this month, so here is the team.
+
+I am the data analyst for Xenon Demand Model.
+Jin Rahman (Analytics Engineer) is our data lead on Xenon Demand Model.
+Jin starts on Xenon Demand Model in 2025-06.
+Sofia Morales (Senior Data Analyst, sofia.morales@example.net) joins Xenon Demand Model as model owner.
+Sofia starts on Xenon Demand Model in 2025-06.
+M. Fujita (Senior Machine Learning Engineer) is our analytics engineer on Xenon Demand Model.
+Jimenez, Emeka (Senior Environmental Scientist) will be the reporting owner for Xenon Demand Model.
+
+Thanks,
+Sunita

@@ -1,0 +1,16 @@
+From: Emeka Jimenez <emeka.jimenez@example.com>
+To: hickory-fleet-electrification@larkfield.example
+Date: 2024-06-20
+Subject: Hickory Fleet Electrification kickoff: who is doing what
+
+Hi all,
+
+Hickory Fleet Electrification starts this month, so here is the team.
+
+I am the reporting owner for Hickory Fleet Electrification.
+Georgia Dogan (Environmental Scientist, georgia.dogan@example.net) joins Hickory Fleet Electrification as energy analyst.
+Vikram Romano (Senior Carbon Accounting Specialist, vromano23@example.org) is our sustainability lead on Hickory Fleet Electrification.
+anika.vasquez@example.com (Senior Product Manager) is our design lead on Hickory Fleet Electrification.
+
+Thanks,
+Emeka

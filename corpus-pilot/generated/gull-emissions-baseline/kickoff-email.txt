@@ -1,0 +1,15 @@
+From: Andre Dang <andred2@example.org>
+To: gull-emissions-baseline@larkfield.example
+Date: 2024-01-01
+Subject: Gull Emissions Baseline kickoff: who is doing what
+
+Hi all,
+
+Gull Emissions Baseline starts this month, so here is the team.
+
+I am the sustainability lead for Gull Emissions Baseline.
+Tariq Farouk (Senior Environmental Scientist, tfarouk54@example.com) joins Gull Emissions Baseline as energy analyst.
+Hiroshi Yusupov (Environmental Scientist, hiroshi.yusupov@example.org) joins Gull Emissions Baseline as reporting owner.
+
+Thanks,
+Andre

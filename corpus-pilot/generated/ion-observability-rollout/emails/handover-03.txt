@@ -1,0 +1,17 @@
+From: Dalia Murphy <dalia.murphy@example.net>
+To: Tariq Nguyen <tariq.nguyen@example.org>
+Date: 2023-11-09
+Subject: Ion Observability Rollout: handing over the cutover checklist
+
+Hello Tariq,
+
+From Monday, Ahmed Mahlangu takes over the cutover checklist on Ion Observability Rollout from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the rollback runbook.
+
+Please copy Ahmed Mahlangu on anything new.
+
+Regards,
+Dalia Murphy
+backend engineer, Ion Observability Rollout
+Larkfield

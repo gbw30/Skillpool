@@ -1,0 +1,22 @@
+Sunita Cohen
+sunita.cohen@example.org
+
+I'm a Senior Systems Administrator based in Pune.
+
+Where I've worked
+
+I joined Stonebridge Capital in 2019 as a Senior Systems Administrator. I looked after Vulnerability Management for a company of two thousand people. I worked with three other departments on a company-wide deadline and hit it. I led the response to a phishing incident and wrote the playbook that followed.
+
+I joined Tidewater Labs in 2017 as a Systems Administrator and stayed until 2019. I took over a stalled project and delivered it within a quarter. I automated account cleanup and removed hundreds of stale logins, drawing on Python.
+
+What I'm good at
+
+I'd call myself an expert in AWS, Penetration Testing and Python. I'm advanced in Okta, Incident Response and Vulnerability Management. I'm a beginner in Linux and Event Planning.
+
+Education
+
+I studied Information Security at Lakeshore Institute of Technology (MSc, 2015).
+
+On the side
+
+Mapstack: a side project I built in my own time.

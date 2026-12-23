@@ -1,0 +1,15 @@
+From: Nina Navarro <nina.navarro@example.org>
+To: Irina Mazur <irina.mazur@example.net>
+Date: 2025-10-25
+Subject: Borealis Observability Rollout: moving the review
+
+Hi Irina,
+
+Can we move the Borealis Observability Rollout review to the afternoon? O. Weber is travelling in the morning and should be there.
+
+I would like twenty minutes on the rollback runbook and the rest on the on-call handover.
+
+Thanks,
+Nina Navarro
+release manager, Borealis Observability Rollout
+Larkfield

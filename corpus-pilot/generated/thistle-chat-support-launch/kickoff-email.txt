@@ -1,0 +1,18 @@
+From: Noah Keller <noahk8@example.com>
+To: thistle-chat-support-launch@larkfield.example
+Date: 2024-05-19
+Subject: Thistle Chat Support Launch kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Thistle Chat Support Launch. This is who is on it.
+
+I am the escalation owner for Thistle Chat Support Launch.
+Osei, Henrik (Support Engineer, henriko5@example.org) joins Thistle Chat Support Launch as support lead.
+Karim Gupta (Senior Support Engineer) joins Thistle Chat Support Launch as success manager.
+Mehmet Bauer (Customer Success Manager, mbauer77@example.net) is our documentation owner on Thistle Chat Support Launch.
+Molina, Edgar (Analytics Engineer) joins Thistle Chat Support Launch as data lead.
+Nielsen, Wei (Analytics Engineer) joins Thistle Chat Support Launch as model owner.
+
+Thanks,
+Noah

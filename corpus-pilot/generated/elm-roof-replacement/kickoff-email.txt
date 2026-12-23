@@ -1,0 +1,18 @@
+From: Astrid Ramos <astrid.ramos@example.net>
+To: elm-roof-replacement@larkfield.example
+Date: 2025-06-17
+Subject: Elm Roof Replacement kickoff: who is doing what
+
+Hi all,
+
+Elm Roof Replacement starts this month, so here is the team.
+
+I am the design lead for Elm Roof Replacement.
+Hana Bauer (Electrician, hanab9@example.org) will be the trades coordinator for Elm Roof Replacement.
+Hana starts on Elm Roof Replacement in 2025-06.
+Adrian Jensen (Senior Site Supervisor, ajensen98@example.org) joins Elm Roof Replacement as permit contact.
+Helena Sokolov (Senior Catering Manager, hsokolov83@example.org) will be the kitchen lead for Elm Roof Replacement.
+D. Hoffman (Senior Executive Chef, darius.hoffman@example.net) joins Elm Roof Replacement as guest services contact.
+
+Thanks,
+Astrid

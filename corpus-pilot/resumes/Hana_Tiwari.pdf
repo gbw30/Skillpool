@@ -1,0 +1,63 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/Producer (skillpool)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 1
+/Kids [ 4 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Type /Page
+/Resources <<
+/Font <<
+/F1 <<
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+>>
+>>
+>>
+/MediaBox [ 0.0 0.0 612 792 ]
+/Parent 2 0 R
+/Contents 5 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 1369
+>>
+stream
+BT /F1 10 Tf 12 TL 54 728 Td (Hana Tiwari) Tj T* (Senior Full Stack Developer) Tj T* (hana.tiwari@example.net | 555-0179 | Austin) Tj T* T* (EXPERIENCE) Tj T* (Senior Full Stack Developer, Northgate Logistics \(2019 to present\)) Tj T* (- Rebuilt the signup flow and raised completion by a fifth, using GraphQL.) Tj T* (- Took over a stalled project and delivered it within a quarter.) Tj T* (- Set up the test suite and brought flaky tests under control.) Tj T* T* (Web Developer, Ironbark Systems \(2015 to 2019\)) Tj T* (- Worked with three other departments on a company-wide deadline and hit it.) Tj T* (- Shipped features used by thousands of customers every week, mostly in JavaScript.) Tj T* (- Wrote the documentation new joiners still start with.) Tj T* T* (Frontend Engineer, Corvid Analytics \(2012 to 2015\)) Tj T* (- Paired with designers to turn mockups into working screens.) Tj T* (- Presented quarterly results to the leadership team.) Tj T* (- Ran the weekly planning meeting and kept it to thirty minutes.) Tj T* T* (EDUCATION) Tj T* (BSc in Software Engineering, Cedar Valley College, 2010) Tj T* T* (SKILLS) Tj T* (Figma \(advanced\), Swift \(intermediate\), Node.js \(intermediate\), Vue \(advanced\), JavaScript) Tj T* (\(expert\), GraphQL \(beginner\), Workday \(beginner\)) Tj T* T* (CERTIFICATIONS) Tj T* (Scrum Master certification) Tj T* ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000058 00000 n 
+0000000117 00000 n 
+0000000166 00000 n 
+0000000374 00000 n 
+trailer
+<<
+/Size 6
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+1795
+%%EOF

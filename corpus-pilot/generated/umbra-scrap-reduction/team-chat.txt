@@ -1,0 +1,7 @@
+#umbra-scrap-reduction channel, exported 2024-11-12
+
+[09:02] Grace Kovacs: does anyone have the latest copy of the tooling order?
+[09:04] Farah Dogan: thanks. the Production Scheduling piece for Umbra Scrap Reduction is nearly there.
+[09:06] Grace Kovacs: Farah, can you look at the downtime log after that?
+[09:08] Farah Dogan: can it wait until tomorrow? I am out this afternoon.
+[09:10] Astrid Watanabe: reminder that the Umbra Scrap Reduction review is on Thursday. Grace is presenting.

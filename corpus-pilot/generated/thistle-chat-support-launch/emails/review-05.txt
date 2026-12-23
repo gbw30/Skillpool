@@ -1,0 +1,19 @@
+From: Karim Gupta <kgupta15@example.net>
+To: Noah Keller <noahk8@example.com>
+Date: 2024-09-21
+Subject: Thistle Chat Support Launch: comments on the escalation path
+
+Hi Noah,
+
+I read the escalation path for Thistle Chat Support Launch. We are close. Two things before it goes out:
+
+1. The SQL section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. W. Nielsen should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Thanks,
+Karim Gupta
+success manager, Thistle Chat Support Launch
+Larkfield

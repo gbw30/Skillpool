@@ -1,0 +1,21 @@
+From: Emeka Olsen <eolsen41@example.org>
+To: Marco Keller <marco.keller@example.com>
+Date: 2023-11-24
+Subject: Birch Device Refresh: what we decided
+
+Hello Marco,
+
+To confirm what we agreed about Birch Device Refresh today:
+
+- B. Suzuki owns the incident drill until the end of the project.
+
+- I own the vendor review.
+
+- Nothing changes on the Active Directory side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Emeka Olsen
+security reviewer, Birch Device Refresh
+Larkfield

@@ -1,0 +1,16 @@
+From: Wanda Tanaka <wanda.tanaka@example.net>
+To: horizon-webinar-series@larkfield.example
+Date: 2023-04-13
+Subject: Horizon Webinar Series kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Horizon Webinar Series. This is who is on it.
+
+I am the designer for Horizon Webinar Series.
+Pablo Banerjee (Growth Marketer, pablo.banerjee@example.org) will be the marketing analyst for Horizon Webinar Series.
+Ahmed Laurent (Marketing Analyst) joins Horizon Webinar Series as content owner.
+Ewa Jimenez (Process Engineer) is our process owner on Horizon Webinar Series.
+
+Thanks,
+Wanda

@@ -1,0 +1,15 @@
+From: Ravi Nielsen <ravin7@example.com>
+To: dynamo-ethics-training@larkfield.example
+Date: 2024-01-07
+Subject: Dynamo Ethics Training kickoff: who is doing what
+
+Hi all,
+
+Dynamo Ethics Training starts this month, so here is the team.
+
+I am the contract reviewer for Dynamo Ethics Training.
+Beatriz Campbell (Senior Corporate Counsel) is our compliance lead on Dynamo Ethics Training.
+Cyrus Park (Compliance Officer, cyrus.park@example.com) is our case coordinator on Dynamo Ethics Training.
+
+Thanks,
+Ravi

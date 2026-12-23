@@ -1,0 +1,17 @@
+From: Lucia Goldberg <luciag8@example.net>
+To: eagle-navigation-redesign@larkfield.example
+Date: 2025-04-14
+Subject: Eagle Navigation Redesign kickoff: who is doing what
+
+Hi all,
+
+Eagle Navigation Redesign starts this month, so here is the team.
+
+I am the design lead for Eagle Navigation Redesign.
+Nadia Silva (UX Designer) will be the product lead for Eagle Navigation Redesign.
+Helena Tran (Product Designer) joins Eagle Navigation Redesign as product analyst.
+Hiroshi Olsen (Senior Product Designer) joins Eagle Navigation Redesign as researcher.
+V. Obi (Demand Planner) joins Eagle Navigation Redesign as buyer.
+
+Thanks,
+Lucia

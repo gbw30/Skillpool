@@ -1,0 +1,17 @@
+From: Dorothy Thapa <dorothy.thapa@example.com>
+To: Olga Cabrera <olgac2@example.org>
+Date: 2023-07-28
+Subject: Beacon Data Platform: where we are
+
+Hi Olga,
+
+A short update on Beacon Data Platform. I finished the metric definitions yesterday, and M. Fujita is about halfway through the data quality checks.
+
+The Excel side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Thanks,
+Dorothy Thapa
+site reliability engineer, Beacon Data Platform
+Larkfield

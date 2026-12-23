@@ -1,0 +1,18 @@
+From: Quentin Popescu <quentinp3@example.org>
+To: crane-loading-dock-extension@larkfield.example
+Date: 2023-05-14
+Subject: Crane Loading Dock Extension kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Crane Loading Dock Extension. This is who is on it.
+
+I am the trades coordinator for Crane Loading Dock Extension.
+Rafael Ibarra (Electrician, rafaeli6@example.org) is our permit contact on Crane Loading Dock Extension.
+Kenji Bianchi (Site Supervisor) is our design lead on Crane Loading Dock Extension.
+Kenji starts on Crane Loading Dock Extension in 2023-05.
+Wanda Pacheco (Customer Success Manager) will be the documentation owner for Crane Loading Dock Extension.
+Petrov, Ivan (Support Engineer) is our support lead on Crane Loading Dock Extension.
+
+Thanks,
+Quentin

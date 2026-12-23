@@ -1,0 +1,17 @@
+From: Anders Ito <anders.ito@example.com>
+To: Mira Ahmadi <miraa5@example.com>
+Date: 2025-04-13
+Subject: Amber Zero Trust Rollout: handing over the vendor review
+
+Hello Mira,
+
+From Monday, Zoe Kato takes over the vendor review on Amber Zero Trust Rollout from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the incident drill.
+
+Please copy Zoe Kato on anything new.
+
+Regards,
+Anders Ito
+security lead, Amber Zero Trust Rollout
+Larkfield

@@ -1,0 +1,24 @@
+Pablo Silva
+pablo.silva@example.com
+
+I'm a Technical Writer based in Osaka.
+
+Where I've worked
+
+I joined Redfern Robotics in 2020 as a Technical Writer. I cut first-response time from nine hours to two. I mentored two junior colleagues through their first year.
+
+I joined Copperleaf Studios in 2017 as a Customer Success Manager and stayed until 2020. I found the accounts most likely to leave, using Troubleshooting. I worked with three other departments on a company-wide deadline and hit it.
+
+I joined Stonebridge Capital in 2014 as a Support Lead and stayed until 2017. I answered the hardest tickets and wrote them up so nobody had to solve them twice. I took over a stalled project and delivered it within a quarter. I set up the tooling for a forty-person support team, built around SQL.
+
+What I'm good at
+
+I'd call myself an expert in Troubleshooting, SQL, Salesforce and Customer Onboarding. I'm advanced in Conflict Resolution and Node.js. I'm at an intermediate level in Jira and Technical Writing.
+
+Education
+
+I studied Information Systems at University of Westmarch (BA, 2010).
+
+On the side
+
+Capstone Project: a side project I built in my own time.

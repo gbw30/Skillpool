@@ -1,0 +1,17 @@
+From: Ursula Yamamoto <ursulay7@example.org>
+To: Felix Ito <fito74@example.org>
+Date: 2025-01-25
+Subject: Copper Icon Library: budget question
+
+Hi Felix,
+
+The Copper Icon Library budget has room for one more month at the current rate.
+
+The part I am unsure about is the time spent on the prototype review: twice the hours we planned.
+
+Farid Park and I went through the invoices this morning and they are correct. Shall I ask for more, or do we trim the findings deck?
+
+Best,
+Ursula Yamamoto
+design lead, Copper Icon Library
+Larkfield

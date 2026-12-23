@@ -1,0 +1,7 @@
+#tulip-supplier-agreement-review channel, exported 2024-11-22
+
+[09:02] Felix Weber: morning. the clause library is done on my side.
+[09:04] Jorge Dogan: nice. I am still on the Intellectual Property part of Tulip Supplier Agreement Review.
+[09:06] Felix Weber: Jorge, can you look at the signature tracker after that?
+[09:08] Jorge Dogan: sure, after lunch.
+[09:10] Ngozi Andersson: reminder that the Tulip Supplier Agreement Review review is on Thursday. Felix is presenting.

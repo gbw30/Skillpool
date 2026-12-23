@@ -1,0 +1,17 @@
+From: Victor Dogan <victord6@example.com>
+To: Linh Baker <lbaker59@example.org>
+Date: 2023-09-15
+Subject: Onyx Offline Mode: handing over the app store submission
+
+Hello Linh,
+
+From Monday, Paolo Park takes over the app store submission on Onyx Offline Mode from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the performance budget.
+
+Please copy Paolo Park on anything new.
+
+Thanks,
+Victor Dogan
+mobile engineer, Onyx Offline Mode
+Larkfield

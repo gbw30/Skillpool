@@ -1,0 +1,17 @@
+From: Emeka Ueda <emekau3@example.org>
+To: cedar-pricing-experiment@larkfield.example
+Date: 2025-04-19
+Subject: Cedar Pricing Experiment kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Cedar Pricing Experiment. This is who is on it.
+
+I am the product lead for Cedar Pricing Experiment.
+Georgia Silva (UX Researcher) joins Cedar Pricing Experiment as design lead.
+Otto Obi (Senior UX Designer, oobi26@example.com) will be the product analyst for Cedar Pricing Experiment.
+Akira Obi (Product Manager, akira.obi@example.net) joins Cedar Pricing Experiment as researcher.
+W. Tanaka (Marketing Analyst) will be the designer for Cedar Pricing Experiment.
+
+Thanks,
+Emeka

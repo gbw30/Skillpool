@@ -1,0 +1,15 @@
+From: Emeka Ueda <emekau3@example.org>
+To: comet-onboarding-study@larkfield.example
+Date: 2023-05-03
+Subject: Comet Onboarding Study kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Comet Onboarding Study. This is who is on it.
+
+I am the product analyst for Comet Onboarding Study.
+D. Marino (Product Manager) will be the design lead for Comet Onboarding Study.
+Catalina Thapa (Product Manager, catalina.thapa@example.net) joins Comet Onboarding Study as researcher.
+
+Thanks,
+Emeka

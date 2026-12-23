@@ -1,0 +1,24 @@
+Farid Stewart
+farid.stewart@example.com
+
+I'm a Security Engineer based in Recife.
+
+Where I've worked
+
+I joined Sundial Energy in 2021 as a Security Engineer. I closed out an external audit with no major findings. I mentored two junior colleagues through their first year.
+
+I joined Quillon Software in 2017 as a Junior Security Engineer and stayed until 2021. I led the response to a phishing incident and wrote the playbook that followed. I took over a stalled project and delivered it within a quarter. I looked after Incident Response for a company of two thousand people.
+
+I joined Obsidian Games in 2014 as a Security Engineer and stayed until 2017. I presented quarterly results to the leadership team. I automated account cleanup and removed hundreds of stale logins, drawing on Wireshark. I trained the wider team on a new process.
+
+What I'm good at
+
+I'd call myself an expert in Okta and Incident Response. I'm advanced in Wireshark. I'm at an intermediate level in Python and Mass Spectrometry. I'm a beginner in Active Directory and Vulnerability Management.
+
+Education
+
+I studied Information Security at Harborview University (BA, 2011).
+
+On the side
+
+Quietcast: a side project I built in my own time.

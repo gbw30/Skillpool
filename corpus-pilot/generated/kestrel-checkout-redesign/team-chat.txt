@@ -1,0 +1,7 @@
+#kestrel-checkout-redesign channel, exported 2025-11-11
+
+[09:02] Astrid Almeida: morning. the release checklist is done on my side.
+[09:04] Sunita Mazur: nice. I am still on the TypeScript part of Kestrel Checkout Redesign.
+[09:06] Astrid Almeida: Sunita, can you look at the release checklist after that?
+[09:08] Sunita Mazur: on it.
+[09:10] Uma Costa: reminder that the Kestrel Checkout Redesign review is on Thursday. Astrid is presenting.

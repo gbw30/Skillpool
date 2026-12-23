@@ -1,0 +1,16 @@
+From: Olga Schmidt <olgas1@example.net>
+To: lumen-cold-chain-upgrade@larkfield.example
+Date: 2024-06-24
+Subject: Lumen Cold Chain Upgrade kickoff: who is doing what
+
+Hi all,
+
+Lumen Cold Chain Upgrade starts this month, so here is the team.
+
+I am the inventory planner for Lumen Cold Chain Upgrade.
+joanna.hansen@example.net (Warehouse Manager) will be the warehouse contact for Lumen Cold Chain Upgrade.
+Esther Santos (Senior Warehouse Manager, esthers3@example.net) will be the logistics lead for Lumen Cold Chain Upgrade.
+Esther starts on Lumen Cold Chain Upgrade in 2024-06.
+
+Thanks,
+Olga

@@ -1,0 +1,17 @@
+From: Mei Yusupov <myusupov55@example.org>
+To: Marco Keller <marco.keller@example.com>
+Date: 2023-11-26
+Subject: Birch Device Refresh: closing out
+
+Hello Marco,
+
+We are nearly done with Birch Device Refresh. What is left is the access audit, which Emeka Olsen will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Regards,
+Mei Yusupov
+security lead, Birch Device Refresh
+Larkfield

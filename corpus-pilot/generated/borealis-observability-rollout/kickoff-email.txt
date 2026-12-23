@@ -1,0 +1,16 @@
+From: Irina Mazur <irina.mazur@example.net>
+To: borealis-observability-rollout@larkfield.example
+Date: 2025-02-11
+Subject: Borealis Observability Rollout kickoff: who is doing what
+
+Hi all,
+
+Borealis Observability Rollout starts this month, so here is the team.
+
+I am the tech lead for Borealis Observability Rollout.
+Olga Weber (DevOps Engineer) is our site reliability engineer on Borealis Observability Rollout.
+N. Navarro (Senior Backend Engineer) will be the release manager for Borealis Observability Rollout.
+Rafael Rosen (Contract Account Executive, rafael.rosen@brightline.example) from Brightline Partners is our sales engineer on Borealis Observability Rollout.
+
+Thanks,
+Irina

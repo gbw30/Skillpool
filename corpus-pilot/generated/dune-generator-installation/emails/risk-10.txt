@@ -1,0 +1,17 @@
+From: Lars Barros <lars.barros@example.org>
+To: Renata Fischer <rfischer42@example.org>
+Date: 2025-01-12
+Subject: Dune Generator Installation: one risk to watch
+
+Hi Renata,
+
+One thing on Dune Generator Installation worries me. We depend on the punch list, and only Mateo Khan knows how it was done last time.
+
+Could you sit in on the next round, so there are two of you?
+
+I have added it to the risk list with my name against it.
+
+Best,
+Lars Barros
+site lead, Dune Generator Installation
+Larkfield

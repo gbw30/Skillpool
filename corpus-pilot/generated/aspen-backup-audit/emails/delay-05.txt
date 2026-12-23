@@ -1,0 +1,15 @@
+From: Cyrus Sorensen <cyrus.sorensen@example.com>
+To: Anders Ito <anders.ito@example.com>
+Date: 2025-02-05
+Subject: Aspen Backup Audit: new date for the access audit
+
+Hi Anders,
+
+We will be four days late with the access audit for Aspen Backup Audit. The supplier sent the wrong file and we only noticed today.
+
+Kenji Bianchi is on the phone with them now. Nothing else moves, the laptop inventory included.
+
+Thanks,
+Cyrus Sorensen
+IT lead, Aspen Backup Audit
+Larkfield

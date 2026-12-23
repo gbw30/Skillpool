@@ -1,0 +1,17 @@
+From: Uma Amari <umaa6@example.org>
+To: Gabriela Yamamoto <gyamamoto83@example.org>
+Date: 2023-07-18
+Subject: Yarrow Metrics Catalog: where we are
+
+Hi Gabriela,
+
+A short update on Yarrow Metrics Catalog. I finished the dashboard review yesterday, and Daniel Lopez is about halfway through the data backfill.
+
+The BigQuery side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Regards,
+Uma Amari
+facilitator, Yarrow Metrics Catalog
+Larkfield

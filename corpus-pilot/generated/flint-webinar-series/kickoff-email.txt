@@ -1,0 +1,17 @@
+From: Yusuf Kowalski <yusuf.kowalski@example.net>
+To: flint-webinar-series@larkfield.example
+Date: 2025-06-18
+Subject: Flint Webinar Series kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Flint Webinar Series. This is who is on it.
+
+I am the designer for Flint Webinar Series.
+Esther Ferrari (Growth Marketer) joins Flint Webinar Series as content owner.
+Elena Achebe (Growth Marketer, elena.achebe@example.org) will be the marketing analyst for Flint Webinar Series.
+Mariam Kaplan (Senior Growth Marketer, mkaplan33@example.net) is our campaign lead on Flint Webinar Series.
+atoure36@example.org (Senior Research Scientist) joins Flint Webinar Series as bench lead.
+
+Thanks,
+Yusuf

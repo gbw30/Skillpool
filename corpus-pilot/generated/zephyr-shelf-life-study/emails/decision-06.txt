@@ -1,0 +1,21 @@
+From: Lorenzo Kato <lkato61@example.com>
+To: Beatriz Demir <bdemir43@example.org>
+Date: 2024-06-22
+Subject: Zephyr Shelf Life Study: what we decided
+
+Hello Beatriz,
+
+To confirm what we agreed about Zephyr Shelf Life Study today:
+
+- Goran Diaz owns the control batch until the end of the project.
+
+- I own the calibration run.
+
+- Nothing changes on the MATLAB side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Lorenzo Kato
+principal investigator, Zephyr Shelf Life Study
+Larkfield

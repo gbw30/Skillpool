@@ -1,0 +1,7 @@
+#dune-generator-installation channel, exported 2025-09-15
+
+[09:02] Mateo Khan: quick update: I finished the contractor schedule yesterday.
+[09:05] Theo Varga: nice. I am still on the Permit Applications part of Dune Generator Installation.
+[09:08] Mateo Khan: Theo, can you look at the punch list after that?
+[09:11] Theo Varga: sure, after lunch.
+[09:14] Renata Fischer: reminder that the Dune Generator Installation review is on Thursday. Mateo is presenting.

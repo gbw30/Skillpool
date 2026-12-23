@@ -1,0 +1,21 @@
+From: Andre Gupta <andre.gupta@example.net>
+To: Malik Jimenez <mjimenez89@example.net>
+Date: 2023-08-10
+Subject: Saffron Chat Support Launch: what we decided
+
+Hello Malik,
+
+To confirm what we agreed about Saffron Chat Support Launch today:
+
+- Karim Stewart owns the handoff notes until the end of the project.
+
+- I own the macro library.
+
+- Nothing changes on the Zendesk side.
+
+Tell me by tomorrow if you remember it differently.
+
+Regards,
+Andre Gupta
+escalation owner, Saffron Chat Support Launch
+Larkfield

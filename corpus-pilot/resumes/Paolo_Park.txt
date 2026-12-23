@@ -1,0 +1,18 @@
+Paolo Park
+ppark60@example.com
+
+I'm a Senior Web Developer based in Tampa.
+
+Where I've worked
+
+I joined Quillon Software in 2019 as a Senior Web Developer. I rebuilt the signup flow and raised completion by a fifth, using Figma. I handled a key vendor relationship and renegotiated the contract.
+
+I joined Corvid Analytics in 2017 as a Mobile Developer and stayed until 2019. I shipped features used by thousands of customers every week, mostly in Node.js. I worked with three other departments on a company-wide deadline and hit it. I set up the test suite and brought flaky tests under control.
+
+What I'm good at
+
+I'm advanced in Figma. I'm at an intermediate level in Node.js, Kotlin and React. I'm a beginner in TypeScript.
+
+Education
+
+I studied Software Engineering at Riverton State University (BA, 2014).

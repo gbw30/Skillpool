@@ -1,0 +1,17 @@
+From: Salma Sato <ssato73@example.net>
+To: quail-hiring-sprint@larkfield.example
+Date: 2025-05-20
+Subject: Quail Hiring Sprint kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Quail Hiring Sprint. This is who is on it.
+
+I am the compensation analyst for Quail Hiring Sprint.
+Hansen, Salma (Senior People Partner) joins Quail Hiring Sprint as program owner.
+A. Nkosi (Recruiter, ankosi64@example.org) joins Quail Hiring Sprint as recruiter.
+A. Farouk (Recruiter, astridf9@example.net) is our people lead on Quail Hiring Sprint.
+Aisha Hernandez (Senior Platform Engineer, ahernandez81@example.org) joins Quail Hiring Sprint as backend engineer.
+
+Thanks,
+Salma Sato

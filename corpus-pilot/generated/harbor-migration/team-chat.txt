@@ -1,0 +1,7 @@
+#harbor-migration channel, exported 2023-08-01
+
+[09:02] Stefan Osei: morning. the cutover checklist is done on my side.
+[09:06] Stefan Aydin: thanks. the Go piece for Harbor Migration is nearly there.
+[09:10] Stefan Osei: Stefan Aydin, can you look at the capacity forecast after that?
+[09:14] Stefan Aydin: yes, will do.
+[09:18] Tomas Banerjee: reminder that the Harbor Migration review is on Thursday. Stefan Osei is presenting.

@@ -1,0 +1,24 @@
+Sergio Mwangi
+sergio.mwangi@example.org
+
+I'm a Senior Support Engineer based in Tampa.
+
+Where I've worked
+
+I joined Tallgrass Bank in 2020 as a Senior Support Engineer. I cut first-response time from nine hours to two. I presented quarterly results to the leadership team. I set up the tooling for a forty-person support team, built around Jira.
+
+I joined Fernhill Insurance in 2017 as a Junior Support Engineer and stayed until 2020. I worked with three other departments on a company-wide deadline and hit it. I found the accounts most likely to leave, using Troubleshooting.
+
+I joined Copperleaf Studios in 2013 as a Customer Success Manager and stayed until 2017. I handled a key vendor relationship and renegotiated the contract. I answered the hardest tickets and wrote them up so nobody had to solve them twice. I ran the weekly planning meeting and kept it to thirty minutes.
+
+What I'm good at
+
+I'd call myself an expert in Jira, Salesforce, Troubleshooting and TypeScript. I'm advanced in SQL. I'm at an intermediate level in Technical Writing. I'm a beginner in Conflict Resolution and Risk Assessment.
+
+Education
+
+I studied Information Systems at Harborview University (BA, 2009).
+
+On the side
+
+Capstone Project: a side project I built in my own time.

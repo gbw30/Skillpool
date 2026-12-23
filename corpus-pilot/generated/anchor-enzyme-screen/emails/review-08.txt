@@ -1,0 +1,19 @@
+From: Tariq Nair <tnair22@example.net>
+To: Ngozi Tanaka <ngozit6@example.net>
+Date: 2024-10-03
+Subject: Anchor Enzyme Screen: comments on the sample log
+
+Hi Ngozi,
+
+I read the sample log for Anchor Enzyme Screen. We are close. Two things before it goes out:
+
+1. The Statistical Analysis section assumes everyone was at the first meeting. Two lines of background would fix that.
+
+2. Lorenzo Kato should check the figures on the last page.
+
+Otherwise I am happy with it.
+
+Best,
+Tariq Nair
+principal investigator, Anchor Enzyme Screen
+Larkfield

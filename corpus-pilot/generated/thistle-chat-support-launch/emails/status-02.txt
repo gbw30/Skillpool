@@ -1,0 +1,17 @@
+From: Edgar Molina <edgarm5@example.org>
+To: Henrik Osei <henriko5@example.org>
+Date: 2024-11-09
+Subject: Thistle Chat Support Launch: where we are
+
+Hi Henrik,
+
+A short update on Thistle Chat Support Launch. I finished the escalation path yesterday, and Karim Gupta is about halfway through the handoff notes.
+
+The Jira side is on schedule. I do not see anything that moves the end date.
+
+I will write again next week.
+
+Thanks,
+Edgar Molina
+data lead, Thistle Chat Support Launch
+Larkfield

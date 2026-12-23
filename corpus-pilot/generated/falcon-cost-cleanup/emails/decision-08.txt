@@ -1,0 +1,21 @@
+From: Lucia Silva <lsilva95@example.net>
+To: Hassan Torres <hassan.torres@example.net>
+Date: 2024-01-08
+Subject: Falcon Cost Cleanup: what we decided
+
+Hello Hassan,
+
+To confirm what we agreed about Falcon Cost Cleanup today:
+
+- Amara Baker owns the load test plan until the end of the project.
+
+- I own the on-call handover.
+
+- Nothing changes on the Jenkins side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Lucia Silva
+backend engineer, Falcon Cost Cleanup
+Larkfield

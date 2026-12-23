@@ -1,0 +1,19 @@
+From: Arjun Ziegler <aziegler83@example.com>
+To: amber-zero-trust-rollout@larkfield.example
+Date: 2025-04-14
+Subject: Amber Zero Trust Rollout kickoff: who is doing what
+
+Hi all,
+
+We are kicking off Amber Zero Trust Rollout. This is who is on it.
+
+I am the security reviewer for Amber Zero Trust Rollout.
+Dmitri Jimenez (Security Analyst, djimenez52@example.org) joins Amber Zero Trust Rollout as IT lead.
+Anders Ito (Systems Administrator) joins Amber Zero Trust Rollout as security lead.
+Anders starts on Amber Zero Trust Rollout in 2025-04.
+Mira Ahmadi (Senior Education Coordinator) is our facilitator on Amber Zero Trust Rollout.
+Mira starts on Amber Zero Trust Rollout in 2025-04.
+Zoe Kato (Corporate Trainer) will be the program lead for Amber Zero Trust Rollout.
+
+Thanks,
+Arjun

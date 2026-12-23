@@ -1,0 +1,15 @@
+From: Deepa Georgiou <deepag7@example.net>
+To: Joanna Nielsen <joannan4@example.org>
+Date: 2023-04-03
+Subject: Zephyr Survey Analysis: moving the review
+
+Hi Joanna,
+
+Can we move the Zephyr Survey Analysis review to the afternoon? K. Baker is travelling in the morning and should be there.
+
+I would like twenty minutes on the dashboard review and the rest on the data backfill.
+
+Thanks,
+Deepa Georgiou
+analytics engineer, Zephyr Survey Analysis
+Larkfield

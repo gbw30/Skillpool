@@ -1,0 +1,7 @@
+#tamarack-escalation-playbook channel, exported 2023-10-08
+
+[09:02] Ximena Mbeki: quick update: I finished the help article backlog yesterday.
+[09:06] Adrian Lindberg: nice. I am still on the Troubleshooting part of Tamarack Escalation Playbook.
+[09:10] Ximena Mbeki: Adrian, can you look at the satisfaction survey after that?
+[09:14] Adrian Lindberg: can it wait until tomorrow? I am out this afternoon.
+[09:18] Quentin Jensen: reminder that the Tamarack Escalation Playbook review is on Thursday. Ximena is presenting.

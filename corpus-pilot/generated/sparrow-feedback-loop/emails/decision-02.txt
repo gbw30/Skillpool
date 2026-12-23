@@ -1,0 +1,21 @@
+From: Akira Keller <akeller77@example.com>
+To: Samir Kim <skim19@example.net>
+Date: 2025-11-09
+Subject: Sparrow Feedback Loop: what we decided
+
+Hello Samir,
+
+To confirm what we agreed about Sparrow Feedback Loop today:
+
+- Tomas Banerjee owns the satisfaction survey until the end of the project.
+
+- I own the macro library.
+
+- Nothing changes on the Salesforce side.
+
+Tell me by tomorrow if you remember it differently.
+
+Thanks,
+Akira Keller
+support lead, Sparrow Feedback Loop
+Larkfield

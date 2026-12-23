@@ -1,0 +1,17 @@
+From: Mehmet Bauer <mbauer77@example.net>
+To: Hana Kovacs <hana.kovacs@example.com>
+Date: 2025-10-15
+Subject: Sparrow Feedback Loop: closing out
+
+Hello Hana,
+
+We are nearly done with Sparrow Feedback Loop. What is left is the macro library, which T. Banerjee will finish on Wednesday.
+
+After that I will close the folder. If you still need something from it, take a copy this week.
+
+It has been a good project to work on.
+
+Best,
+Mehmet Bauer
+documentation owner, Sparrow Feedback Loop
+Larkfield

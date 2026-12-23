@@ -1,0 +1,17 @@
+From: Emeka Olsen <eolsen41@example.org>
+To: Mei Yusupov <myusupov55@example.org>
+Date: 2023-07-02
+Subject: Birch Device Refresh: handing over the vendor review
+
+Hello Mei,
+
+From Monday, Benedikt Suzuki takes over the vendor review on Birch Device Refresh from me.
+
+The notes are in the project folder and the open questions are at the top. I keep the incident drill.
+
+Please copy Benedikt Suzuki on anything new.
+
+Thanks,
+Emeka Olsen
+security reviewer, Birch Device Refresh
+Larkfield

@@ -1,0 +1,21 @@
+From: Sergio Andersson <sergio.andersson@example.net>
+To: Hassan Georgiou <hassang7@example.net>
+Date: 2024-01-16
+Subject: Maple Budget Planning: what we decided
+
+Hello Hassan,
+
+To confirm what we agreed about Maple Budget Planning today:
+
+- Gareth Dubois owns the close checklist until the end of the project.
+
+- I own the budget template.
+
+- Nothing changes on the Tableau side.
+
+Tell me by tomorrow if you remember it differently.
+
+Best,
+Sergio Andersson
+trades coordinator, Maple Budget Planning
+Larkfield

@@ -1,0 +1,17 @@
+From: Alice Kovacs <alice.kovacs@example.net>
+To: Mariam Shapiro <mariams3@example.net>
+Date: 2023-02-26
+Subject: Beacon Reference Library: stuck on the protocol revision
+
+Hi Mariam,
+
+I am blocked on the protocol revision for Beacon Reference Library. I need a decision from you before Thursday, or we lose the week.
+
+Alejandro Sato has the background if you want a second opinion.
+
+The choice is between waiting for the full numbers and going ahead with what we have. I would go ahead.
+
+Best,
+Alice Kovacs
+sample coordinator, Beacon Reference Library
+Larkfield

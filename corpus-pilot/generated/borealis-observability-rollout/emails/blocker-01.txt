@@ -1,0 +1,17 @@
+From: Irina Mazur <irina.mazur@example.net>
+To: Olga Weber <olgaw3@example.net>
+Date: 2025-01-14
+Subject: Borealis Observability Rollout: stuck on the cutover checklist
+
+Hi Olga,
+
+I am blocked on the cutover checklist for Borealis Observability Rollout. I need a decision from you before Thursday, or we lose the week.
+
+Nina Navarro has the background if you want a second opinion.
+
+The choice is between waiting for the full numbers and going ahead with what we have. I would go ahead.
+
+Best,
+Irina Mazur
+tech lead, Borealis Observability Rollout
+Larkfield
